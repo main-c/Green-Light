@@ -1,0 +1,4673 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "rules1-8",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-8.png",
+   "fr": {
+    "q": "Il est interdit au conducteur d'un véhicule à moteur de transporter dans une roulotte ou un bateau :",
+    "answers": [
+     "des animaux de compagnie",
+     "des armes à feu",
+     "des matériaux inflammables",
+     "des personnes"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When towing a trailer or boat, the driver of a motor vehicle is not permitted to carry the following in the trailer or boat:",
+    "answers": [
+     "Camping equipment",
+     "Firearms",
+     "People",
+     "Flammable materials"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-39",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-39.png",
+   "fr": {
+    "q": "Si votre téléphone sonne en conduisant:",
+    "answers": [
+     "Le laisser aller sur messagerie vocale",
+     "Demander à un passager de prendre l'appel",
+     "Toutes les réponses sont correctes",
+     "se ranger sur le côté et se garer pour utiliser votre téléphone portable"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "If your phone rings while driving:",
+    "answers": [
+     "Pull over and park to use your cell phone",
+     "Have a passenger take the call",
+     "All answers are correct",
+     "Let it go to voice mail"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-26",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-26.png",
+   "fr": {
+    "q": "Combien de points de démérite seront inscrits au permis de conduire d'un conducteur qui ne respecte pas un panneau d'arrêt, un feu de circulation ou un signal de passage à niveau?",
+    "answers": [
+     "Trois points",
+     "Six points",
+     "Quatre points",
+     "Cinq points"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "How many demerit points will be recorded against a driver's license for failing to obey a stop sign, traffic light or railway crossing signal?",
+    "answers": [
+     "Six points",
+     "Five points",
+     "Four points",
+     "Three points"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-40",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-40.png",
+   "fr": {
+    "q": "Lorsque vous êtes stationné face à la côte avec une bordure:",
+    "answers": [
+     "Tourner le volant vers la gauche",
+     "La direction des roues n'a pas d'importance tant que le frein de stationnement est activé",
+     "Les roues avant doivent être parallèles à la bordure",
+     "Tournez le volant vers la droite"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "When parked facing uphill with a curb:",
+    "answers": [
+     "The direction of the wheels doesn’t matter as long as the parking brake is set",
+     "The front wheels must be parallel to the curb",
+     "Turn the steering wheel to the left",
+     "Turn the steering wheel to the right"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-14",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-14.jpg",
+   "fr": {
+    "q": "Quand un virage à droite dans le sens opposé d’un feu de signalisation rouge est permis, qu'est-ce que la loi vous oblige de faire avant d'entrer dans l'intersection et de tourner?",
+    "answers": [
+     "Ralentissez, signalez et tournez",
+     "Vous pouvez tourner à droite sur un feu rouge seulement après avoir marqué un arrêt complet et attendu que la voie soit libre",
+     "Ralentissez et avancez avec prudence",
+     "Arrêtez, puis intégrez le flot de la circulation"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When a right turn against a red signal light is permitted, what does the law require drivers to do before entering the intersection and making the turn?",
+    "answers": [
+     "Stop, then edge into traffic",
+     "Slow down, signal and turn",
+     "Come to a complete stop, wait until the way is clear, and proceed when it is safe to do so.",
+     "Slow down and proceed with caution"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-38",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-38.png",
+   "fr": {
+    "q": "Une flèche blanche peinte sur une voie signifie ....?",
+    "answers": [
+     "Vous ne pouvez vous déplacer que dans le sens de la flèche",
+     "Aller à l'extrême gauche ou à l'extrême droite dès que la voie est libre",
+     "Elle montre où vous devez vous arrêter",
+     "Arrêtez-vous devant la flèche et cédez le passage aux piétons"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "A white arrow painted on a lane means....?",
+    "answers": [
+     "You may move only in the direction of the arrow",
+     "Move to the far left or far right lane as soon as the way is clear",
+     "It shows where you must stop",
+     "Stop before the arrow and yield to pedestrians"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-20",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-20.png",
+   "fr": {
+    "q": "Quand il est sécuritaire de le faire, dépassement d'autres véhicules sur le côté droit :",
+    "answers": [
+     "Est permis à condition qu'il soit possible de le faire en conduisant sur l’accotement",
+     "Est permis lorsque la rue ou la route a deux ou plusieurs voies dans le sens de votre circulation.",
+     "Est permis sur n'importe quelle rue ou route",
+     "Est interdit en toute circonstance"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When it is safe to do so, passing other vehicles on the right side",
+    "answers": [
+     "Is not permitted under any circumstance",
+     "Is permitted at any time on any street or highway",
+     "Is permitted when the street or highway has two or more lanes for traffic in the direction the vehicle is traveling.",
+     "Is permitted providing it is possible to do so by driving on the shoulder of the road"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-17",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-17.jpg",
+   "fr": {
+    "q": "Une personne dont le permis de conduire est suspendu, peut :",
+    "answers": [
+     "Ne peut conduire, en aucun cas",
+     "conduire un véhicule automobile pour aller au travail",
+     "conduire un véhicule automobile en cas d'extrême urgence",
+     "conduire un véhicule automobile lorsqu'elle est accompagnée d'un titulaire de permis de conduire"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "A person whose driver licence is under suspension, may",
+    "answers": [
+     "not operate a motor vehicle under any circumstance",
+     "operate a motor vehicle to and from work",
+     "operate a motor vehicle in the case of an extreme emergency",
+     "operate a motor vehicle when accompanied by a licensed driver"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-37",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-37.png",
+   "fr": {
+    "q": "Deux lignes pleines peintes sur le trottoir ...?",
+    "answers": [
+     "il est dangereux de passer",
+     "Cela signifie que la voie dans laquelle vous êtes, se termine ou est sortante et que vous devez changer de voie",
+     "Arrêtez-vous devant les lignes et cédez le passage aux piétons",
+     "Orienter le trafic à l'écart des objets fixes tels que les piliers de pont ou les îlots en béton"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Two solid lines painted on the pavement...?",
+    "answers": [
+     "It means the lane you are in, is ending or exiting and that you must change lanes",
+     "Stop before the lines and yield to pedestrians",
+     "Guide traffic away from fixed objects such as bridge piers or concrete islands",
+     "it is unsafe to pass"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-18",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-18.png",
+   "fr": {
+    "q": "Existe-il une loi sur la ceinture de sécurité en Ontario?",
+    "answers": [
+     "Seulement lorsque vous conduisez sur une route ouverte",
+     "Aucune",
+     "Oui",
+     "Seulement lors de la conduite dans une municipalité"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "In Ontario, there is a seat belt law",
+    "answers": [
+     "Only when driving within a municipality",
+     "Only when driving on an open highway",
+     "No",
+     "Yes"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-1",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-1.jpg",
+   "fr": {
+    "q": "Un fanal jaune clignotant installé au-dessus d'une intersection:",
+    "answers": [
+     "Continuer à la même vitesse",
+     "Arrêtez-vous si vous tournez à droite",
+     "Arrêtez-vous si vous tournez à gauche",
+     "Vous avertit de conduire avec prudence"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "A flashing yellow beacon above an intersection:",
+    "answers": [
+     "Warns drivers to proceed with caution",
+     "Requires drivers to stop if making a right turn",
+     "Requires drivers to stop if making a left turn",
+     "Permits drivers to continue at the same speed"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-24",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-24.png",
+   "fr": {
+    "q": "À l'approche d'un panneau Cédez le passage, qu'est-ce que la loi vous oblige de faire?",
+    "answers": [
+     "Accélérer et forcer votre chemin dans la circulation",
+     "Ralentir, s'arrêter si nécessaire et avancer seulement quand la voie est libre",
+     "S’arrêter, puis intégrer le flot de la circulation lentement",
+     "Arrêter, puis intégrer le flot de la circulation rapidement"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Upon approaching a Yield sign, what does the law require drivers to do?",
+    "answers": [
+     "Slow down, stop if necessary, and proceed only when the way is clear",
+     "Stop, then enter oncoming traffic quickly",
+     "Stop, then enter oncoming traffic slowly",
+     "Speed up and force their way into oncoming traffic"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-27",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-27.png",
+   "fr": {
+    "q": "Pourquoi devez-vous utiliser les clignotants en tournant?",
+    "answers": [
+     "Toutes réponses",
+     "Pour informer l'autre conducteur (s) de votre intention",
+     "Pour attirer l’attention des piétons",
+     "Pour alerter d’autres conducteurs de votre intention"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "Why must drivers use signals when turning?",
+    "answers": [
+     "To notify drivers behind them of their intention",
+     "All answers are correct",
+     "To notify oncoming traffic of their intention",
+     "To notify pedestrians of their intention"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-3",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-3.png",
+   "fr": {
+    "q": "Quand les feux sont requis, les conducteurs sont tenus d'utiliser les feux de croisement:",
+    "answers": [
+     "à moins de 50 mètres d'un véhicule circulant dans le sens inverse",
+     "à 30 mètres d'un véhicule circulant dans le sens inverse",
+     "à moins de 300 mètres d'un véhicule circulant dans le sens inverse",
+     "à moins de 150 mètres d'un véhicule circulant dans le sens inverse"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When driving with headlights on, in what situations are drivers required to use low beam headlights?",
+    "answers": [
+     "within 30 metres of an oncoming vehicle",
+     "within 300 metres of an oncoming vehicle",
+     "within 150 metres of an oncoming vehicle",
+     "within 50 metres of an oncoming vehicle"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-36",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-36.png",
+   "fr": {
+    "q": "Lorsque vous approchez le virage ....?",
+    "answers": [
+     "Arrêtez avant d'entrer",
+     "Appuyer sur tes freins",
+     "Essayez de déterminer la vitesse de sécurité pour cela",
+     "Accélérer"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "As you approach the curve....?",
+    "answers": [
+     "Stop before entering",
+     "Try to determine the safe speed for it",
+     "Slam on your brakes",
+     "Speed up"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-21",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-21.png",
+   "fr": {
+    "q": "Quand la loi exige-t-elle que les feux des véhicules soient allumés?",
+    "answers": [
+     "Entre le crépuscule et l'aube et tout autre moment de visibilité réduite sur une distance de 150 m",
+     "Entre une demi-heure avant le couché du soleil et une demi-heure après le levé du soleil et en tout autre moment lorsque la visibilité est réduite sur une distance de 150m",
+     "Pas de temps spécifié",
+     "Entre le couché et le levé du soleil"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When does the law require lights on vehicles to be turned on?",
+    "answers": [
+     "Between sunset and sunrise",
+     "Between half an hour before sunset to half an hour after sunrise and at any other time visibility is not clear for a distance of 150m",
+     "No specified time",
+     "Between sunset and sunrise as well as any other time visibility is not clear for a distance of 150m"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-29",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-29.png",
+   "fr": {
+    "q": "Lorsque vous dépassez un cycliste, laissez au moins ...",
+    "answers": [
+     "deux mètres entre votre véhicule et le cycliste",
+     "trois mètres entre votre véhicule et le cycliste",
+     "un mètre entre votre véhicule et le cycliste",
+     "cinq mètres entre votre véhicule et le cycliste"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "When passing a cyclist, allow at least...",
+    "answers": [
+     "three metres between the vehicle and the cyclist",
+     "five metres between the vehicle and the cyclist",
+     "two metres between the vehicle and the cyclist",
+     "one metre between the vehicle and the cyclist"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-34",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-34.png",
+   "fr": {
+    "q": "Quand pouvez-vous faire un dépassement par l’accotement?",
+    "answers": [
+     "Vous pouvez conduire sur l'accotement seulement pour dépasser un véhicule tournant à gauche et seulement si l'accotement est asphalté",
+     "Chaque fois que vous pouvez le faire en toute sécurité",
+     "Jamais",
+     "Seulement si un véhicule tourne à gauche et vous avez un accotement non-asphalté sur la droite"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "When may drivers pass on the right shoulder?",
+    "answers": [
+     "Whenever it can be done safely",
+     "Never",
+     "At any time a vehicle is turning left, even if the right shoulder is unpaved",
+     "Only when passing a vehicle turning left and only if the right shoulder is paved"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-2",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-2.png",
+   "fr": {
+    "q": "Lorsque vous conduisez sur les routes à double sens, si vous entendez la sirène d'un véhicule d'urgence, qu'est-ce que la loi vous oblige de faire?",
+    "answers": [
+     "Continuez à la même vitesse",
+     "Signaler au conducteur de passer",
+     "Rangez-vous sur l'accotement le plus à droite possible et arrêtez-vous.",
+     "Accélérez et sortez des la voie"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "If an emergency vehicle with lights on and sirens sounding is travelling on a street that allows for two-way traffic, what does the law require drivers to do?",
+    "answers": [
+     "Pull to the right as far as possible and stop",
+     "Speed up and get out of the way",
+     "Signal the driver to pass",
+     "Continue at the same speed"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-30",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-30.png",
+   "fr": {
+    "q": "Un arrêt complet à une intersection est requis, mais où vous arrêtez-vous arrêter en l’absence d’une ligne d'arrêt, d’un passage pour piétons ou de trottoir?",
+    "answers": [
+     "Arrêtez-vous juste à côté du panneau d'arrêt",
+     "Arrêtez-vous avant le panneau d'arrêt",
+     "Arrêtez-vous à la limite de l'intersection",
+     "Arrêtez-vous un peu dans l'intersection"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "When arriving at an intersection which has no stop line, crosswalk or sidewalk, where must drivers stop?",
+    "answers": [
+     "A little into the intersection",
+     "At the edge of the intersection",
+     "Right before the stop sign",
+     "Right beside the stop sign"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-32",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-32.png",
+   "fr": {
+    "q": "Pour faire un demi-tour, à quelle distance devez-vous être en mesure de voir dans les deux directions?",
+    "answers": [
+     "50 mètres",
+     "150 mètres",
+     "100 mètres",
+     "250 mètres"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "How many meters in both directions must drivers be able to see in order to make a legal U-turn?",
+    "answers": [
+     "250 metres",
+     "100 metres",
+     "50 metres",
+     "150 metres"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-13",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-13.jpg",
+   "fr": {
+    "q": "Un feu rouge clignotant au-dessus d'une intersection signifie:",
+    "answers": [
+     "Vous devez marquer un arrêt complet. Ne traverser l'intersection que lorsqu'il est sécuritaire de le faire",
+     "Le feu de signalisation est en panne, avancez avec prudence",
+     "Ralentissez et, si nécessaire, cédez passage aux véhicules qui approchent de la gauche ou de la droite",
+     "Ralentissez et conduisez avec une prudence accrue"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "A flashing red beacon above an intersection means:",
+    "answers": [
+     "Signal light is out of order, proceed with caution",
+     "Drivers must come to a complete stop and move through the intersection only when it is safe to do so",
+     "Slow down and drive with increased caution",
+     "Slow down and if necessary yield right-of-way to vehicles approaching from the left or right"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-19",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-19.png",
+   "fr": {
+    "q": "Si deux véhicules arrivent à une intersection à peu près au même moment, A qui la priorité de passage revient-il ?",
+    "answers": [
+     "A celui roulant plus rapidement",
+     "Au véhicule qui approche de la gauche",
+     "Au véhicule qui approche de la droite",
+     "A aucun"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "If two vehicles arrive at an uncontrolled intersection at approximately the same time, the right-of-way should be given to:",
+    "answers": [
+     "The one moving faster",
+     "Neither one",
+     "The vehicle approaching from the left",
+     "The vehicle approaching from the right"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-7",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-7.png",
+   "fr": {
+    "q": "Lorsque vous entrez dans une autoroute, vous devrez",
+    "answers": [
+     "Conduire lentement et vous préparer à vous arrêter pour faciliter le flot de la circulation autoroutière",
+     "Signaler et accélérer pour intégrer en douceur le flot de la circulation",
+     "Ralentir, puis entrer sur l’autoroute à un angle aigu",
+     "Vous arrêter sur la voie d'accélération, attendre une occasion, puis entrer rapidement sur l'autoroute rapidement."
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When entering a highway, what must drivers do?",
+    "answers": [
+     "Drive slowly and be prepared to stop for freeway traffic",
+     "Signal, increase speed, and merge smoothly with traffic",
+     "Stop on the acceleration lane, wait for an opening, and then enter the freeway rapidly.",
+     "Slow down, then enter the freeway at a sharp angle"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-12",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-12.png",
+   "fr": {
+    "q": "Quand un tramway est arrêté pour permettre aux passagers de monter ou de descendre, lorsqu'il n'ya pas de zone de sécurité, qu'est-ce que la loi vous oblige de faire avant de le dépasser?",
+    "answers": [
+     "Vous arrêter à l'arrière du tramway et ensuite avancer",
+     "Dépasser sur le côté gauche lorsque la voie est libre",
+     "Klaxonner et dépasser avec prudence",
+     "Vous arrêter à au moins deux mètres derrière les portes situées en arrière, par où les passagers entrent ou sortent"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When a streetcar is stopped to take on or discharge passengers where there is no safety zone, what does the law require drivers to do before passing the streetcar?",
+    "answers": [
+     "Stop behind the rear of the streetcar, then proceed with caution",
+     "Pass on the left side when the way is clear",
+     "Sound horn and pass with caution",
+     "Stop at least two metres behind the rear doors where passengers are getting on or off"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-6",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-6.png",
+   "fr": {
+    "q": "Lorsque le panneau de signalisation en face de vous est rouge et vous avez l'intention de traverser l'intersection, quelle doit être votre première réaction?",
+    "answers": [
+     "Avancez-vous, cédez passage aux piétons, puis avancez avec prudence",
+     "Arrêtez-vous, attendez que le voyant passe au vert et l'intersection est libre avant de traverser",
+     "Ralentissez, avancez lorsque la voie est libre",
+     "Arrêtez-vous, avancez lorsque la voie est libre"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When the traffic signal light facing a driver is red and the driver intends to go straight through the intersection, what must the driver do first?",
+    "answers": [
+     "Slow down, proceed when the way is clear",
+     "Stop, give pedestrians the right-of-way, then proceed with caution",
+     "Stop, proceed when the way is clear",
+     "Stop, wait until the light changes to green and the intersection is clear before moving through it"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-4",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-4.png",
+   "fr": {
+    "q": "À l'approche d'un panneau d'arrêt, qu’est-ce la loi vous oblige de faire avant d'entrer dans une intersection?",
+    "answers": [
+     "Arrêtez-vous, et quand il est sécuritaire de le faire, avancez",
+     "Arrêtez-vous, klaxonnez, puis avancez",
+     "Ralentissez et si la voie est libre, avancez",
+     "Ralentissez, klaxonnez et avancez"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "Upon approaching a stop sign, what does the law require drivers to do before entering the intersection?",
+    "answers": [
+     "Stop, and when it is safe to do so, proceed",
+     "Slow down and if the way is clear, proceed",
+     "Slow down, sound horn and proceed",
+     "Stop, sound horn, then proceed"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-35",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-35.png",
+   "fr": {
+    "q": "Les voies réservées aux véhicules multi-occupants sur les routes provinciales sont réservées aux véhicules transportant combien de passagers?",
+    "answers": [
+     "Un véhicule avec son conducteur uniquement",
+     "3 ou plus",
+     "4 ou plus",
+     "Au moins deux personnes"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "High Occupancy Vehicle (HOV) lanes on provincial highways are reserved for vehicles with how many occupants?",
+    "answers": [
+     "4 or more people",
+     "3 or more people",
+     "Any vehicle that is travelling above the posted speed limit",
+     "At least two people"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-16",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-16.png",
+   "fr": {
+    "q": "Si le feu de signalisation passe du vert à l'orange lorsque vous approchez d'une intersection, que devez-vous faire?",
+    "answers": [
+     "Vous arrêter. Si l'arrêt ne peut être marqué en toute sécurité procéder avec prudence",
+     "Klaxonner pour avertir les piétons et autres conducteurs que vous n'avez pas l'intention de vous arrêter",
+     "Accélérer pour libérer l'intersection le plus rapidement possible",
+     "Traverser l’intersection sans ralentir ni vous arrêter"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "If a signal light changes from green to amber as a driver approaches an intersection, what should the driver do?",
+    "answers": [
+     "Stop. If stop cannot be made safely, proceed with caution",
+     "Speed up to clear the intersection as quickly as possible",
+     "Sound horn to warn pedestrians and other drivers that the vehicle will travel through the intersection.",
+     "Maintain current speed and continue through the intersection."
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-10",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-10.png",
+   "fr": {
+    "q": "Lequel des énoncés suivants bénéficie-t-il de la priorité de passage sur tous les autres à une intersection lorsque le feu est vert?",
+    "answers": [
+     "Les piétons qui traversent dans le sens du feu de signalisation",
+     "Les véhicules tournant à droite",
+     "Les piétons qui traversent dans le sens opposé du feu de signalisation",
+     "Les véhicules tournant à gauche"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "Legally, who has the right-of-way over all others at an intersection when the light is green?",
+    "answers": [
+     "Drivers turning left",
+     "Drivers turning right",
+     "Pedestrians crossing against the light",
+     "Pedestrians crossing with the light"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-23",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-23.png",
+   "fr": {
+    "q": "Quand les feux de circulation sont requis, à quelle distance les conducteurs doivent-ils utiliser les feux de croisement lorsque qu’ils suivent un autre véhicule?",
+    "answers": [
+     "A 100 mètres",
+     "A 60 mètres",
+     "A 120 mètres",
+     "A 30 mètres"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When lights are required, drivers must use low beam headlights when following another vehicle within what distance?",
+    "answers": [
+     "within 120 metres",
+     "within 100 metres",
+     "within 60 metres",
+     "within 30 metres"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-9",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-9.jpg",
+   "fr": {
+    "q": "Sur une chaussée où la circulation va dans les deux sens, dans quelle position faut-il être avant de faire un virage à gauche",
+    "answers": [
+     "Près de la droite de la chaussée",
+     "Pas d'importance tant que vous le signalez",
+     "Immédiatement à la droite de la ligne médiane de la chaussée",
+     "À proximité de la partie gauche de la chaussée"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "On a roadway where traffic is moving in both directions, in what lane must a driver be before making a left turn?",
+    "answers": [
+     "The lane does not matter provided the driver signals",
+     "The lane closest to the right-hand side of the roadway",
+     "The lane immediately to the right of the center line of the roadway",
+     "The lane closest to the left-hand side of the roadway"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-5",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-5.png",
+   "fr": {
+    "q": "Lorsque la limite de vitesse n’est pas affichées, la vitesse maximale dans les villes, les villages et les zones bâties est de:",
+    "answers": [
+     "30 km/h",
+     "60 km/h",
+     "40 km/h",
+     "50 km/h"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Where there are no posted speed limits, the maximum speed in cities, towns and villages is:",
+    "answers": [
+     "40km/h",
+     "50km/h",
+     "60km/h",
+     "30km/h"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-15",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-15.png",
+   "fr": {
+    "q": "Dans quelle voie de circulation devez- vous conduire lorsque vous avez l'intention de faire un virage à droite?",
+    "answers": [
+     "À proximité de la partie gauche de la chaussée",
+     "À proximité de la ligne médiane de la chaussée",
+     "À proximité de la partie droite de la route",
+     "La voie de circulation qui approche de la gauche"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "What lane of traffic should drivers use when they intend to make a right-hand turn?",
+    "answers": [
+     "The lane approaching from the left",
+     "The lane closest to the right side of the road",
+     "The lane closest to the center line of the road",
+     "The lane closest to the left side of the road"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-31",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-31.png",
+   "fr": {
+    "q": "Quant vous arrêtez-vous pour laisser les autobus scolaires s'il ya un terre-plein?",
+    "answers": [
+     "Chaque fois que vous en rencontrez un",
+     "Pas besoin de vous arrêter",
+     "Seulement si vous êtes en arrière d’un autobus immobilisé dont les feux supérieurs intermittents rouges clignotent",
+     "Si l’autobus s’arrête"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "On roads which have a median, when must drivers stop for school buses?",
+    "answers": [
+     "Every time the bus stops",
+     "There is no need to stop on roads with a median",
+     "Upon every approach to a school bus",
+     "When behind a stopped bus which has its upper red lights flashing"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-33",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-33.png",
+   "fr": {
+    "q": "Qui a la priorité de passage dans un rond-point?",
+    "answers": [
+     "Les véhicules qui s’approchent en direction du rond-point",
+     "Les véhicules circulant dans le rond-point",
+     "Les véhicules qui tournent à droite dans rond-point",
+     "Les véhicules qui tournent à gauche dans rond-point"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Which driver has the right-of-way in a roundabout?",
+    "answers": [
+     "A driver approaching the roundabout",
+     "A driver turning right into the roundabout",
+     "A driver turning left into the roundabout",
+     "A driver already in the roundabout"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules1-28",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-28.png",
+   "fr": {
+    "q": "Lorsqu'un agent de police vous demande de ranger votre véhicule sur le bas-côté :",
+    "answers": [
+     "Signalez et arrêtez-vous au stationnement le plus proche",
+     "Vous devez, de façon sécuritaire le ranger le plus à droite possible et marquer un arrêt complet",
+     "Rangez-vous le plus à gauche",
+     "Ralentissez et arrêtez-vous dans la voie dans laquelle vous conduisez"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When a police officer signals a driver to pull the vehicle over:",
+    "answers": [
+     "The driver must slow down, pull over as far to the right as safely possible and come to a complete stop",
+     "The driver must slow down and stop the vehicle in the driving lane it has been using",
+     "The driver must slow down, pull over as far to the left as safely possible and come to a complete stop",
+     "The driver must continue driving until the nearest parking lot, signal, pull into the parking lot, and stop"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules1-25",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-25.jpg",
+   "fr": {
+    "q": "Si vous êtes pris à conduire lorsque vous avez un taux d'alcoolémie (Tde ----------------, la police peut immédiatement suspendre votre permis de conduire pour une période de trois jours en cas de première infraction.",
+    "answers": [
+     "0,05 à 0,08",
+     "0,08 à 0,18",
+     "0,07 à 0,08",
+     "0,08 à 0,10"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "If a driver is caught driving with a blood alcohol concentration (BAC) from ----------------, the police can immediately suspend the driver’s license up to three days for a first occurrence.",
+    "answers": [
+     "0.08 to 0.18",
+     "0.05 to 0.08",
+     "0.07 to 0.08",
+     "0.08 to 0.10"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules1-11",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-11.png",
+   "fr": {
+    "q": "Dans quelle position sur la chaussée devez-vous être avant de faire un virage à gauche dans une rue à sens unique?",
+    "answers": [
+     "À proximité de la partie gauche de la chaussée",
+     "Pas d'importance tant que vous le signalez",
+     "À proximité de la ligne médiane de la chaussée",
+     "Près de la partie droite de la chaussée"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "In what lane must drivers be before making a left turn from a one-way street?",
+    "answers": [
+     "The lane does not matter provided the driver signals",
+     "In the lane closest to the center line of the roadway",
+     "In the lane closest to the left-hand side of the roadway",
+     "In the lane closest to the right-hand side of the roadway"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules1-22",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules1-22.png",
+   "fr": {
+    "q": "Les conducteurs ont-ils la responsabilité de faire boucler les ceintures de sécurité à leurs passagers?",
+    "answers": [
+     "Seulement si les passagers sont sur le siège avant",
+     "Seulement si les passagers ont plus de 16 ans",
+     "Seulement si les passagers ont plus dix-huit ans",
+     "Seulement si les passagers ont entre cinq et 16 ans"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Are drivers responsible for their passengers buckling up?",
+    "answers": [
+     "Only if the passengers are in the front seat",
+     "Only if the passengers are under 16 years of age",
+     "Only if the passengers are in the back seat",
+     "Only if the passengers are over 16 years of age"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-2",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-2.jpg",
+   "fr": {
+    "q": "Selon la loi, vous devez signaler toute collision à la police quand il ya des blessures ou des dommages sur des véhicules ou autres biens dépassant:",
+    "answers": [
+     "100 $",
+     "5000 $",
+     "200 $",
+     "500 $"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "By law, drivers must report a collision to the police when a person sustains injuries, or when there is damage to vehicles or other property exceeding:",
+    "answers": [
+     "$5,000",
+     "$200",
+     "$500",
+     "$1,000"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-35",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-35.png",
+   "fr": {
+    "q": "Qu'entend-on par «saturer» les phares?",
+    "answers": [
+     "Conduire avec des feux de route tout le temps",
+     "Toutes les réponses sont correctes",
+     "Vous allez tellement vite que votre distance de freinage est plus loin que vous pouvez voir avec vos phares",
+     "Vous surchargez vos phares, ce qui augmente la probabilité de défaillance"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "What is meant by 'overdriving' the headlights?",
+    "answers": [
+     "It means that drivers are overworking their headlights, increasing the likelihood that the bulbs will burn out",
+     "All answers are correct",
+     "It means that drivers are using their high beam headlights all the time",
+     "It means that drivers are going so fast that their stopping distance is farther than they can see with their headlights"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-29",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-29.png",
+   "fr": {
+    "q": "Les chaussées mouillées peuvent causer:",
+    "answers": [
+     "La perte de traction",
+     "Toutes les réponses sont correctes",
+     "L’aquaplanage",
+     "La visibilité réduite"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Wet roadways can cause:",
+    "answers": [
+     "All answers are correct",
+     "Hydroplaning",
+     "Poor visibility",
+     "Loss of traction"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-14",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-14.png",
+   "fr": {
+    "q": "Lorsque vous approchez d'un passage à niveau où un appareil de signalisation électrique ou mécanique met en garde contre l'approche d'un train, vous devez:",
+    "answers": [
+     "Vous arrêtez au moins à 1,5 m du rail le plus proche",
+     "Ralentissez et avancez avec prudence",
+     "Vous arrêter au moins à cinq mètres du rail le plus proche ou de la barrière",
+     "Accélérez et traversez les voies le plus rapidement possible"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "When approaching a railway crossing where an electrical or mechanical signal device is warning of an approaching train, drivers must:",
+    "answers": [
+     "Stop at least 5 m from the nearest rail or gate",
+     "Accelerate and cross the tracks as quickly as possible",
+     "Slow down and proceed across the tracks with extreme caution",
+     "Stop at least 1.5 m from the nearest rail or gate"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-39",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-39.png",
+   "fr": {
+    "q": "La voie centrale de certaines routes est utilisée comme ....?",
+    "answers": [
+     "Stationnement d'urgence",
+     "Voie de virage à gauche dans les deux sens",
+     "Voie de dépassement",
+     "Stationnement à court terme"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "The centre lane of some roads is used as a ....?",
+    "answers": [
+     "Passing lane",
+     "Emergency parking",
+     "Short term parking",
+     "Two-way left-turn lane"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-11",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-11.png",
+   "fr": {
+    "q": "Combien de points de pénalité seront inscrits sur le permis de conduire d'un conducteur pour avoir suivi de trop près un autre véhicule ?",
+    "answers": [
+     "Cinq points",
+     "Trois points",
+     "Deux points",
+     "Quatre points"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "How many demerit points will be recorded against a driver's license for following too closely?",
+    "answers": [
+     "Four points",
+     "Three points",
+     "Five points",
+     "Two points"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-9",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-9.jpg",
+   "fr": {
+    "q": "Un titulaire de permis de conduire change son nom ou son adresse. Il doit informer le ministère des Transports:",
+    "answers": [
+     "Dans les 28 jours",
+     "Dans les 12 jours",
+     "En tout temps avant le renouvellement de du permis de conduire",
+     "Dans les 6 jours"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "How much time do drivers have to inform the Ministry of Transportation of any change of name or address?",
+    "answers": [
+     "Within 28 days",
+     "Within 12 days",
+     "Until the next time they need to renew their license",
+     "Within 6 days"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-34",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-34.png",
+   "fr": {
+    "q": "Que devez-vous faire si vous êtes bloqués dans la neige?",
+    "answers": [
+     "Faire tourner votre moteur pendant environ 5 minutes toutes les heures pour éviter les effets du monoxyde de carbone",
+     "Toutes les réponses sont correctes",
+     "Faire tourner le moteur selon les besoins pour maintenir l'intérieur du véhicule le plus chaud possible",
+     "Cherchez immédiatement de l'aide"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "What should drivers do if they become stranded in snow?",
+    "answers": [
+     "Keep the engine running so that people in the vehicle will not freeze",
+     "Run the vehicle’s engine no more than about 5 minutes every hour to stay warm while avoiding carbon monoxide poisoning",
+     "Get out of the vehicle and begin walking to get help",
+     "Build a fire for warmth and to signal for help"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-21",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-21.png",
+   "fr": {
+    "q": "Lorsque vous approchez d'une intersection sur une route principale, et l'intersection est embouteillée. Vous devez:",
+    "answers": [
+     "Entrer lentement dans l'intersection jusqu'à ce que la circulation devant vous reprenne",
+     "Marquer un arrête avant d'entrer dans l'intersection et attendre que la circulation reprenne",
+     "Klaxonner pour demander aux voitures devant vous de circuler",
+     "Rester aussi proche que possible de la voiture qui vous précède"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When approaching an intersection that is blocked with traffic, what should drivers do?",
+    "answers": [
+     "Stop and wait until the traffic ahead moves on before entering the intersection",
+     "Make a U-turn and find another road that does not have a traffic jam",
+     "Keep as close as possible to the car ahead",
+     "Honk loudly to warn cars ahead to start moving"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-25",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-25.jpg",
+   "fr": {
+    "q": "A 15 points d'inaptitude:",
+    "answers": [
+     "Votre permis de conduire sera suspendu pour 1 jour",
+     "Votre permis de conduire sera suspendu pendant 7 jours",
+     "Votre permis de conduire sera suspendu pendant 30 jours",
+     "Votre permis de conduire sera suspendu pendant 3 jours"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "The first time they reach 15 demerit points, fully-licensed G drivers will have their license:",
+    "answers": [
+     "Suspended for 7 days",
+     "Suspended for 30 days",
+     "Suspended for 15 days",
+     "Suspended for 6 months"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-36",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-36.png",
+   "fr": {
+    "q": "Des voies de dépassement spéciales ou des voies d'escalade, permettre aux véhicules les plus lents de se déplacer dans la voie de droite afin que les plus rapides puissent passer en toute sécurité dans la voie de gauche.",
+    "answers": [
+     "VRAI",
+     "FAUX"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "Special passing or climbing lanes let slower vehicles move into the right-hand lane so that faster ones can pass safely in the left lane.",
+    "answers": [
+     "False",
+     "True"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-8",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-8.png",
+   "fr": {
+    "q": "Le signal de la main et du bras pour le virage à droite est indiqué par:",
+    "answers": [
+     "Bras tendu et sorti par la fenêtre",
+     "Mouvement circulaire du bras",
+     "Bras sorti et levé",
+     "Bras dehors et vers le bas"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "The hand-and-arm signal for right turn is indicated by:",
+    "answers": [
+     "Circular motion of the arm",
+     "Arm out and up",
+     "Arm straight out the window",
+     "Arm out and down"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-4",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-4.png",
+   "fr": {
+    "q": "Si le feu de signalisation change lorsqu’un piéton traverse encore la rue, qui a la priorité de passage?",
+    "answers": [
+     "Les automobilistes venant de gauche",
+     "Les automobilistes qui tournent",
+     "Le piéton",
+     "Les automobilistes venant de la droite"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "If a traffic signal changes while a pedestrian is still on the street, who has the right-of-way?",
+    "answers": [
+     "Motorists coming from right",
+     "The pedestrian",
+     "Motorists coming from left",
+     "Motorists making a turn"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-30",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-30.png",
+   "fr": {
+    "q": "Quelle est la mesure la plus sûre à entreprendre lorsque votre véhicule roule sur la glace noire?",
+    "answers": [
+     "Freinez brusquement tout en tournant le volant",
+     "Accélérer et diriger le véhicule vous fourniront la maîtrise nécessaire du véhicule",
+     "Relâchez la pression sur l'accélérateur et dirigez immédiatement le véhicule vers le côté de la route",
+     "Relâchez calmement la pression sur l'accélérateur et dirigez le véhicule dans la direction où vous voulez aller"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "What is the safest action for drivers to take when their vehicle drives over black ice?",
+    "answers": [
+     "Calmly remove their foot from the accelerator and steer immediately to side of the road",
+     "Put the vehicle in neutral and steer in the desired direction",
+     "Brake hard while maintaining a firm grip on the steering wheel",
+     "Calmly remove their foot from the accelerator and steer in the desired direction"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-20",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-20.png",
+   "fr": {
+    "q": "Une ligne continue à gauche de la voie où vous circulez signifie:",
+    "answers": [
+     "Qu'il est dangereux de dépasser",
+     "Dépassez seulement si la voie est libre",
+     "Dépassez à votre discrétion",
+     "Rattrapez et dépassez avec prudence"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "A solid line to the left of a lane means:",
+    "answers": [
+     "It is unsafe to pass",
+     "Pass only when there is no traffic in sight",
+     "Overtake and pass with caution",
+     "Pass as soon as it is safe to do so"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-17",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-17.png",
+   "fr": {
+    "q": "Quels documents un agent de police peut-il demander qu'un propriétaire d'un véhicule automobile présente?",
+    "answers": [
+     "Un permis de conduire valide",
+     "Une carte d'assurance-responsabilité",
+     "Le titre de propriété du véhicule",
+     "Tous les documents suivants"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "What documents may police officers require drivers to produce?",
+    "answers": [
+     "All the answers are correct",
+     "A pink insurance slip for the vehicle being driven",
+     "Their own valid driver's license",
+     "The ownership papers for the vehicle being driven"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-15",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-15.png",
+   "fr": {
+    "q": "De quelle protection bénéficie un conducteur non-assuré?",
+    "answers": [
+     "$ 20,000 couverture d'assurance",
+     "Aucune protection d'assurance",
+     "$ 10,000 couverture d'assurance",
+     "$ 15,000 couverture d'assurance"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "How much insurance coverage is provided to an uninsured driver?",
+    "answers": [
+     "$10,000 insurance coverage",
+     "$15,000 insurance coverage",
+     "$20,000 insurance coverage",
+     "No coverage whatsoever"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-16",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-16.jpg",
+   "fr": {
+    "q": "Dans quelles circonstances un conducteur peut-il perdre son permis de conduire?",
+    "answers": [
+     "Si vous ne payez pas votre droit de réintégration",
+     "Défaut de se présenter pour un nouvel examen",
+     "Tout ou partie des réponses ci-après énoncées",
+     "Si vous ne payez pas l'amende lorsque suite à une décision du tribunal"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "Under what circumstances could drivers lose their license?",
+    "answers": [
+     "Failure to pay a traffic fine when ordered by the courts",
+     "Failure to attend a re-examination",
+     "Failure to pay a reinstatement fee",
+     "All answers are correct"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-18",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-18.png",
+   "fr": {
+    "q": "Quand pouvez-vous prêter votre permis de conduire?",
+    "answers": [
+     "En cas d'urgence",
+     "Jamais",
+     "A une autre personne qui apprend à conduire",
+     "A des fins d'identification uniquement"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When are drivers permitted to lend their license to someone else?",
+    "answers": [
+     "When the other person needs it for identification purposes",
+     "Never",
+     "When the other person is learning to drive",
+     "When the other person needs it for an emergency"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-5",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-5.png",
+   "fr": {
+    "q": "Les conséquences de la conduite avec un taux d’alcoolémie compris entre 0,05 et 0,08 « fourchette d'avertissement “pour la troisième infraction ou en cas de récidive subséquente sont:",
+    "answers": [
+     "La suspension du permis de conduire pendant 30 jours et 150 $ d'amende",
+     "Toutes les réponses sont correctes",
+     "Le programme obligatoire de traitement de l'alcoolisme",
+     "Le dispositif de verrouillage du système de démarrage obligatoire pendant six mois"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "What is the consequence for the third or subsequent occurrence of a driver caught with a blood alcohol concentration in the ‘warn range’ of 0.05 to 0.08?",
+    "answers": [
+     "A 30-day license suspension and a $150 fine",
+     "An ignition interlock condition lasting six months",
+     "A mandatory alcohol treatment program",
+     "All answers are correct"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-6",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-6.png",
+   "fr": {
+    "q": "Une lumière bleue clignotante montée sur un véhicule à moteur indique:",
+    "answers": [
+     "Un véhicule d'urgence de la police",
+     "Une ambulance",
+     "Un équipement de déneigement",
+     "Un véhicule à moteur transportant des explosifs"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "A flashing blue light mounted on a motor vehicle indicates:",
+    "answers": [
+     "A police emergency vehicle",
+     "An ambulance",
+     "A motor vehicle carrying explosives",
+     "Snow removal equipment"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-19",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-19.png",
+   "fr": {
+    "q": "En vous approchant d’une intersection où un panneau de signalisation est rouge et un policier vous demande de traverser, vous devez:",
+    "answers": [
+     "Attirer l'attention du policier sur le feu rouge",
+     "Vous arrêter pour vous assurer qu'il veut que vous traversiez",
+     "Obéir au signal du policier et traverser",
+     "Attendre que le voyant passe au vert"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "When a police officer motions them to go through an intersection where the light is red, what should drivers do?",
+    "answers": [
+     "Stop to make sure the police officer wants them to go through",
+     "Obey the police officer's signal and proceed",
+     "Wait for the light to turn green",
+     "Call the police officer's attention to the red light"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-26",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-26.png",
+   "fr": {
+    "q": "Que devez-vous faire si vous somnolez au volant en conduisant?",
+    "answers": [
+     "Augmentez le volume de votre radio",
+     "Arrêtez-vous pour prendre un repos dans un endroit sûr",
+     "Réduisez la vitesse",
+     "Ouvrez la fenêtre pour prendre de l'air"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "What should drivers do if they feel drowsy while driving?",
+    "answers": [
+     "Turn up the radio",
+     "Reduce speed",
+     "Open the window for some fresh air",
+     "Stop in a safe area and rest"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-10",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-10.jpg",
+   "fr": {
+    "q": "Si vous êtes impliqué dans un accident à signaler, vous devez le faire au poste de police provinciale ou municipale le plus proche ...",
+    "answers": [
+     "Dans les 48 heures",
+     "Dans les 72 heures",
+     "Immédiatement",
+     "Dans les 24 heures"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "When involved in a reportable accident, drivers must report this to their nearest provincial or municipal police...",
+    "answers": [
+     "Within 72 hours",
+     "Within 48 hours",
+     "Immediately",
+     "Within 24 hours"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules2-24",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-24.jpg",
+   "fr": {
+    "q": "Le ministère des Transports et de la Communication peut suspendre un permis de conduire après l'entrevue suite à 9 points d'inaptitude:",
+    "answers": [
+     "Le ministère n'est pas autorisé à suspendre un permis avant l'atteinte de 15 points d'inaptitude",
+     "Si vous ne vous présentez pas à l’entrevue, ou ne fournissez pas de bonnes raisons pour lesquelles vous devez garder votre permis de conduire ne",
+     "Si un conducteur ne possède pas au moins 5 ans d'expérience de conduite",
+     "Si le permis n'est pas nécessaire pour des raisons commerciales"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "The Ministry of Transportation may suspend the license of G drivers after a 9 demerit point interview:",
+    "answers": [
+     "If the license is not needed for business purposes",
+     "If the driver fails to attend the interview, or fails to give good reasons for being permitted to keep the license",
+     "If the driver does not have at least 5 years driving experience",
+     "The Ministry is not permitted to suspend licenses until drivers reach 15 demerit points"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-3",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-3.png",
+   "fr": {
+    "q": "Un feu vert clignotant à l'intersection où les virages à gauche et à droite sont autorisés indique?",
+    "answers": [
+     "Vous pouvez tourner à droite, à gauche et continuer tout droit si la voie est libre",
+     "Vous pouvez tourner à droite si la voie est libre",
+     "Vous pouvez tourner à gauche si la voie est libre",
+     "Vous pouvez aller en ligne droite à travers si la voie est libre"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "A flashing green light at an intersection where turns to the left and right are permitted indicates that drivers may:",
+    "answers": [
+     "Turn to the left if the way is clear",
+     "Proceed straight through if the way is clear",
+     "Turn right or left or go straight if the way is clear",
+     "Turn to the right if the way is clear"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules2-12",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-12.png",
+   "fr": {
+    "q": "La meilleure façon de s'arrêter rapidement sur une chaussée mouillée ou verglacée est de:",
+    "answers": [
+     "Relâcher les freins et laisser le véhicule ralentir et s'arrêter automatiquement",
+     "Freiner comme d’habitude",
+     "Appuyer fortement sur les freins et essayer d'empêcher véhicule de déraper",
+     "Freiner en cas de blocage des roues, puis relâcher la pression jusqu'à ce que vous arriviez à marquer un arrêt"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "The best way to stop quickly on wet or icy roadways is to:",
+    "answers": [
+     "Do not brake. Release the gas pedal and let the vehicle slow down and stop on its own",
+     "Brake firmly. If the wheels lock, release and reapply the brakes in quick succession until the vehicle comes to a stop",
+     "Brake hard and hold the wheel firmly to prevent the vehicle from skidding",
+     "Apply the brakes as usual; do not brake hard"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-13",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-13.png",
+   "fr": {
+    "q": "Ne jamais changer de voies sans:",
+    "answers": [
+     "Contrôler le rétroviseur",
+     "Clignoter, contrôler le rétroviseur et vérifier les angles morts",
+     "Klaxonner et fournir le signal approprié de la main",
+     "Clignoter et diminuer la vitesse"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Never change lanes without:",
+    "answers": [
+     "Signaling and decreasing speed",
+     "Signaling, checking the rear view mirror and checking blind spots",
+     "Honking the horn and providing the appropriate hand signal",
+     "Checking the rear view mirror"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-38",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-38.png",
+   "fr": {
+    "q": "Si vous faites marche arrière ou retournez vers la droite ....",
+    "answers": [
+     "Tourner votre corps et votre tête vers la gauche et regarder par-dessus votre épaule gauche",
+     "Tourner votre corps et votre tête vers la droite et regarder par-dessus l’épaule droite"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "If you are reversing straight back or to the right....",
+    "answers": [
+     "Turn your body and head to the right and look back over your right shoulder",
+     "Turn your body and head to the left and look over your left shoulder"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-22",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-22.png",
+   "fr": {
+    "q": "Vous rentrez chez vous en voiture et remarquez qu'un autobus scolaire devant vous active ses feux rouges. Quelle est la bonne conduite à adopter ?",
+    "answers": [
+     "Vous vous rangez immédiatement sur le côté de la route et allumez vos feux de détresse.",
+     "Vous vous arrêtez exactement 5 mètres derrière l'autobus pour vous assurer que les enfants peuvent vous voir clairement.",
+     "Vous vous arrêtez à au moins 20 mètres derrière l'autobus et attendez que les feux s'éteignent.",
+     "Vous ralentissez et dépassez prudemment l'autobus si aucun enfant n'est visible."
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "You are driving home and observe a school bus ahead of you activate its overhead red lights. What is the correct action you should take?",
+    "answers": [
+     "Stop exactly 5 meters behind the bus to ensure children can see you clearly",
+     "Stop at least 20 meters behind the bus and wait for the lights to deactivate",
+     "Immediately pull over to the side of the road and turn on your hazard lights",
+     "Slow down and carefully drive past the bus if no children are currently visible"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-37",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-37.png",
+   "fr": {
+    "q": "A une intersection où les voies de virage à gauche sont marquées sur le trottoir ....?",
+    "answers": [
+     "Peu importe à condition que vous signaliez",
+     "Vous pouvez l'utiliser pour passer un trafic plus lent",
+     "Vous pouvez l'utiliser pour garer votre voiture",
+     "Faites votre tour depuis la voie marquée"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "At an intersection where left-turn lanes are marked on the pavement....?",
+    "answers": [
+     "Make your turn from the marked lane",
+     "You can use it to park your car",
+     "You can use it to pass slower traffic",
+     "Does not matter provided you signal"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-23",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-23.png",
+   "fr": {
+    "q": "Un conducteur titulaire d'un permis de conduire valide qui atteint 9 points de pénalité doit s'attendre à recevoir une deuxième lettre d'avertissement qui vise à :",
+    "answers": [
+     "Reconnaître ses progrès dans l'accumulation de points.",
+     "L'informer de la nécessité de passer un examen de conduite.",
+     "L'encourager à améliorer son comportement au volant.",
+     "Confirmer la suspension immédiate de son permis."
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "A fully licensed driver who reaches 9 demerit points should expect to receive a second warning letter that aims to:",
+    "answers": [
+     "Confirm the immediate suspension of their license.",
+     "Inform them about a required driving test.",
+     "Acknowledge their progress in accumulating points.",
+     "Encourage them to improve their driving behaviour."
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-28",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-28.png",
+   "fr": {
+    "q": "Combien de points de pénalité seront inscrits sur le permis de conduire d'un conducteur qui dépasse la limite de vitesse de 50 km/h ou plus... ?",
+    "answers": [
+     "Deux points",
+     "Trois points",
+     "Six points",
+     "Cinq points"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "How many demerit points will be recorded against a driver's license for exceeding the speed limit by 50 km/h or more...?",
+    "answers": [
+     "Six points",
+     "Three points",
+     "Two points",
+     "Five points"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules2-32",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-32.png",
+   "fr": {
+    "q": "Les échecs à l’examen de conduite sur la route peuvent résulter de:",
+    "answers": [
+     "Manque de compétence et de contrôle",
+     "Des actions dangereuses",
+     "Difficulté à obéir aux règles de la circulation",
+     "Tout ou partie des autres réponses mentionnées ci-après"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Road test failures may result from:",
+    "answers": [
+     "Unsafe actions",
+     "Difficulty obeying traffic laws",
+     "All answers are correct",
+     "Lack of skill and control"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules2-31",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-31.png",
+   "fr": {
+    "q": "Quelles mesures devez-vous entreprendre lorsque de vos freins ne répondent pas?",
+    "answers": [
+     "Appuyez fermement sur la pédale de frein jusqu’au déclic",
+     "Utilisez votre frein de secours et klaxonnez pour avertir les autres conducteurs en même temps que cherchez un point de collision douce",
+     "Actionner rapidement la pédale de frein et passez à une vitesse inferieure",
+     "Faites signe à l'agent police le plus proche et appelez à l'aide"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "What actions should be taken when a vehicle’s brakes fail?",
+    "answers": [
+     "Press on the brakes as hard as possible until they re-engage",
+     "Wave down the nearest police officer and shout for help",
+     "Pump the brakes rapidly and shift into a lower gear",
+     "Use the emergency brake and honk loudly to warn other drivers while looking for a soft collision point"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules2-7",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-7.png",
+   "fr": {
+    "q": "Un piéton qui traverse dans le sens inverse d’un symbole de main clignotante ou continue doit:",
+    "answers": [
+     "Tenter sa chance et traverser",
+     "Ne pas commencer à traverser la route. S’il a déjà commencé à traverser lorsque le signal de la main apparaît, il devrait aller aussi vite que possible vers une zone sûre",
+     "Ne prêter aucune attention",
+     "Traverser lentement"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Pedestrians facing a flashing or steady red hand symbol should:",
+    "answers": [
+     "Wave at the red hand in order to be polite",
+     "Cross slowly",
+     "Race across the intersection as quickly as possible",
+     "Not begin to cross the roaIf they have already begun to cross, they should finish crossing quickly and safely"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-40",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-40.png",
+   "fr": {
+    "q": "En tournant à gauche sur une route à sens unique vers une route à sens unique, vous devez:",
+    "answers": [
+     "Tourner de la voie de droite vers la voie de droite",
+     "Tournez de la voie de droite à la voie de gauche",
+     "Tournez de la voie de gauche vers la voie de droite",
+     "Tourner de la voie de gauche vers la voie de gauche"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When turning left onto a one-way road to a one-way road you must:",
+    "answers": [
+     "Turn from the right curb lane to the right curb lane",
+     "Turn from the right curb lane to the left curb lane",
+     "Turn from the left curb lane to the right curb lane",
+     "Turn from the left curb lane to the left curb lane"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-33",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-33.png",
+   "fr": {
+    "q": "S'il ya des lignes de continuité à droite de votre véhicule dans la voie où vous circulez, que devez-vous faire?",
+    "answers": [
+     "Vous devez intégrer le flot de circulation en direction de votre droite",
+     "Vous n'êtes pas obligé de faire quoi que ce soit, sauf si vous voulez sortir de la route. Votre voie n'est pas affectée.",
+     "Vous devez changer de voie parce que votre voie mène à la sortie ou se termine",
+     "Vous devez intégrer le flot de circulation en direction de votre gauche"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When driving on a highway near an exit ramp, what should drivers do if there are continuity lines to the right of their lane?",
+    "answers": [
+     "They must merge with the traffic to their right",
+     "They are not required to do anything unless they want to exit; the lane is unaffected",
+     "They must exit because their lane is ending",
+     "They must merge with the traffic to their left"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules2-1",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-1.png",
+   "fr": {
+    "q": "Un signal lumineux rouge avec une flèche verte à une intersection indique:",
+    "answers": [
+     "Arrêtez-vous et attendez que le signal vert avant de tourner dans le sens de la flèche",
+     "La flèche verte est un signal pour les piétons seulement",
+     "Traversez avec prudence dans le sens de la flèche",
+     "Arrêtez-vous et traversez ensuite"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "A traffic signal with a red light and a green arrow indicates:",
+    "answers": [
+     "The green arrow is for pedestrians only",
+     "Stop and then proceed",
+     "Stop and wait for a green light before turning in the direction of the arrow",
+     "Proceed with caution in the direction of arrow"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules2-27",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules2-27.jpg",
+   "fr": {
+    "q": "Le permis de stationnement accessible :",
+    "answers": [
+     "Permet de stationner partout pendant les périodes spécifiées",
+     "Permet de stationner dans l'espace désigné, même si la personne handicapée n’est pas un passager du véhicule",
+     "Il donne à chaque membre de votre famille le droit de stationner dans une place de stationnement réservée aux personnes handicapées",
+     "Délivré à une personne, permet au véhicule sur lequel il est affiché de stationner dans un espace désigné stationnement pour personnes handicapées"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "The Accessible Parking Permit?",
+    "answers": [
+     "Permits the person with the disability to park anywhere, including areas signed, “No Parking”",
+     "Allows drivers to park in a disabled parking space even if the person with the disability is a not passenger",
+     "Issued to an individual, entitles the vehicle in which it is displayed to be parked in a designated disabled parking space",
+     "All answers are correct"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-12",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-12.png",
+   "fr": {
+    "q": "Par beau temps, vous êtes tenu de garder une distance sécuritaire avec le véhicule qui vous précède. Vous devez garder au moins:",
+    "answers": [
+     "Une distance de deux secondes derrière l'autre véhicule",
+     "Une distance équivalente à sept voitures derrière l'autre véhicule",
+     "Une distance d’une seconde derrière l'autre véhicule",
+     "Une distance équivalente à cinq voitures derrière l'autre véhicule"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "In good weather conditions drivers are required to keep a safe distance behind the vehicle in front. Drivers should keep at least:",
+    "answers": [
+     "Two to three second’s distance behind the other vehicle",
+     "Seven car lengths behind the other vehicle",
+     "One second’s distance behind the other vehicle",
+     "Five cars length behind the other vehicle"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-24",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-24.png",
+   "fr": {
+    "q": "Les règles suivantes s’appliquent aux titulaires de permis de catégorie G1 et G2 :",
+    "answers": [
+     "Toutes les réponses",
+     "Chaque personne dans le véhicule doit porter une ceinture de sécurité",
+     "Votre taux d'alcoolémie doit être nul",
+     "Vous ne pouvez pas conduire si vous avez consommer de l'alcool"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "Rules for both G1 & G2 license holders include:",
+    "answers": [
+     "Drivers must not operate a motor vehicle if they have been drinking alcohol",
+     "Drivers’ blood alcohol must be zero",
+     "Each person in the vehicle must wear a seat belt",
+     "All of the answers are correct"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-32",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-32.jpg",
+   "fr": {
+    "q": "Si vous avez une crevaison en avant, le véhicule va s’incliner fortement vers:",
+    "answers": [
+     "Le coté de la roue crevée",
+     "Le côté droit",
+     "Le côté de la chaussée",
+     "Le côté gauche"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "If a front tire goes flat, the vehicle will pull strongly to:",
+    "answers": [
+     "The side that has the flat tire",
+     "The right side",
+     "The side of the road",
+     "The left side"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-35",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-35.png",
+   "fr": {
+    "q": "L'aquaplanage peut causer le dérapage de votre véhicule. Le terme «aquaplanage» signifie:",
+    "answers": [
+     "La glace sur la chaussée",
+     "La crevaison",
+     "La pression des pneus est trop élevée",
+     "Vos pneus glissent sur la surface de l'eau, comme des skis nautiques"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Hydroplaning can cause vehicles to skid. The term \"hydroplaning\" occurs when:",
+    "answers": [
+     "The vehicle encounters black ice on the roadway",
+     "The vehicle develops a flat tire",
+     "The vehicle’s tires ride on top of the water, as if they were water skis",
+     "The vehicle’s tire pressure is too high"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-1",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-1.jpg",
+   "fr": {
+    "q": "A15 points d'inaptitude, votre permis sera suspendu pendant 30 jours. Après la suspension, le nombre de points dans votre dossier de conducteur sera réduite à:",
+    "answers": [
+     "Dix",
+     "Cinq",
+     "Trois",
+     "Sept"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "At 15 demerit points a driver’s license will be suspended for 30 days. After the suspension, the number of demerit points on a fully-licensed driver's record will be reduced to:",
+    "answers": [
+     "Ten",
+     "Seven",
+     "Five",
+     "Three"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-20",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-20.png",
+   "fr": {
+    "q": "Que devez-vous faire quand une voiture est arrêtée à un passage pour piétons pour permettre à un piéton de traverser?",
+    "answers": [
+     "Dépassez la voiture arrêtée sur la gauche",
+     "Klaxonnez pour que le conducteur de la voiture immobilisée circule",
+     "Dépassez la voiture immobilisée vers la droite",
+     "Ne dépasser aucun véhicule a 30 mètres d'un passage pour piétons"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "What should drivers do when a car is waiting to allow a pedestrian to cross at a marked crosswalk?",
+    "answers": [
+     "They should pass to the right of the car",
+     "They should honk so that the car will drive on",
+     "They should wait: drivers must not pass any vehicle within 30 m of a pedestrian crosswalk",
+     "They should pass to the left of the car"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-15",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-15.png",
+   "fr": {
+    "q": "Lors de la descente d'une colline escarpée, une pratique de conduite bonne et sûre est de:",
+    "answers": [
+     "Rétrograder et utilisez à moteur pour aider au freinage",
+     "Placez le levier de vitesses au point mort",
+     "Relâchez l'embrayage et la côte",
+     "Coupez le contact"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "When descending a steep hill, a good, safe driving practice is to:",
+    "answers": [
+     "Gear down, using the motor to assist in braking",
+     "Place the vehicle into neutral",
+     "Turn off the ignition",
+     "Engage the clutch and coast"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-27",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-27.jpg",
+   "fr": {
+    "q": "Ce que vous ne pouvez pas voir a l'arrière du véhicule et à travers vos rétroviseurs latéraux se trouve dans votre",
+    "answers": [
+     "La zone sombre",
+     "La zone de danger",
+     "La zone de sécurité",
+     "L’angle mort"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Objects that cannot be seen in a vehicle’s rear and side view mirrors are said to be in the vehicle's:",
+    "answers": [
+     "Dark area",
+     "Danger zone",
+     "Safe zone",
+     "Blind spot"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-22",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-22.jpg",
+   "fr": {
+    "q": "Sauf si vous voulez tourner à gauche ou dépasser un autre véhicule, vous devez:",
+    "answers": [
+     "Conduire sur l'accotement de l'autoroute",
+     "Rester sur la droite de la chaussée ou dans la voie de droite sur routes à voies multiples",
+     "Conduire dans le centre de la chaussée",
+     "Toujours conduire sur la voie de gauche"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Unless turning left or passing another vehicle, drivers should:",
+    "answers": [
+     "Keep to the right of the road or in the right-hand lane on multi-lane roads",
+     "Drive on the right shoulder of the roadway",
+     "Keep to the left of the road or in the left-hand lane on multi-lane roads",
+     "Drive in the center of the roadway"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-33",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-33.png",
+   "fr": {
+    "q": "Les conducteurs ayant obtenu leur permis en vertu du Programme de permis de conduire par étapes ne sont pas autorisés à conduire un véhicule:",
+    "answers": [
+     "Pendant la journée",
+     "Sans superviseur",
+     "Lorsqu’ils ont consommé de l’alcool",
+     "Avec un taux d'alcoolémie supérieur mg .08/80 5 au mg"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "Drivers licensed under the Graduated Driver License Program are restricted from operating a vehicle:",
+    "answers": [
+     "without a supervisor",
+     "with a blood alcohol level over .08 %",
+     "when any amount of alcohol has been consumed",
+     "during daytime hours"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-30",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-30.png",
+   "fr": {
+    "q": "Que devez-vous faire lorsque vous sortez d’une autoroute?",
+    "answers": [
+     "Faites ce que le véhicule qui vous précède fait",
+     "Signalez et puis s'arrêtez votre véhicule pour attendre une circulation",
+     "Signalez, puis accélérer en douceur pour intégrer le flot de la circulation, puis passez dans la voie de sortie",
+     "Signalez votre intention, passez dans la voie de décélération, réduisez graduellement la vitesse et respectez les panneaux de sortie"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "What should drivers do when exiting a freeway?",
+    "answers": [
+     "Signal, then stop to wait for an opening in traffic",
+     "Do what the vehicle ahead does",
+     "Signal and accelerate while merging smoothly into the exit lane",
+     "Signal, move into the deceleration lane, reduce speed gradually and obey exit signs"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-16",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-16.png",
+   "fr": {
+    "q": "Vous devez utiliser les feux de croisement lorsque vous conduisez un véhicule la nuit, lorsque vous:",
+    "answers": [
+     "Les phares d'un autre véhicule roulant en sens inverse vous éblouissent",
+     "Croisez ou suivez un autre véhicule",
+     "Approchez d'une intersection",
+     "Un autre conducteur atténue ses lumières"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Drivers must switch to low beam headlights while driving a vehicle at night if:",
+    "answers": [
+     "Another driver dims his lights",
+     "Blinded by the headlights of an approaching vehicle",
+     "Approaching an oncoming vehicle or following another vehicle",
+     "Approaching an intersection"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-23",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-23.png",
+   "fr": {
+    "q": "Lorsque vous décidez de faire demi-tour, votre première préoccupation devrait être de vérifier:",
+    "answers": [
+     "Rayon de virage du bord du trottoir",
+     "Si cela est permis",
+     "Les conditions météorologiques",
+     "Hauteur du bord du trottoir"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When deciding to make a U turn, drivers must first observe:",
+    "answers": [
+     "The turning radius of the road",
+     "Posted traffic regulations",
+     "The height of the curbs at the sides of the road",
+     "Weather conditions"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-8",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-8.png",
+   "fr": {
+    "q": "Par mauvais temps, tels que la pluie, la neige, la fumée et le brouillard, utilisez vos phares",
+    "answers": [
+     "Aucune importance",
+     "Feux de route",
+     "Ne pas allumer les phares",
+     "Feux de croisement"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "During poor weather conditions such as rain, snow, smoke and fog, which beam should headlights be on:",
+    "answers": [
+     "High beam",
+     "Headlights should not be used under these conditions",
+     "It doesn’t matter, just have the headlights on",
+     "Low beam"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-13",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-13.png",
+   "fr": {
+    "q": "Sauf indication contraire, la limite de vitesse maximale permise sur la route à l'extérieur de la ville, d’un village ou d’une zone bâtie est la suivante:",
+    "answers": [
+     "80 km/h",
+     "50 km/h",
+     "60 km/h",
+     "100 km/h"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "Unless otherwise posted, the maximum speed limit allowed on a highway outside a city, town, village or built-up area is:",
+    "answers": [
+     "80 km/h",
+     "60 km/h",
+     "50 km/h",
+     "100 km/h"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-21",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-21.jpg",
+   "fr": {
+    "q": "Une ligne discontinue à gauche de la voie où vous circulez signifie:",
+    "answers": [
+     "Dépasser à tout moment",
+     "Dépassez seulement quant il fait jour",
+     "Vous pouvez dépasser si la voie est libre",
+     "Ne dépasser jamais"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "A broken line to the left of a lane means:",
+    "answers": [
+     "Drivers may pass at any time",
+     "Drivers must not pass",
+     "Drivers may pass if the way is clear",
+     "Drivers may pass only during day light hours"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-28",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-28.png",
+   "fr": {
+    "q": "Si vous ne fournissez pas ou refusez de fournir un échantillon d'haleine ou de sang lorsque la police vous le demande:",
+    "answers": [
+     "Vous recevez un avertissement qui sera inscrit sur votre dossier de conduite",
+     "Votre permis sera suspendu immédiatement pour 7 jours",
+     "Votre permis sera suspendu immédiatement pour 30 jours",
+     "Votre permis sera suspendu immédiatement pour 90 jours"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "Drivers who fail or refuse to give a breath or blood sample when asked by police:",
+    "answers": [
+     "Will have their license suspended immediately for 90 days",
+     "Will receive a warning letter by mail",
+     "Will have their license suspended immediately for 30 days",
+     "Will have their license suspended immediately for 7 days"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-9",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-9.jpg",
+   "fr": {
+    "q": "Lorsque vous garez votre véhicule en file dans une pente ou une cote:",
+    "answers": [
+     "Braquez vos roues avant vers la gauche et appliquez le frein à main",
+     "Appliquez votre frein de stationnement seulement",
+     "Laissez vos roues avant parallèles en bordure du trottoir",
+     "Braquez les roues avant vers le trottoir ou vers la droite"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When parked facing downhill:",
+    "answers": [
+     "The front wheels must be turned towards the curb or right shoulder",
+     "The front wheels must be parallel to the curb",
+     "The direction of the wheels doesn’t matter as long as the parking brake must be set",
+     "The front wheels must be turned to the left and the parking brake must be set"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-26",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-26.png",
+   "fr": {
+    "q": "Quand un «X» rouge est indiqué sur une voie de circulation:",
+    "answers": [
+     "Faites un arrêt immédiatement",
+     "«X» rouge pour les piétons seulement",
+     "Un conducteur ne doit entrer ou rester dans cette voie",
+     "Feu de signalisation devant"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "When a red \"X\" is indicated over a driving lane:",
+    "answers": [
+     "The red \"X\" applies only to pedestrians",
+     "Drivers must not enter or remain in that lane",
+     "There is a traffic light ahead",
+     "Drivers must stop immediately"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-5",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-5.png",
+   "fr": {
+    "q": "La plupart des dérapages surviennent lorsque le conducteur:",
+    "answers": [
+     "Roule trop vite",
+     "Accélère trop vite",
+     "Toutes les réponses",
+     "Frein a fond"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "Skids usually result from:",
+    "answers": [
+     "All of the answers are correct",
+     "Hard Braking",
+     "Accelerating too quickly",
+     "Driving too fast"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-39",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-39.png",
+   "fr": {
+    "q": "Un virage à trois points commence à partir ___________ de la route.",
+    "answers": [
+     "Centre",
+     "Tout côté",
+     "Côté gauche",
+     "Côté extrême droit"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "A three-point turn starts from the ___________ of the road.",
+    "answers": [
+     "Any side",
+     "Left side",
+     "Center",
+     "Far right side"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-18",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-18.png",
+   "fr": {
+    "q": "Le signe de la main et du bras pour ralentir ou arrêter est indiqué par:",
+    "answers": [
+     "Le bras étendu hors de la voiture et droit",
+     "Le bras hors du véhicule et vers le haut",
+     "Le bras hors du véhicule et vers le bas",
+     "Mouvement circulaire"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "The hand-and-arm signal for slowing or stopping is indicated by:",
+    "answers": [
+     "Circular motion of the arm",
+     "Arm straight out the window",
+     "Arm out and up",
+     "Arm out and down"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-37",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-37.png",
+   "fr": {
+    "q": "Le signal de la main et du bras pour le virage à gauche est indiqué par:",
+    "answers": [
+     "Bras levé et sorti",
+     "Bras sorti et vers le bas",
+     "Mouvement circulaire du bras",
+     "Bras droit sorti par la fenêtre"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "The hand-and-arm signal for left turn is indicated by:",
+    "answers": [
+     "Arm out and up",
+     "Arm straight out the window",
+     "Arm out and down",
+     "Circular motion of the arm"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-29",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-29.jpg",
+   "fr": {
+    "q": "Combien de jours les nouveaux résidents de l'Ontario ont-ils pour immatriculer leurs véhicules?",
+    "answers": [
+     "30 jours",
+     "60 jours",
+     "90 jours",
+     "120 jours"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "How many days do new Ontario residents have to register their vehicles?",
+    "answers": [
+     "120 days",
+     "30 days",
+     "90 days",
+     "60 days"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-38",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-38.png",
+   "fr": {
+    "q": "A n'importe quelle intersection où vous voulez tourner à gauche ou à droite ...?",
+    "answers": [
+     "Si vous tournez à gauche, vous devez attendre que la circulation approchante passe",
+     "Tous ceux-ci",
+     "Si vous tournez à gauche ou à droite, vous devez attendre que les piétons traversent",
+     "Si vous tournez à droite, vous devriez vérifier votre angle mort pour les cyclistes qui approchent par derrière"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "At any intersection where you want to turn left or right...?",
+    "answers": [
+     "If you are turning left, you must wait for approaching traffic to pass",
+     "If you are turning left or right, you must wait for pedestrians to cross",
+     "If you are turning right, you should check your blind spot for cyclists approaching from behind",
+     "All of these"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-7",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-7.jpg",
+   "fr": {
+    "q": "Si un pneu éclate:",
+    "answers": [
+     "Gardez le pied sur le frein et dirigez le volant à gauche",
+     "Relâchez l'accélérateur pour ralentir et diriger le volant fermement dans la direction où vous voulez aller",
+     "Freinez avec force",
+     "Gardez le pied sur le frein et dirigez le volant à droite"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "If a tire blows out, drivers should:",
+    "answers": [
+     "Apply the brake and steer to left",
+     "Release the gas pedal to slow down and steer the vehicle firmly in the direction they want to go",
+     "Apply the brake and steer to right",
+     "Brake quickly, as hard as the brakes are able to work"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-4",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-4.png",
+   "fr": {
+    "q": "Le plus proche qu’un conducteur peut stationner à une prise d’eau d'incendie est de:",
+    "answers": [
+     "3 mètres",
+     "5 mètres",
+     "6 mètres",
+     "2 mètres"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "The nearest a driver may park to a fire hydrant is:",
+    "answers": [
+     "3 metres",
+     "5 metres",
+     "6 metres",
+     "2 metres"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-14",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-14.jpg",
+   "fr": {
+    "q": "Avant de reprendre la route suite à une position de stationnement:",
+    "answers": [
+     "Assurez-vous que la voie est libre de toute circulation et réintégrez rapidement la circulation",
+     "Klaxonnez et réintégrez la circulation",
+     "Toujours activer votre clignotant gauche et assurez-vous que la voie est libre de toute circulation, et réintégrer la circulation seulement quand il est sécuritaire de le faire",
+     "Activez vos clignotants et réintégrez la circulation"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "Before moving from a parked position:",
+    "answers": [
+     "Always signal and check mirrors and blind spot for traffic; enter the live lane of traffic only when it is safe to do so",
+     "Signal and enter the live lane of traffic",
+     "Honk loudly and quickly enter the live lane of traffic",
+     "Check for other traffic and slowly enter the live lane of traffic"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-36",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-36.png",
+   "fr": {
+    "q": "Combien de points de pénalité seront inscrits sur le permis de conduire d'un conducteur qui n'utilise pas un siège auto pour enfant ou un rehausseur comme l'exige la loi ?",
+    "answers": [
+     "Deux points",
+     "Cinq points",
+     "Six points",
+     "Trois points"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "How many demerit points will be recorded against a driver's license if a driver fails to use a child car seat or booster seat as required by law?",
+    "answers": [
+     "Five points",
+     "Two points",
+     "Three points",
+     "Four points"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-17",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-17.png",
+   "fr": {
+    "q": "Il est plus dangereux de rouler à la vitesse maximale la nuit que pendant la journée parce que:",
+    "answers": [
+     "Votre temps de réaction est plus lent la nuit",
+     "Vous ne pouvez pas voir aussi loin, même avec des phares allumés",
+     "Certains conducteurs circulent irrégulièrement avec les feux de stationnement seulement",
+     "Les routes sont plus susceptibles d'être glissantes dans la nuit"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "It is more dangerous to drive at the maximum speed limit at night than during the day because:",
+    "answers": [
+     "Some drivers unlawfully drive with parking lights only",
+     "Drivers’ reaction time is slower at night",
+     "The roadways are more apt to be slippery at night",
+     "Drivers cannot see as far ahead, even with headlights"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-19",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-19.png",
+   "fr": {
+    "q": "A la rencontre des véhicules qui circulent en sens inverse dont les phares sont éblouissant la nuit:",
+    "answers": [
+     "Ouvrez et fermez les yeux rapidement",
+     "Activez les feux de route de votre véhicule",
+     "Fixez les phares du véhicule qui s'approche",
+     "regardez devant vous et vers le haut, un peu à droite des phares"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When approaching vehicles that leave their high beams on at night, drivers should:",
+    "answers": [
+     "Look at the headlights of the approaching vehicle",
+     "Open and shut their eyes continuously and rapidly",
+     "Turn their lights on high beam as well",
+     "Look up beyond and slightly to the right of the oncoming lights"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-6",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-6.png",
+   "fr": {
+    "q": "Les feux de stationnement sont utilisés",
+    "answers": [
+     "Lorsque vous conduisez dans la rue bien éclairée",
+     "À n'importe quel moment",
+     "Lorsque vous conduisez dans un épais brouillard",
+     "Pour le stationnement seulement"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "When is it permissible to use only the parking lights on a vehicle?",
+    "answers": [
+     "Only when parked",
+     "At any time",
+     "When driving on a well-lit street",
+     "When driving in heavy fog"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-25",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-25.png",
+   "fr": {
+    "q": "Que doit faire un conducteur avant de s’engager sur une route à partir d'un chemin privé ou d’une allée/entrée?",
+    "answers": [
+     "Céder le passage à tous les véhicules qui circulent sur la route",
+     "Klaxonner et avancer avec prudence",
+     "Faire un signe de la main puis s’engager sur la route",
+     "Entrez ou traverser la route le plus rapidement possible"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "What must drivers do before entering a highway from a private road or driveway?",
+    "answers": [
+     "Honk loudly and proceed with caution",
+     "Enter or cross the highway as quickly as possible",
+     "Make the appropriate hand signal then take the right-of-way",
+     "Yield right-of-way to all vehicles approaching on the highway"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-2",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-2.png",
+   "fr": {
+    "q": "Dans toutes les conditions, vous devriez rouler à une vitesse qui vous permet de:",
+    "answers": [
+     "Vous arrêter à moins de 60 m",
+     "Vous arrêter à une distance sécuritaire",
+     "Vous arrêter à moins de 150 m",
+     "Vous arrêter à moins de 90 m"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "Under all conditions drivers should travel at a speed that will allow them to:",
+    "answers": [
+     "Stop within 90 m",
+     "Stop within a safe distance",
+     "Stop within 60 m",
+     "Stop within 150 m"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-10",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-10.png",
+   "fr": {
+    "q": "Lorsqu'un autre véhicule veut vous dépasser:",
+    "answers": [
+     "Faites signe à l'autre conducteur de ne pas dépasser",
+     "Vous devez vous déplacer vers la droite et le laisser vous dépasser",
+     "Accélérez pour rendre le dépassement impossible",
+     "Déplacez-vous vers la gauche pour empêcher le dépassement"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "When another vehicle attempts to pass:",
+    "answers": [
+     "Drivers should move to the right and let it pass",
+     "Drivers should tap their brakes to tell the other driver not to pass",
+     "Drivers should move to the left to prevent passing",
+     "Drivers should accelerate so that passing is not necessary"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-34",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-34.png",
+   "fr": {
+    "q": "Vous ne devez pas suivre un véhicule d'urgence dont la sirène ou les clignotants fonctionnent à une distance de:",
+    "answers": [
+     "150 mètres",
+     "100 mètres",
+     "50 mètres",
+     "250 mètres"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "What is the minimum following distance drivers must maintain from an emergency vehicle that has its lights or sirens on?",
+    "answers": [
+     "50 m",
+     "150 m",
+     "250 m",
+     "100 m"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "rules3-31",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-31.jpg",
+   "fr": {
+    "q": "Combien de points d'inaptitude seront-ils inscrits dans votre dossier de conduite si vous quittez les lieux d'une collision?",
+    "answers": [
+     "4 points",
+     "7 Points",
+     "5 Points",
+     "10 Points"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "How many demerit points will be recorded against a driver's license if the driver fails to remain at the scene of a collision?",
+    "answers": [
+     "10 Points",
+     "5 Points",
+     "7 Points",
+     "4 Points"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "rules3-40",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-40.png",
+   "fr": {
+    "q": "Si vous inversez vers la gauche ...?",
+    "answers": [
+     "Tourner votre corps et votre tête vers la gauche et regarder par-dessus votre épaule gauche",
+     "Tourner votre corps et votre tête vers la droite et regarder par-dessus votre épaule droite"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "If you are reversing to the left...?",
+    "answers": [
+     "Turn your body and head to the left and look over your left shoulder",
+     "Turn your body and head to the right and look back over your right shoulder"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "rules3-3",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-3.png",
+   "fr": {
+    "q": "Si votre véhicule tombe en panne sur une autoroute de la série 400, vous devez:",
+    "answers": [
+     "Klaxonner et demander de l'assistance",
+     "Vous ranger au bord de la route, activer vos feux de détresse et attendre de l'assistance",
+     "Sortir et essayer d'agiter la circulation routière autour de votre véhicule",
+     "Sortir et marcher pour obtenir de l'assistance"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "If a vehicle becomes disabled on a 400-series highway, the driver should:",
+    "answers": [
+     "Honk the horn in order to signal for help",
+     "Get out and try to wave highway traffic around the vehicle",
+     "Get out and walk to get help",
+     "Pull over, turn on the emergency flashers and wait for help"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "rules3-11",
+   "category": "rules",
+   "chapter": null,
+   "image": "assets/images/rules3-11.png",
+   "fr": {
+    "q": "Si les roues de votre véhicule quittent la route.",
+    "answers": [
+     "Toutes les réponses",
+     "Relâchez l'accélérateur pour ralentir",
+     "Lorsque vous aurez repris la maîtrise de votre véhicule, tournez le volant vers la route",
+     "Agrippez le volant fermement et évitez les coups de frein brusques"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "If a vehicle’s wheels go off the paved road, what should a driver do?",
+    "answers": [
+     "Release the gas pedal, allowing the vehicle to slow down naturally",
+     "Keep the vehicle under control and steer back onto the paved road",
+     "All of the answers are correct",
+     "Grip the steering wheel firmly and avoid heavy braking"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg1-18",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-18.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Chaussée rétrécie",
+     "Route glissante lorsqu'elle est mouillée",
+     "Intersection cachée devant",
+     "Route sinueuse devant"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Winding road ahead",
+     "Narrow road ahead",
+     "Road slippery when wet",
+     "Hidden intersection ahead"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-17",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-17.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Interdit d’entrée sauf à la circulation locale",
+     "Signifie un rond-point devant",
+     "Panneau de signalisation de l'interdiction",
+     "Interdit d’entrée dans la chaussée"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Means a traffic circle ahead",
+     "Do not enter roadway",
+     "Do not enter unless local traffic",
+     "Prohibited sign"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-26",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-26.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "La route tourne à droite",
+     "Deux voies devant: les deux voies convergent dans la même direction",
+     "La route tourne à gauche",
+     "Fusion à venir"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Two lanes ahead: both lanes travel in the same direction",
+     "Road turns to the right",
+     "Merge Ahead",
+     "Road turns to the left"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-4",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-4.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Travaux routiers devant",
+     "Zone de l'école devant",
+     "Un panneau qui signale la construction remplaçant un signaleur en service",
+     "Panneau réglementaire indiquant la réduction de vitesse"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "A construction sign replacing flagman on duty",
+     "Regulatory sign-reduce speed",
+     "School area ahead",
+     "Road work ahead"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-8",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-8.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Panneau de destination. Indique les directions vers les villes et les métropoles voisines",
+     "Panneau signalant les piétons",
+     "Attention zones scolaires où les enfants jouent",
+     "Parc provincial"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Destination board. Shows directions to nearby towns and cities",
+     "Pedestrian control sign",
+     "School zone watch for children playing",
+     "Provincial park"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-12",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-12.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "La route devant est divisée en deux routes distinctes par un terre-plein",
+     "Pont étroit",
+     "Fin de la route à quatre voies",
+     "Route en construction"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Divided highway ends",
+     "Road under construction",
+     "Narrow bridge ahead",
+     "Divided highway begins: traffic travels in both directions on separated roads ahead"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-20",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-20.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Panneau signalant une aire de jeux",
+     "Panneau signalant une zone scolaire",
+     "Panneau signalant les enfants",
+     "Enfants jouant dans un quartier résidentiel"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Direction sign for children",
+     "It warns that you are coming to a school zone",
+     "Playground zone sign-",
+     "Children playing in residential area"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg1-29",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-29.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Attention: passage d'animaux",
+     "Stationnement de motoneige à venir",
+     "Parking pour vélos autorisé",
+     "Les motoneiges traversent cette route"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Snowmobiles cross this road",
+     "Caution: Animal Crossing",
+     "Bicycle parking permitted",
+     "Snowmobile parking ahead"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-3",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-3.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Véhicule lent sur la route circulant à moins de 40 km/h",
+     "Panneau d'arrêt devant",
+     "Céder le passage",
+     "Impasse devant"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Yield right-of-way",
+     "Stop sign ahead",
+     "Dead end street ahead",
+     "Slow moving vehicle, the vehicle ahead will be travelling at 40 km/h or less"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-23",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-23.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route sinueuse",
+     "Courbe raide ou virage dans le sens de la flèche",
+     "Gardez la gauche",
+     "Danger, fin de la route"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Keep to left",
+     "Sharp turn or bend in the road in the direction of the arrow",
+     "Danger, road ends",
+     "Winding road ahead"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg1-22",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-22.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Gardez la droite",
+     "Interdit de passer",
+     "Gardez la gauche",
+     "Sens interdit"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Do not enter this road",
+     "Keep to left",
+     "Keep to right",
+     "Do not pass"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-13",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-13.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Stationnement interdit des flèches vers le coin",
+     "Panneau d’usage de la voie permettant tous les virages, y compris le virage à gauche",
+     "Un préavis de danger",
+     "Le conducteur sur cette voie doit tourner à droite"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Lane usage sign permitting all turns including left",
+     "Advance warning of danger",
+     "No parking from arrows to corner",
+     "The driver in this lane must turn right"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-10",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-10.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Pont ou viaduc",
+     "Usine, ralentissez",
+     "Dos d'âne ou pavé inégal sur la chaussée",
+     "Zone de travaux"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Bump or uneven pavement on the road ahead",
+     "Construction zone",
+     "Factory, slow down",
+     "Bridge or Viaduct"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-28",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-28.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Intersection à venir",
+     "La surface pavée se termine devant",
+     "Pont à venir",
+     "Route étroite à venir"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Narrow road ahead",
+     "Paved surface ends ahead",
+     "Intersection ahead",
+     "Bridge Ahead"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg1-2",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-2.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Gardez la droite de l'îlot de circulation",
+     "La route tourne à droite puis à gauche",
+     "Dépassez par la droit",
+     "Route sinueuse devant"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Pass other traffic on the right",
+     "Keep to the right of the traffic island",
+     "Winding road ahead",
+     "Road turns right then left"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg1-19",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-19.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route pour les gros camions",
+     "Aucun camion",
+     "Itinéraire pour camions",
+     "Panneau de signalisation de permission"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "No trucks",
+     "Route for large trucks",
+     "Truck route",
+     "Permissive sign"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-9",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-9.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Les Véhicules lents circulant sur la route à plusieurs voies doivent rester à droite",
+     "Attention passage des autobus scolaires",
+     "Panneau de passage pour écoliers",
+     "Intersection X des véhicules scolaires"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "School crosswalk sign",
+     "Caution school bus crossing",
+     "Slow traffic on multi-lane roads must keep right",
+     "X intersection for school vehicles"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg1-7",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-7.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Dos d'âne à 120 mètres",
+     "Feux de circulation devant. Ralentissez.",
+     "Panneau d'arrêt à 150 mètres",
+     "Passage à niveau"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Stop sign 150 meters ahead",
+     "Bump 120 meters ahead",
+     "Railway crossing ahead",
+     "Traffic lights ahead. Slow down"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-6",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-6.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Interdit de tourner pour aller dans le sens opposé. (Demi-tour)",
+     "Aucun virage à droite autorisé",
+     "Route glissante lorsqu'elle est mouillée",
+     "Aucun virage à gauche autorisé"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "No left turn permitted",
+     "Do not turn to go in the opposite direction. (U-turn)",
+     "Road slippery when wet",
+     "No right turn permitted"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg1-16",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-16.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Zone d'école devant",
+     "Passage à niveau",
+     "Vous avez la priorité de passage",
+     "Cédez le passage aux autres véhicules dans l'intersection ou à proximité"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "You have the right-of-way",
+     "Railway crossing ahead",
+     "School area ahead",
+     "You must let traffic in the intersection or close to it go first"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-1",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-1.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Panneau de signalisation de dos d'âne à 150 mètres",
+     "Vous devez marquer un arrêt complet",
+     "Ne vous arrêtez que si d'autres véhicules s'approchent",
+     "Panneau d'arrêt à 150 mètres"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "You must come to a complete stop",
+     "Bump sign 150 meters",
+     "Stop sign 150 meters",
+     "Stop only if others vehicles are approaching"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-21",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-21.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Je ralenti ou d'arrête",
+     "Vous pouvez me dépasser",
+     "Je tourne à droite",
+     "Je tourne à gauche"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "I am turning right",
+     "You may pass me",
+     "I am turning left",
+     "I am slowing or stopping"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-5",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-5.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Ne pas tourner à droite à l'intersection",
+     "Vous vous approchez d'un îlot",
+     "Intersection cachée devant",
+     "Interdit de tourner à gauche dans l'intersection"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Hidden intersection ahead",
+     "Do not turn left at the intersection",
+     "Do not turn right at the intersection",
+     "You are approaching a traffic island"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg1-30",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-30.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Parking parallèle autorisé",
+     "Trafic à double sens",
+     "Dépassement permis",
+     "Courses de rue autorisées"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Street racing permitted",
+     "Parallel parking permitted",
+     "Two-way traffic",
+     "Passing permitted"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-14",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-14.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Interdit d’entrer dans l'intersection",
+     "Arrêtez interdit entre ces panneaux",
+     "S'arrêter aux panneaux d'arrêt dans le sens des flèches",
+     "Les véhicules qui viennent de l'angle indiqué doivent s'arrêter"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Need no stop for stop signs in direction of arrows",
+     "No entry into intersection",
+     "Vehicles approaching from the angle shown, must stop",
+     "Do not stop in the area between the signs"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-24",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-24.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Je tourne à gauche",
+     "Je tourne à droite",
+     "Je ralenti ou m'arrête",
+     "Je m'arrête"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "I am stopping",
+     "I am turning right",
+     "I am turning left",
+     "I am slowing or stopping"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg1-27",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-27.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Des courbes prononcées sur la route",
+     "Sortir à droite",
+     "Route sinueuse à venir",
+     "Passage pour piétons à venir"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Winding road ahead",
+     "Exit to the left",
+     "Crosswalk ahead",
+     "Sharp curves in the road"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg1-15",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-15.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Limite de vitesse pour les zones scolaires rurales",
+     "Vitesse maximale de 50 km /h à partir de ce panneau jusqu'à la prochaine sortie",
+     "Fin de la zone de 50 km par heure",
+     "Changement de la limite de vitesse devant"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Speed limit changes ahead",
+     "Speed limit for rural school zones",
+     "Maximum speed of 50 km/hour from this sign to next sign",
+     "End of 50 km per hour zone"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-25",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-25.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Je tourne à droite",
+     "Je ralenti ou m'arrête",
+     "Je tourne à gauche",
+     "Vous pouvez me dépasser"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "I am slowing or stopping",
+     "I am turning left",
+     "You may pass me",
+     "I am turning right"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg1-11",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg1-11.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Passage à niveau devant",
+     "Vous approchez d'une intersection à 4 voies",
+     "Vous approchez d'une zone de l'hôpital",
+     "Passage pour piétons devant"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "You are approaching a hospital zone",
+     "Pedestrian crosswalk ahead",
+     "Railway crossing ahead",
+     "You are approaching a 4-way intersection"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg2-2",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-2.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route cahoteuse devant",
+     "Fin de la chaussée dans 500 pieds",
+     "Contrôle de sécurité devant",
+     "Pente abrupte. Vous devrez peut-être rétrograder"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Pavement ends, 500 feet ahead",
+     "Bumpy road ahead",
+     "Steep hill ahead. You may need to use a lower gear",
+     "Safety check ahead"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg2-9",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-9.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Seulement autorisé aux bicyclettes",
+     "Les bicyclettes traversent la route",
+     "Stationnement pour bicyclettes",
+     "Interdit aux bicyclettes"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Bicycle not allowed ahead",
+     "Bicycle crossing ahead",
+     "Only bicycle permitted ahead",
+     "Bicycle parking here"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-18",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-18.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Zoo",
+     "Fin du passage piéton",
+     "Les chevreuils traversent régulièrement cette route; redoublez de prudence",
+     "Vue panoramique devant"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Wildlife preservation center ahead",
+     "Scenic view ahead",
+     "Zoo ahead",
+     "Deer regularly cross this road; be alert for animals"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-21",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-21.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Virage à droite autorisé",
+     "Route sinueuse avant",
+     "Légère courbure ou une courbe dans la route devant",
+     "Virage à droite seulement"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Slight bend or curve in the road ahead",
+     "Right turn allowed",
+     "Winding road ahead",
+     "Right turn only"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-12",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-12.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Défense de dépasser sur cette route",
+     "Stationnement interdit",
+     "Voie à sens unique",
+     "Entrée interdite"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Do not enter ahead",
+     "Do not pass on this road",
+     "One-way road only",
+     "No parking ahead"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-23",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-23.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Circulation à double voie devant",
+     "Défense de tourner pas à droite",
+     "La circulation se déplacer dans une seule direction ou Sens unique",
+     "Fin de la double voie"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Two way traffic ahead",
+     "Do not turn right",
+     "Two way traffic ends",
+     "Traffic may travel in one direction only"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-10",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-10.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Travaux routiers devant",
+     "Voie fermée devant",
+     "Début de la zone de construction",
+     "Travaux d'arpentage dans un kilomètre"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Road work ahead",
+     "Construction work one kilometre ahead",
+     "Construction zone begins",
+     "Construction work ends in one kilometre"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-24",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-24.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "La voie est seulement pour les virages à gauche à double voies",
+     "Circulation dans les deux sens devant",
+     "Début de la circulation en double sens",
+     "Fin de la double voie"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Two way traffic begins",
+     "Two way traffic ahead",
+     "Two way traffic ends",
+     "The lane is only for two-way left turns"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-13",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-13.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Défense de tourner à gauche pendant les heures indiquées",
+     "Vous pouvez tourner à gauche uniquement pendant le temps indiqué",
+     "Demi-tour interdit",
+     "Défense de tourner à droite pendant les heures indiquées"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Do not turn left during the times shown",
+     "Do not make a U turn",
+     "Do not turn right during the times shown",
+     "You may turn left only during the time shown"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-4",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-4.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Fin de la voie de droite",
+     "Intersection cachée devant",
+     "Vous approchez une colline escarpée",
+     "Passage pour piétons devant"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Hidden intersection ahead",
+     "Pedestrian crossing ahead",
+     "You are approaching steep hill",
+     "Right lane ends ahead"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-1",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-1.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Chaussée rétrécie",
+     "Intersection cachée",
+     "Route à chaussées séparées devant",
+     "Vous approchez d'une rue à sens unique"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Hidden intersection ahead",
+     "You are approaching a one-way street",
+     "Pavement narrows ahead",
+     "Divided highway ahead"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg2-7",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-7.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Panneau d’arrêt. Ralentissez",
+     "Cédez le passage",
+     "Véhicules circulant lentement devant",
+     "Impasse devant"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Yield right-of-way",
+     "Slow moving vehicle ahead",
+     "Dead end street ahead",
+     "Stop sign ahead. Slow down"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-30",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-30.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Tourner à droite seulement",
+     "Ne pas tourner à gauche",
+     "inverser la courbe vers la gauche",
+     "Tourner à gauche seulement"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Right turn only",
+     "Do not turn left",
+     "Left turn only",
+     "Reverse curve left"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-26",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-26.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Ne pas entrer",
+     "Ne pas traverser",
+     "Marchandises dangereuses interdites",
+     "Stationnement interdit"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Do not enter",
+     "No parking",
+     "Do not cross",
+     "Dangerous goods prohibited"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-3",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-3.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route cahoteuse",
+     "La chaussée est glissante lorsqu'elle est mouillée",
+     "Route sinueuse devant",
+     "Passage interdit"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Bumpy road ahead",
+     "Pavement is slippery when wet. Slow down and drive with caution",
+     "No passing ahead",
+     "Winding road ahead"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-16",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-16.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route interdite aux piétons",
+     "Fin du passage piéton",
+     "Permis aux piétons",
+     "Entrée interdite"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Pedestrian allowed",
+     "Cross walk ends",
+     "Do not enter",
+     "No pedestrians allowed on this road"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-28",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-28.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Zone montagneuse à venir",
+     "Il peut y avoir de l'eau qui coule sur la route",
+     "Zone de construction à venir",
+     "Attention: Pont à venir"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Caution: Bridge Ahead",
+     "Construction zone ahead",
+     "Mountainous zone ahead",
+     "There may be water flowing over the road"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-17",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-17.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route interdite aux bicyclettes",
+     "Interdit aux bicyclettes sauf celles portant un laissez-passer valide",
+     "Vous pouvez stationner votre bicyclette ici",
+     "Ne laissez pas votre bicyclette ici"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "No bicycles allowed on this road",
+     "You can park your bicycle here",
+     "Bicycle are not permitted unless you carry a valid pass",
+     "Do not leave your bicycle here"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-20",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-20.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route bifurquée",
+     "Impasse devant",
+     "Allée cachée devant",
+     "Impasse sur la droite"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Road branching off ahead",
+     "Dead end on the right",
+     "Hidden drive way ahead",
+     "Dead end ahead"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-8",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-8.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route en construction",
+     "La route à chaussées séparées à venir",
+     "Fin de la chaussée divisée",
+     "Pont étroit devant"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Divided highway ends",
+     "Narrow bridge ahead",
+     "Divided highway ahead",
+     "Road under construction"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-15",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-15.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Virage à droite seulement",
+     "Les feux clignotants sur les flèches indiquent la direction à suivre",
+     "Défense de tourner à droite",
+     "Virage à gauche seulement"
+    ],
+    "correct": 1
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Do not turn right",
+     "Left turn only",
+     "Flashing lights on the arrows show the direction to follow",
+     "Right turn only"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg2-14",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-14.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Défense de tourner à gauche",
+     "Seul le virage à droite est permis",
+     "Défense de tourner à droite",
+     "Défense de tourner à droite lorsque le feu est rouge à l'intersection"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Only right turn allowed",
+     "Do not turn left",
+     "Do not turn right",
+     "Do not turn right when facing a red light at the intersection"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-11",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-11.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Traversée permise",
+     "Vous pouvez traverser l intersection, si libre",
+     "Interdit de tourner à gauche",
+     "Défense de traverser l’intersection"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Do not drive through the intersection",
+     "Through traffic permitted",
+     "You may proceed through intersection, if clear",
+     "Do not turn left"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-27",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-27.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Route des marchandises dangereuses",
+     "Route pour camions",
+     "Le stationnement est autorisé",
+     "Dépassement autorisé"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Truck route",
+     "Passing allowed",
+     "Dangerous goods route",
+     "Parking is permitted"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "sg2-25",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-25.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Piétons seulement",
+     "Fin de la zone scolaire",
+     "Interdit au piétons",
+     "Faites attention aux piétons et soyez prêts à partager la chaussée avec eux"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Pedestrian not permitted",
+     "School zone ahead",
+     "Pedestrian only",
+     "Watch for pedestrians and be prepared to share the road with them"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "sg2-22",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-22.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Fin de la double voie",
+     "Début de la circulation a double voie",
+     "Circulation à double voie",
+     "Partagez la route avec la circulation venant en sens inverse"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Two way traffic",
+     "Share the road with oncoming traffic",
+     "Two way traffic ends",
+     "Two way traffic begins"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-6",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-6.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Parking gratuit disponible",
+     "Se garer dans la zone située entre les flèches",
+     "Parking restreint disponible",
+     "Ne pas vous garer dans la zone située entre les flèches"
+    ],
+    "correct": 3
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Park in the area between the signs",
+     "Do not park in the area between the signs",
+     "Restricted parking available",
+     "Free parking available"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-19",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-19.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Circulation à sens unique",
+     "Circulation dans les deux sens",
+     "Intersection. La flèche indique la priorité",
+     "Entrave devant"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Two way traffic",
+     "Intersection ahead. The arrow shows which direction of traffic has the right-of-way",
+     "Obstruction ahead",
+     "One way traffic"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "sg2-29",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-29.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Impasse",
+     "Ne pas s’arrêter",
+     "Passage à niveau",
+     "Zone de construction"
+    ],
+    "correct": 0
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Dead end",
+     "Construction zone",
+     "Railway crossing ahead",
+     "Do not stop"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "sg2-5",
+   "category": "signs",
+   "chapter": null,
+   "image": "assets/images/sg2-5.png",
+   "fr": {
+    "q": "",
+    "answers": [
+     "Passage pour piétons devant",
+     "Virages raides sur la route",
+     "Rond-point à venir. Réduire la vitesse",
+     "Danger proche du bord de la route"
+    ],
+    "correct": 2
+   },
+   "en": {
+    "q": "",
+    "answers": [
+     "Roundabout Ahead. Reduce Speed",
+     "Sharp curves in the road",
+     "Hazard close to the edge of the road",
+     "You may exit if you remain in right hand lane"
+    ],
+    "correct": 0
+   }
+  }
+ ]
+}

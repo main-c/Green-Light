@@ -1,0 +1,10 @@
+# Signing secrets: never commit (they live in ~/keys and GitHub Secrets)
+*.jks
+*.keystore
+key.properties
+.env*
+
+# Python / local junk
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,4688 @@
+[
+  {
+    "quiz": "Logiciel de préparation de l'examen théorique de permis G1",
+    "url": "https://www.apnatoronto.com/test-de-permis-g1/test-pratique-du-permis-g1-le-code-de-la-route-1/",
+    "questions": [
+      {
+        "id": "10113",
+        "question": "Il est interdit au conducteur d'un véhicule à moteur de transporter dans une roulotte ou un bateau :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-8.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "des animaux de compagnie",
+            "correct": false
+          },
+          {
+            "text": "des armes à feu",
+            "correct": false
+          },
+          {
+            "text": "des matériaux inflammables",
+            "correct": false
+          },
+          {
+            "text": "des personnes",
+            "correct": true
+          }
+        ],
+        "correct_answer": "des personnes",
+        "explanation": ""
+      },
+      {
+        "id": "10082",
+        "question": "Si votre téléphone sonne en conduisant:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-39.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Le laisser aller sur messagerie vocale",
+            "correct": false
+          },
+          {
+            "text": "Demander à un passager de prendre l'appel",
+            "correct": false
+          },
+          {
+            "text": "Toutes les réponses sont correctes",
+            "correct": true
+          },
+          {
+            "text": "se ranger sur le côté et se garer pour utiliser votre téléphone portable",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes les réponses sont correctes",
+        "explanation": ""
+      },
+      {
+        "id": "10095",
+        "question": "Combien de points de démérite seront inscrits au permis de conduire d'un conducteur qui ne respecte pas un panneau d'arrêt, un feu de circulation ou un signal de passage à niveau?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-26.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Trois points",
+            "correct": true
+          },
+          {
+            "text": "Six points",
+            "correct": false
+          },
+          {
+            "text": "Quatre points",
+            "correct": false
+          },
+          {
+            "text": "Cinq points",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Trois points",
+        "explanation": ""
+      },
+      {
+        "id": "10081",
+        "question": "Lorsque vous êtes stationné face à la côte avec une bordure:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-40.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Tourner le volant vers la gauche",
+            "correct": true
+          },
+          {
+            "text": "La direction des roues n'a pas d'importance tant que le frein de stationnement est activé",
+            "correct": false
+          },
+          {
+            "text": "Les roues avant doivent être parallèles à la bordure",
+            "correct": false
+          },
+          {
+            "text": "Tournez le volant vers la droite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Tourner le volant vers la gauche",
+        "explanation": ""
+      },
+      {
+        "id": "10107",
+        "question": "Quand un virage à droite dans le sens opposé d’un feu de signalisation rouge est permis, qu'est-ce que la loi vous oblige de faire avant d'entrer dans l'intersection et de tourner?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-14.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Ralentissez, signalez et tournez",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez tourner à droite sur un feu rouge seulement après avoir marqué un arrêt complet et attendu que la voie soit libre",
+            "correct": true
+          },
+          {
+            "text": "Ralentissez et avancez avec prudence",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez, puis intégrez le flot de la circulation",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous pouvez tourner à droite sur un feu rouge seulement après avoir marqué un arrêt complet et attendu que la voie soit libre",
+        "explanation": ""
+      },
+      {
+        "id": "10083",
+        "question": "Une flèche blanche peinte sur une voie signifie ....?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-38.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous ne pouvez vous déplacer que dans le sens de la flèche",
+            "correct": true
+          },
+          {
+            "text": "Aller à l'extrême gauche ou à l'extrême droite dès que la voie est libre",
+            "correct": false
+          },
+          {
+            "text": "Elle montre où vous devez vous arrêter",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous devant la flèche et cédez le passage aux piétons",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous ne pouvez vous déplacer que dans le sens de la flèche",
+        "explanation": ""
+      },
+      {
+        "id": "10101",
+        "question": "Quand il est sécuritaire de le faire, dépassement d'autres véhicules sur le côté droit :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-20.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Est permis à condition qu'il soit possible de le faire en conduisant sur l’accotement",
+            "correct": false
+          },
+          {
+            "text": "Est permis lorsque la rue ou la route a deux ou plusieurs voies dans le sens de votre circulation.",
+            "correct": true
+          },
+          {
+            "text": "Est permis sur n'importe quelle rue ou route",
+            "correct": false
+          },
+          {
+            "text": "Est interdit en toute circonstance",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Est permis lorsque la rue ou la route a deux ou plusieurs voies dans le sens de votre circulation.",
+        "explanation": ""
+      },
+      {
+        "id": "10104",
+        "question": "Une personne dont le permis de conduire est suspendu, peut :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-17.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Ne peut conduire, en aucun cas",
+            "correct": true
+          },
+          {
+            "text": "conduire un véhicule automobile pour aller au travail",
+            "correct": false
+          },
+          {
+            "text": "conduire un véhicule automobile en cas d'extrême urgence",
+            "correct": false
+          },
+          {
+            "text": "conduire un véhicule automobile lorsqu'elle est accompagnée d'un titulaire de permis de conduire",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Ne peut conduire, en aucun cas",
+        "explanation": ""
+      },
+      {
+        "id": "10084",
+        "question": "Deux lignes pleines peintes sur le trottoir ...?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-37.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "il est dangereux de passer",
+            "correct": false
+          },
+          {
+            "text": "Cela signifie que la voie dans laquelle vous êtes, se termine ou est sortante et que vous devez changer de voie",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous devant les lignes et cédez le passage aux piétons",
+            "correct": false
+          },
+          {
+            "text": "Orienter le trafic à l'écart des objets fixes tels que les piliers de pont ou les îlots en béton",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Orienter le trafic à l'écart des objets fixes tels que les piliers de pont ou les îlots en béton",
+        "explanation": ""
+      },
+      {
+        "id": "10103",
+        "question": "Existe-il une loi sur la ceinture de sécurité en Ontario?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-18.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Seulement lorsque vous conduisez sur une route ouverte",
+            "correct": false
+          },
+          {
+            "text": "Aucune",
+            "correct": false
+          },
+          {
+            "text": "Oui",
+            "correct": true
+          },
+          {
+            "text": "Seulement lors de la conduite dans une municipalité",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Oui",
+        "explanation": ""
+      },
+      {
+        "id": "10120",
+        "question": "Un fanal jaune clignotant installé au-dessus d'une intersection:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-1.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Continuer à la même vitesse",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous si vous tournez à droite",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous si vous tournez à gauche",
+            "correct": false
+          },
+          {
+            "text": "Vous avertit de conduire avec prudence",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Vous avertit de conduire avec prudence",
+        "explanation": ""
+      },
+      {
+        "id": "10097",
+        "question": "À l'approche d'un panneau Cédez le passage, qu'est-ce que la loi vous oblige de faire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-24.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Accélérer et forcer votre chemin dans la circulation",
+            "correct": false
+          },
+          {
+            "text": "Ralentir, s'arrêter si nécessaire et avancer seulement quand la voie est libre",
+            "correct": true
+          },
+          {
+            "text": "S’arrêter, puis intégrer le flot de la circulation lentement",
+            "correct": false
+          },
+          {
+            "text": "Arrêter, puis intégrer le flot de la circulation rapidement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Ralentir, s'arrêter si nécessaire et avancer seulement quand la voie est libre",
+        "explanation": ""
+      },
+      {
+        "id": "10094",
+        "question": "Pourquoi devez-vous utiliser les clignotants en tournant?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-27.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Toutes réponses",
+            "correct": true
+          },
+          {
+            "text": "Pour informer l'autre conducteur (s) de votre intention",
+            "correct": false
+          },
+          {
+            "text": "Pour attirer l’attention des piétons",
+            "correct": false
+          },
+          {
+            "text": "Pour alerter d’autres conducteurs de votre intention",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes réponses",
+        "explanation": ""
+      },
+      {
+        "id": "10118",
+        "question": "Quand les feux sont requis, les conducteurs sont tenus d'utiliser les feux de croisement:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-3.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "à moins de 50 mètres d'un véhicule circulant dans le sens inverse",
+            "correct": false
+          },
+          {
+            "text": "à 30 mètres d'un véhicule circulant dans le sens inverse",
+            "correct": false
+          },
+          {
+            "text": "à moins de 300 mètres d'un véhicule circulant dans le sens inverse",
+            "correct": false
+          },
+          {
+            "text": "à moins de 150 mètres d'un véhicule circulant dans le sens inverse",
+            "correct": true
+          }
+        ],
+        "correct_answer": "à moins de 150 mètres d'un véhicule circulant dans le sens inverse",
+        "explanation": ""
+      },
+      {
+        "id": "10085",
+        "question": "Lorsque vous approchez le virage ....?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-36.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Arrêtez avant d'entrer",
+            "correct": false
+          },
+          {
+            "text": "Appuyer sur tes freins",
+            "correct": false
+          },
+          {
+            "text": "Essayez de déterminer la vitesse de sécurité pour cela",
+            "correct": true
+          },
+          {
+            "text": "Accélérer",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Essayez de déterminer la vitesse de sécurité pour cela",
+        "explanation": ""
+      },
+      {
+        "id": "10100",
+        "question": "Quand la loi exige-t-elle que les feux des véhicules soient allumés?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-21.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Entre le crépuscule et l'aube et tout autre moment de visibilité réduite sur une distance de 150 m",
+            "correct": false
+          },
+          {
+            "text": "Entre une demi-heure avant le couché du soleil et une demi-heure après le levé du soleil et en tout autre moment lorsque la visibilité est réduite sur une distance de 150m",
+            "correct": true
+          },
+          {
+            "text": "Pas de temps spécifié",
+            "correct": false
+          },
+          {
+            "text": "Entre le couché et le levé du soleil",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Entre une demi-heure avant le couché du soleil et une demi-heure après le levé du soleil et en tout autre moment lorsque la visibilité est réduite sur une distance de 150m",
+        "explanation": ""
+      },
+      {
+        "id": "10092",
+        "question": "Lorsque vous dépassez un cycliste, laissez au moins ...",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-29.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "deux mètres entre votre véhicule et le cycliste",
+            "correct": false
+          },
+          {
+            "text": "trois mètres entre votre véhicule et le cycliste",
+            "correct": false
+          },
+          {
+            "text": "un mètre entre votre véhicule et le cycliste",
+            "correct": true
+          },
+          {
+            "text": "cinq mètres entre votre véhicule et le cycliste",
+            "correct": false
+          }
+        ],
+        "correct_answer": "un mètre entre votre véhicule et le cycliste",
+        "explanation": ""
+      },
+      {
+        "id": "10087",
+        "question": "Quand pouvez-vous faire un dépassement par l’accotement?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-34.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous pouvez conduire sur l'accotement seulement pour dépasser un véhicule tournant à gauche et seulement si l'accotement est asphalté",
+            "correct": true
+          },
+          {
+            "text": "Chaque fois que vous pouvez le faire en toute sécurité",
+            "correct": false
+          },
+          {
+            "text": "Jamais",
+            "correct": false
+          },
+          {
+            "text": "Seulement si un véhicule tourne à gauche et vous avez un accotement non-asphalté sur la droite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous pouvez conduire sur l'accotement seulement pour dépasser un véhicule tournant à gauche et seulement si l'accotement est asphalté",
+        "explanation": ""
+      },
+      {
+        "id": "10119",
+        "question": "Lorsque vous conduisez sur les routes à double sens, si vous entendez la sirène d'un véhicule d'urgence, qu'est-ce que la loi vous oblige de faire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-2.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Continuez à la même vitesse",
+            "correct": false
+          },
+          {
+            "text": "Signaler au conducteur de passer",
+            "correct": false
+          },
+          {
+            "text": "Rangez-vous sur l'accotement le plus à droite possible et arrêtez-vous.",
+            "correct": true
+          },
+          {
+            "text": "Accélérez et sortez des la voie",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Rangez-vous sur l'accotement le plus à droite possible et arrêtez-vous.",
+        "explanation": ""
+      },
+      {
+        "id": "10091",
+        "question": "Un arrêt complet à une intersection est requis, mais où vous arrêtez-vous arrêter en l’absence d’une ligne d'arrêt, d’un passage pour piétons ou de trottoir?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-30.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Arrêtez-vous juste à côté du panneau d'arrêt",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous avant le panneau d'arrêt",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous à la limite de l'intersection",
+            "correct": true
+          },
+          {
+            "text": "Arrêtez-vous un peu dans l'intersection",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Arrêtez-vous à la limite de l'intersection",
+        "explanation": ""
+      },
+      {
+        "id": "10089",
+        "question": "Pour faire un demi-tour, à quelle distance devez-vous être en mesure de voir dans les deux directions?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-32.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "50 mètres",
+            "correct": false
+          },
+          {
+            "text": "150 mètres",
+            "correct": true
+          },
+          {
+            "text": "100 mètres",
+            "correct": false
+          },
+          {
+            "text": "250 mètres",
+            "correct": false
+          }
+        ],
+        "correct_answer": "150 mètres",
+        "explanation": ""
+      },
+      {
+        "id": "10108",
+        "question": "Un feu rouge clignotant au-dessus d'une intersection signifie:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-13.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous devez marquer un arrêt complet. Ne traverser l'intersection que lorsqu'il est sécuritaire de le faire",
+            "correct": true
+          },
+          {
+            "text": "Le feu de signalisation est en panne, avancez avec prudence",
+            "correct": false
+          },
+          {
+            "text": "Ralentissez et, si nécessaire, cédez passage aux véhicules qui approchent de la gauche ou de la droite",
+            "correct": false
+          },
+          {
+            "text": "Ralentissez et conduisez avec une prudence accrue",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous devez marquer un arrêt complet. Ne traverser l'intersection que lorsqu'il est sécuritaire de le faire",
+        "explanation": ""
+      },
+      {
+        "id": "10102",
+        "question": "Si deux véhicules arrivent à une intersection à peu près au même moment, A qui la priorité de passage revient-il ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-19.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "A celui roulant plus rapidement",
+            "correct": false
+          },
+          {
+            "text": "Au véhicule qui approche de la gauche",
+            "correct": false
+          },
+          {
+            "text": "Au véhicule qui approche de la droite",
+            "correct": true
+          },
+          {
+            "text": "A aucun",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Au véhicule qui approche de la droite",
+        "explanation": ""
+      },
+      {
+        "id": "10114",
+        "question": "Lorsque vous entrez dans une autoroute, vous devrez",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-7.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Conduire lentement et vous préparer à vous arrêter pour faciliter le flot de la circulation autoroutière",
+            "correct": false
+          },
+          {
+            "text": "Signaler et accélérer pour intégrer en douceur le flot de la circulation",
+            "correct": true
+          },
+          {
+            "text": "Ralentir, puis entrer sur l’autoroute à un angle aigu",
+            "correct": false
+          },
+          {
+            "text": "Vous arrêter sur la voie d'accélération, attendre une occasion, puis entrer rapidement sur l'autoroute rapidement.",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Signaler et accélérer pour intégrer en douceur le flot de la circulation",
+        "explanation": ""
+      },
+      {
+        "id": "10109",
+        "question": "Quand un tramway est arrêté pour permettre aux passagers de monter ou de descendre, lorsqu'il n'ya pas de zone de sécurité, qu'est-ce que la loi vous oblige de faire avant de le dépasser?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-12.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous arrêter à l'arrière du tramway et ensuite avancer",
+            "correct": false
+          },
+          {
+            "text": "Dépasser sur le côté gauche lorsque la voie est libre",
+            "correct": false
+          },
+          {
+            "text": "Klaxonner et dépasser avec prudence",
+            "correct": false
+          },
+          {
+            "text": "Vous arrêter à au moins deux mètres derrière les portes situées en arrière, par où les passagers entrent ou sortent",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Vous arrêter à au moins deux mètres derrière les portes situées en arrière, par où les passagers entrent ou sortent",
+        "explanation": ""
+      },
+      {
+        "id": "10115",
+        "question": "Lorsque le panneau de signalisation en face de vous est rouge et vous avez l'intention de traverser l'intersection, quelle doit être votre première réaction?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-6.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Avancez-vous, cédez passage aux piétons, puis avancez avec prudence",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous, attendez que le voyant passe au vert et l'intersection est libre avant de traverser",
+            "correct": true
+          },
+          {
+            "text": "Ralentissez, avancez lorsque la voie est libre",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous, avancez lorsque la voie est libre",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Arrêtez-vous, attendez que le voyant passe au vert et l'intersection est libre avant de traverser",
+        "explanation": ""
+      },
+      {
+        "id": "10117",
+        "question": "À l'approche d'un panneau d'arrêt, qu’est-ce la loi vous oblige de faire avant d'entrer dans une intersection?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-4.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Arrêtez-vous, et quand il est sécuritaire de le faire, avancez",
+            "correct": true
+          },
+          {
+            "text": "Arrêtez-vous, klaxonnez, puis avancez",
+            "correct": false
+          },
+          {
+            "text": "Ralentissez et si la voie est libre, avancez",
+            "correct": false
+          },
+          {
+            "text": "Ralentissez, klaxonnez et avancez",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Arrêtez-vous, et quand il est sécuritaire de le faire, avancez",
+        "explanation": ""
+      },
+      {
+        "id": "10086",
+        "question": "Les voies réservées aux véhicules multi-occupants sur les routes provinciales sont réservées aux véhicules transportant combien de passagers?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-35.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Un véhicule avec son conducteur uniquement",
+            "correct": false
+          },
+          {
+            "text": "3 ou plus",
+            "correct": false
+          },
+          {
+            "text": "4 ou plus",
+            "correct": false
+          },
+          {
+            "text": "Au moins deux personnes",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Au moins deux personnes",
+        "explanation": ""
+      },
+      {
+        "id": "10105",
+        "question": "Si le feu de signalisation passe du vert à l'orange lorsque vous approchez d'une intersection, que devez-vous faire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-16.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous arrêter. Si l'arrêt ne peut être marqué en toute sécurité procéder avec prudence",
+            "correct": true
+          },
+          {
+            "text": "Klaxonner pour avertir les piétons et autres conducteurs que vous n'avez pas l'intention de vous arrêter",
+            "correct": false
+          },
+          {
+            "text": "Accélérer pour libérer l'intersection le plus rapidement possible",
+            "correct": false
+          },
+          {
+            "text": "Traverser l’intersection sans ralentir ni vous arrêter",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous arrêter. Si l'arrêt ne peut être marqué en toute sécurité procéder avec prudence",
+        "explanation": ""
+      },
+      {
+        "id": "10111",
+        "question": "Lequel des énoncés suivants bénéficie-t-il de la priorité de passage sur tous les autres à une intersection lorsque le feu est vert?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-10.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Les piétons qui traversent dans le sens du feu de signalisation",
+            "correct": true
+          },
+          {
+            "text": "Les véhicules tournant à droite",
+            "correct": false
+          },
+          {
+            "text": "Les piétons qui traversent dans le sens opposé du feu de signalisation",
+            "correct": false
+          },
+          {
+            "text": "Les véhicules tournant à gauche",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Les piétons qui traversent dans le sens du feu de signalisation",
+        "explanation": ""
+      },
+      {
+        "id": "10098",
+        "question": "Quand les feux de circulation sont requis, à quelle distance les conducteurs doivent-ils utiliser les feux de croisement lorsque qu’ils suivent un autre véhicule?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-23.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "A 100 mètres",
+            "correct": false
+          },
+          {
+            "text": "A 60 mètres",
+            "correct": true
+          },
+          {
+            "text": "A 120 mètres",
+            "correct": false
+          },
+          {
+            "text": "A 30 mètres",
+            "correct": false
+          }
+        ],
+        "correct_answer": "A 60 mètres",
+        "explanation": ""
+      },
+      {
+        "id": "10112",
+        "question": "Sur une chaussée où la circulation va dans les deux sens, dans quelle position faut-il être avant de faire un virage à gauche",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-9.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Près de la droite de la chaussée",
+            "correct": false
+          },
+          {
+            "text": "Pas d'importance tant que vous le signalez",
+            "correct": false
+          },
+          {
+            "text": "Immédiatement à la droite de la ligne médiane de la chaussée",
+            "correct": true
+          },
+          {
+            "text": "À proximité de la partie gauche de la chaussée",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Immédiatement à la droite de la ligne médiane de la chaussée",
+        "explanation": ""
+      },
+      {
+        "id": "10116",
+        "question": "Lorsque la limite de vitesse n’est pas affichées, la vitesse maximale dans les villes, les villages et les zones bâties est de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-5.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "30 km/h",
+            "correct": false
+          },
+          {
+            "text": "60 km/h",
+            "correct": false
+          },
+          {
+            "text": "40 km/h",
+            "correct": false
+          },
+          {
+            "text": "50 km/h",
+            "correct": true
+          }
+        ],
+        "correct_answer": "50 km/h",
+        "explanation": ""
+      },
+      {
+        "id": "10106",
+        "question": "Dans quelle voie de circulation devez- vous conduire lorsque vous avez l'intention de faire un virage à droite?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-15.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "À proximité de la partie gauche de la chaussée",
+            "correct": false
+          },
+          {
+            "text": "À proximité de la ligne médiane de la chaussée",
+            "correct": false
+          },
+          {
+            "text": "À proximité de la partie droite de la route",
+            "correct": true
+          },
+          {
+            "text": "La voie de circulation qui approche de la gauche",
+            "correct": false
+          }
+        ],
+        "correct_answer": "À proximité de la partie droite de la route",
+        "explanation": ""
+      },
+      {
+        "id": "10090",
+        "question": "Quant vous arrêtez-vous pour laisser les autobus scolaires s'il ya un terre-plein?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-31.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Chaque fois que vous en rencontrez un",
+            "correct": false
+          },
+          {
+            "text": "Pas besoin de vous arrêter",
+            "correct": false
+          },
+          {
+            "text": "Seulement si vous êtes en arrière d’un autobus immobilisé dont les feux supérieurs intermittents rouges clignotent",
+            "correct": true
+          },
+          {
+            "text": "Si l’autobus s’arrête",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Seulement si vous êtes en arrière d’un autobus immobilisé dont les feux supérieurs intermittents rouges clignotent",
+        "explanation": ""
+      },
+      {
+        "id": "10088",
+        "question": "Qui a la priorité de passage dans un rond-point?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-33.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Les véhicules qui s’approchent en direction du rond-point",
+            "correct": false
+          },
+          {
+            "text": "Les véhicules circulant dans le rond-point",
+            "correct": true
+          },
+          {
+            "text": "Les véhicules qui tournent à droite dans rond-point",
+            "correct": false
+          },
+          {
+            "text": "Les véhicules qui tournent à gauche dans rond-point",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Les véhicules circulant dans le rond-point",
+        "explanation": ""
+      },
+      {
+        "id": "10093",
+        "question": "Lorsqu'un agent de police vous demande de ranger votre véhicule sur le bas-côté :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-28.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Signalez et arrêtez-vous au stationnement le plus proche",
+            "correct": false
+          },
+          {
+            "text": "Vous devez, de façon sécuritaire le ranger le plus à droite possible et marquer un arrêt complet",
+            "correct": true
+          },
+          {
+            "text": "Rangez-vous le plus à gauche",
+            "correct": false
+          },
+          {
+            "text": "Ralentissez et arrêtez-vous dans la voie dans laquelle vous conduisez",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous devez, de façon sécuritaire le ranger le plus à droite possible et marquer un arrêt complet",
+        "explanation": ""
+      },
+      {
+        "id": "10096",
+        "question": "Si vous êtes pris à conduire lorsque vous avez un taux d'alcoolémie (Tde ----------------, la police peut immédiatement suspendre votre permis de conduire pour une période de trois jours en cas de première infraction.",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-25.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "0,05 à 0,08",
+            "correct": true
+          },
+          {
+            "text": "0,08 à 0,18",
+            "correct": false
+          },
+          {
+            "text": "0,07 à 0,08",
+            "correct": false
+          },
+          {
+            "text": "0,08 à 0,10",
+            "correct": false
+          }
+        ],
+        "correct_answer": "0,05 à 0,08",
+        "explanation": ""
+      },
+      {
+        "id": "10110",
+        "question": "Dans quelle position sur la chaussée devez-vous être avant de faire un virage à gauche dans une rue à sens unique?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-11.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "À proximité de la partie gauche de la chaussée",
+            "correct": true
+          },
+          {
+            "text": "Pas d'importance tant que vous le signalez",
+            "correct": false
+          },
+          {
+            "text": "À proximité de la ligne médiane de la chaussée",
+            "correct": false
+          },
+          {
+            "text": "Près de la partie droite de la chaussée",
+            "correct": false
+          }
+        ],
+        "correct_answer": "À proximité de la partie gauche de la chaussée",
+        "explanation": ""
+      },
+      {
+        "id": "10099",
+        "question": "Les conducteurs ont-ils la responsabilité de faire boucler les ceintures de sécurité à leurs passagers?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules1-22.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Seulement si les passagers sont sur le siège avant",
+            "correct": false
+          },
+          {
+            "text": "Seulement si les passagers ont plus de 16 ans",
+            "correct": false
+          },
+          {
+            "text": "Seulement si les passagers ont plus dix-huit ans",
+            "correct": false
+          },
+          {
+            "text": "Seulement si les passagers ont entre cinq et 16 ans",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Seulement si les passagers ont entre cinq et 16 ans",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "quiz": "Question-reponses de l'xamen théorique du permis G1 Permis",
+    "url": "https://www.apnatoronto.com/test-de-permis-g1/test-pratique-du-permis-g1-le-code-de-la-route-2/",
+    "questions": [
+      {
+        "id": "10239",
+        "question": "Selon la loi, vous devez signaler toute collision à la police quand il ya des blessures ou des dommages sur des véhicules ou autres biens dépassant:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-2.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "100 $",
+            "correct": false
+          },
+          {
+            "text": "5000 $",
+            "correct": true
+          },
+          {
+            "text": "200 $",
+            "correct": false
+          },
+          {
+            "text": "500 $",
+            "correct": false
+          }
+        ],
+        "correct_answer": "5000 $",
+        "explanation": ""
+      },
+      {
+        "id": "10206",
+        "question": "Qu'entend-on par «saturer» les phares?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-35.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Conduire avec des feux de route tout le temps",
+            "correct": false
+          },
+          {
+            "text": "Toutes les réponses sont correctes",
+            "correct": false
+          },
+          {
+            "text": "Vous allez tellement vite que votre distance de freinage est plus loin que vous pouvez voir avec vos phares",
+            "correct": true
+          },
+          {
+            "text": "Vous surchargez vos phares, ce qui augmente la probabilité de défaillance",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous allez tellement vite que votre distance de freinage est plus loin que vous pouvez voir avec vos phares",
+        "explanation": ""
+      },
+      {
+        "id": "10212",
+        "question": "Les chaussées mouillées peuvent causer:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-29.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "La perte de traction",
+            "correct": false
+          },
+          {
+            "text": "Toutes les réponses sont correctes",
+            "correct": true
+          },
+          {
+            "text": "L’aquaplanage",
+            "correct": false
+          },
+          {
+            "text": "La visibilité réduite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes les réponses sont correctes",
+        "explanation": ""
+      },
+      {
+        "id": "10227",
+        "question": "Lorsque vous approchez d'un passage à niveau où un appareil de signalisation électrique ou mécanique met en garde contre l'approche d'un train, vous devez:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-14.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous arrêtez au moins à 1,5 m du rail le plus proche",
+            "correct": false
+          },
+          {
+            "text": "Ralentissez et avancez avec prudence",
+            "correct": false
+          },
+          {
+            "text": "Vous arrêter au moins à cinq mètres du rail le plus proche ou de la barrière",
+            "correct": true
+          },
+          {
+            "text": "Accélérez et traversez les voies le plus rapidement possible",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous arrêter au moins à cinq mètres du rail le plus proche ou de la barrière",
+        "explanation": ""
+      },
+      {
+        "id": "10202",
+        "question": "La voie centrale de certaines routes est utilisée comme ....?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-39.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Stationnement d'urgence",
+            "correct": false
+          },
+          {
+            "text": "Voie de virage à gauche dans les deux sens",
+            "correct": true
+          },
+          {
+            "text": "Voie de dépassement",
+            "correct": false
+          },
+          {
+            "text": "Stationnement à court terme",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Voie de virage à gauche dans les deux sens",
+        "explanation": ""
+      },
+      {
+        "id": "10230",
+        "question": "Combien de points de pénalité seront inscrits sur le permis de conduire d'un conducteur pour avoir suivi de trop près un autre véhicule ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-11.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Cinq points",
+            "correct": false
+          },
+          {
+            "text": "Trois points",
+            "correct": false
+          },
+          {
+            "text": "Deux points",
+            "correct": false
+          },
+          {
+            "text": "Quatre points",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Quatre points",
+        "explanation": ""
+      },
+      {
+        "id": "10232",
+        "question": "Un titulaire de permis de conduire change son nom ou son adresse. Il doit informer le ministère des Transports:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-9.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Dans les 28 jours",
+            "correct": false
+          },
+          {
+            "text": "Dans les 12 jours",
+            "correct": false
+          },
+          {
+            "text": "En tout temps avant le renouvellement de du permis de conduire",
+            "correct": false
+          },
+          {
+            "text": "Dans les 6 jours",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Dans les 6 jours",
+        "explanation": ""
+      },
+      {
+        "id": "10207",
+        "question": "Que devez-vous faire si vous êtes bloqués dans la neige?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-34.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Faire tourner votre moteur pendant environ 5 minutes toutes les heures pour éviter les effets du monoxyde de carbone",
+            "correct": true
+          },
+          {
+            "text": "Toutes les réponses sont correctes",
+            "correct": false
+          },
+          {
+            "text": "Faire tourner le moteur selon les besoins pour maintenir l'intérieur du véhicule le plus chaud possible",
+            "correct": false
+          },
+          {
+            "text": "Cherchez immédiatement de l'aide",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Faire tourner votre moteur pendant environ 5 minutes toutes les heures pour éviter les effets du monoxyde de carbone",
+        "explanation": ""
+      },
+      {
+        "id": "10220",
+        "question": "Lorsque vous approchez d'une intersection sur une route principale, et l'intersection est embouteillée. Vous devez:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-21.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Entrer lentement dans l'intersection jusqu'à ce que la circulation devant vous reprenne",
+            "correct": false
+          },
+          {
+            "text": "Marquer un arrête avant d'entrer dans l'intersection et attendre que la circulation reprenne",
+            "correct": true
+          },
+          {
+            "text": "Klaxonner pour demander aux voitures devant vous de circuler",
+            "correct": false
+          },
+          {
+            "text": "Rester aussi proche que possible de la voiture qui vous précède",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Marquer un arrête avant d'entrer dans l'intersection et attendre que la circulation reprenne",
+        "explanation": ""
+      },
+      {
+        "id": "10216",
+        "question": "A 15 points d'inaptitude:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-25.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Votre permis de conduire sera suspendu pour 1 jour",
+            "correct": false
+          },
+          {
+            "text": "Votre permis de conduire sera suspendu pendant 7 jours",
+            "correct": false
+          },
+          {
+            "text": "Votre permis de conduire sera suspendu pendant 30 jours",
+            "correct": true
+          },
+          {
+            "text": "Votre permis de conduire sera suspendu pendant 3 jours",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Votre permis de conduire sera suspendu pendant 30 jours",
+        "explanation": ""
+      },
+      {
+        "id": "10205",
+        "question": "Des voies de dépassement spéciales ou des voies d'escalade, permettre aux véhicules les plus lents de se déplacer dans la voie de droite afin que les plus rapides puissent passer en toute sécurité dans la voie de gauche.",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-36.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "VRAI",
+            "correct": true
+          },
+          {
+            "text": "FAUX",
+            "correct": false
+          }
+        ],
+        "correct_answer": "VRAI",
+        "explanation": ""
+      },
+      {
+        "id": "10233",
+        "question": "Le signal de la main et du bras pour le virage à droite est indiqué par:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-8.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Bras tendu et sorti par la fenêtre",
+            "correct": false
+          },
+          {
+            "text": "Mouvement circulaire du bras",
+            "correct": false
+          },
+          {
+            "text": "Bras sorti et levé",
+            "correct": true
+          },
+          {
+            "text": "Bras dehors et vers le bas",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Bras sorti et levé",
+        "explanation": ""
+      },
+      {
+        "id": "10237",
+        "question": "Si le feu de signalisation change lorsqu’un piéton traverse encore la rue, qui a la priorité de passage?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-4.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Les automobilistes venant de gauche",
+            "correct": false
+          },
+          {
+            "text": "Les automobilistes qui tournent",
+            "correct": false
+          },
+          {
+            "text": "Le piéton",
+            "correct": true
+          },
+          {
+            "text": "Les automobilistes venant de la droite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Le piéton",
+        "explanation": ""
+      },
+      {
+        "id": "10211",
+        "question": "Quelle est la mesure la plus sûre à entreprendre lorsque votre véhicule roule sur la glace noire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-30.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Freinez brusquement tout en tournant le volant",
+            "correct": false
+          },
+          {
+            "text": "Accélérer et diriger le véhicule vous fourniront la maîtrise nécessaire du véhicule",
+            "correct": false
+          },
+          {
+            "text": "Relâchez la pression sur l'accélérateur et dirigez immédiatement le véhicule vers le côté de la route",
+            "correct": false
+          },
+          {
+            "text": "Relâchez calmement la pression sur l'accélérateur et dirigez le véhicule dans la direction où vous voulez aller",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Relâchez calmement la pression sur l'accélérateur et dirigez le véhicule dans la direction où vous voulez aller",
+        "explanation": ""
+      },
+      {
+        "id": "10221",
+        "question": "Une ligne continue à gauche de la voie où vous circulez signifie:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-20.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Qu'il est dangereux de dépasser",
+            "correct": true
+          },
+          {
+            "text": "Dépassez seulement si la voie est libre",
+            "correct": false
+          },
+          {
+            "text": "Dépassez à votre discrétion",
+            "correct": false
+          },
+          {
+            "text": "Rattrapez et dépassez avec prudence",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Qu'il est dangereux de dépasser",
+        "explanation": ""
+      },
+      {
+        "id": "10224",
+        "question": "Quels documents un agent de police peut-il demander qu'un propriétaire d'un véhicule automobile présente?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-17.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Un permis de conduire valide",
+            "correct": false
+          },
+          {
+            "text": "Une carte d'assurance-responsabilité",
+            "correct": false
+          },
+          {
+            "text": "Le titre de propriété du véhicule",
+            "correct": false
+          },
+          {
+            "text": "Tous les documents suivants",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Tous les documents suivants",
+        "explanation": ""
+      },
+      {
+        "id": "10226",
+        "question": "De quelle protection bénéficie un conducteur non-assuré?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-15.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "$ 20,000 couverture d'assurance",
+            "correct": false
+          },
+          {
+            "text": "Aucune protection d'assurance",
+            "correct": true
+          },
+          {
+            "text": "$ 10,000 couverture d'assurance",
+            "correct": false
+          },
+          {
+            "text": "$ 15,000 couverture d'assurance",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Aucune protection d'assurance",
+        "explanation": ""
+      },
+      {
+        "id": "10225",
+        "question": "Dans quelles circonstances un conducteur peut-il perdre son permis de conduire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-16.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Si vous ne payez pas votre droit de réintégration",
+            "correct": false
+          },
+          {
+            "text": "Défaut de se présenter pour un nouvel examen",
+            "correct": false
+          },
+          {
+            "text": "Tout ou partie des réponses ci-après énoncées",
+            "correct": true
+          },
+          {
+            "text": "Si vous ne payez pas l'amende lorsque suite à une décision du tribunal",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Tout ou partie des réponses ci-après énoncées",
+        "explanation": ""
+      },
+      {
+        "id": "10223",
+        "question": "Quand pouvez-vous prêter votre permis de conduire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-18.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "En cas d'urgence",
+            "correct": false
+          },
+          {
+            "text": "Jamais",
+            "correct": true
+          },
+          {
+            "text": "A une autre personne qui apprend à conduire",
+            "correct": false
+          },
+          {
+            "text": "A des fins d'identification uniquement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Jamais",
+        "explanation": ""
+      },
+      {
+        "id": "10236",
+        "question": "Les conséquences de la conduite avec un taux d’alcoolémie compris entre 0,05 et 0,08 « fourchette d'avertissement “pour la troisième infraction ou en cas de récidive subséquente sont:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-5.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "La suspension du permis de conduire pendant 30 jours et 150 $ d'amende",
+            "correct": false
+          },
+          {
+            "text": "Toutes les réponses sont correctes",
+            "correct": true
+          },
+          {
+            "text": "Le programme obligatoire de traitement de l'alcoolisme",
+            "correct": false
+          },
+          {
+            "text": "Le dispositif de verrouillage du système de démarrage obligatoire pendant six mois",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes les réponses sont correctes",
+        "explanation": ""
+      },
+      {
+        "id": "10235",
+        "question": "Une lumière bleue clignotante montée sur un véhicule à moteur indique:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-6.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Un véhicule d'urgence de la police",
+            "correct": false
+          },
+          {
+            "text": "Une ambulance",
+            "correct": false
+          },
+          {
+            "text": "Un équipement de déneigement",
+            "correct": true
+          },
+          {
+            "text": "Un véhicule à moteur transportant des explosifs",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Un équipement de déneigement",
+        "explanation": ""
+      },
+      {
+        "id": "10222",
+        "question": "En vous approchant d’une intersection où un panneau de signalisation est rouge et un policier vous demande de traverser, vous devez:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-19.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Attirer l'attention du policier sur le feu rouge",
+            "correct": false
+          },
+          {
+            "text": "Vous arrêter pour vous assurer qu'il veut que vous traversiez",
+            "correct": false
+          },
+          {
+            "text": "Obéir au signal du policier et traverser",
+            "correct": true
+          },
+          {
+            "text": "Attendre que le voyant passe au vert",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Obéir au signal du policier et traverser",
+        "explanation": ""
+      },
+      {
+        "id": "10215",
+        "question": "Que devez-vous faire si vous somnolez au volant en conduisant?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-26.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Augmentez le volume de votre radio",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez-vous pour prendre un repos dans un endroit sûr",
+            "correct": true
+          },
+          {
+            "text": "Réduisez la vitesse",
+            "correct": false
+          },
+          {
+            "text": "Ouvrez la fenêtre pour prendre de l'air",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Arrêtez-vous pour prendre un repos dans un endroit sûr",
+        "explanation": ""
+      },
+      {
+        "id": "10231",
+        "question": "Si vous êtes impliqué dans un accident à signaler, vous devez le faire au poste de police provinciale ou municipale le plus proche ...",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-10.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Dans les 48 heures",
+            "correct": false
+          },
+          {
+            "text": "Dans les 72 heures",
+            "correct": false
+          },
+          {
+            "text": "Immédiatement",
+            "correct": true
+          },
+          {
+            "text": "Dans les 24 heures",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Immédiatement",
+        "explanation": ""
+      },
+      {
+        "id": "10217",
+        "question": "Le ministère des Transports et de la Communication peut suspendre un permis de conduire après l'entrevue suite à 9 points d'inaptitude:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-24.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Le ministère n'est pas autorisé à suspendre un permis avant l'atteinte de 15 points d'inaptitude",
+            "correct": false
+          },
+          {
+            "text": "Si vous ne vous présentez pas à l’entrevue, ou ne fournissez pas de bonnes raisons pour lesquelles vous devez garder votre permis de conduire ne",
+            "correct": true
+          },
+          {
+            "text": "Si un conducteur ne possède pas au moins 5 ans d'expérience de conduite",
+            "correct": false
+          },
+          {
+            "text": "Si le permis n'est pas nécessaire pour des raisons commerciales",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Si vous ne vous présentez pas à l’entrevue, ou ne fournissez pas de bonnes raisons pour lesquelles vous devez garder votre permis de conduire ne",
+        "explanation": ""
+      },
+      {
+        "id": "10238",
+        "question": "Un feu vert clignotant à l'intersection où les virages à gauche et à droite sont autorisés indique?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-3.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous pouvez tourner à droite, à gauche et continuer tout droit si la voie est libre",
+            "correct": true
+          },
+          {
+            "text": "Vous pouvez tourner à droite si la voie est libre",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez tourner à gauche si la voie est libre",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez aller en ligne droite à travers si la voie est libre",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous pouvez tourner à droite, à gauche et continuer tout droit si la voie est libre",
+        "explanation": ""
+      },
+      {
+        "id": "10229",
+        "question": "La meilleure façon de s'arrêter rapidement sur une chaussée mouillée ou verglacée est de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-12.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Relâcher les freins et laisser le véhicule ralentir et s'arrêter automatiquement",
+            "correct": false
+          },
+          {
+            "text": "Freiner comme d’habitude",
+            "correct": false
+          },
+          {
+            "text": "Appuyer fortement sur les freins et essayer d'empêcher véhicule de déraper",
+            "correct": false
+          },
+          {
+            "text": "Freiner en cas de blocage des roues, puis relâcher la pression jusqu'à ce que vous arriviez à marquer un arrêt",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Freiner en cas de blocage des roues, puis relâcher la pression jusqu'à ce que vous arriviez à marquer un arrêt",
+        "explanation": ""
+      },
+      {
+        "id": "10228",
+        "question": "Ne jamais changer de voies sans:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-13.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Contrôler le rétroviseur",
+            "correct": false
+          },
+          {
+            "text": "Clignoter, contrôler le rétroviseur et vérifier les angles morts",
+            "correct": true
+          },
+          {
+            "text": "Klaxonner et fournir le signal approprié de la main",
+            "correct": false
+          },
+          {
+            "text": "Clignoter et diminuer la vitesse",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Clignoter, contrôler le rétroviseur et vérifier les angles morts",
+        "explanation": ""
+      },
+      {
+        "id": "10203",
+        "question": "Si vous faites marche arrière ou retournez vers la droite ....",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-38.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Tourner votre corps et votre tête vers la gauche et regarder par-dessus votre épaule gauche",
+            "correct": false
+          },
+          {
+            "text": "Tourner votre corps et votre tête vers la droite et regarder par-dessus l’épaule droite",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Tourner votre corps et votre tête vers la droite et regarder par-dessus l’épaule droite",
+        "explanation": ""
+      },
+      {
+        "id": "10219",
+        "question": "Vous rentrez chez vous en voiture et remarquez qu'un autobus scolaire devant vous active ses feux rouges. Quelle est la bonne conduite à adopter ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-22.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous vous rangez immédiatement sur le côté de la route et allumez vos feux de détresse.",
+            "correct": false
+          },
+          {
+            "text": "Vous vous arrêtez exactement 5 mètres derrière l'autobus pour vous assurer que les enfants peuvent vous voir clairement.",
+            "correct": false
+          },
+          {
+            "text": "Vous vous arrêtez à au moins 20 mètres derrière l'autobus et attendez que les feux s'éteignent.",
+            "correct": true
+          },
+          {
+            "text": "Vous ralentissez et dépassez prudemment l'autobus si aucun enfant n'est visible.",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous vous arrêtez à au moins 20 mètres derrière l'autobus et attendez que les feux s'éteignent.",
+        "explanation": ""
+      },
+      {
+        "id": "10204",
+        "question": "A une intersection où les voies de virage à gauche sont marquées sur le trottoir ....?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-37.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Peu importe à condition que vous signaliez",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez l'utiliser pour passer un trafic plus lent",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez l'utiliser pour garer votre voiture",
+            "correct": false
+          },
+          {
+            "text": "Faites votre tour depuis la voie marquée",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Faites votre tour depuis la voie marquée",
+        "explanation": ""
+      },
+      {
+        "id": "10218",
+        "question": "Un conducteur titulaire d'un permis de conduire valide qui atteint 9 points de pénalité doit s'attendre à recevoir une deuxième lettre d'avertissement qui vise à :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-23.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Reconnaître ses progrès dans l'accumulation de points.",
+            "correct": false
+          },
+          {
+            "text": "L'informer de la nécessité de passer un examen de conduite.",
+            "correct": false
+          },
+          {
+            "text": "L'encourager à améliorer son comportement au volant.",
+            "correct": true
+          },
+          {
+            "text": "Confirmer la suspension immédiate de son permis.",
+            "correct": false
+          }
+        ],
+        "correct_answer": "L'encourager à améliorer son comportement au volant.",
+        "explanation": ""
+      },
+      {
+        "id": "10213",
+        "question": "Combien de points de pénalité seront inscrits sur le permis de conduire d'un conducteur qui dépasse la limite de vitesse de 50 km/h ou plus... ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-28.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Deux points",
+            "correct": false
+          },
+          {
+            "text": "Trois points",
+            "correct": false
+          },
+          {
+            "text": "Six points",
+            "correct": true
+          },
+          {
+            "text": "Cinq points",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Six points",
+        "explanation": ""
+      },
+      {
+        "id": "10209",
+        "question": "Les échecs à l’examen de conduite sur la route peuvent résulter de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-32.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Manque de compétence et de contrôle",
+            "correct": false
+          },
+          {
+            "text": "Des actions dangereuses",
+            "correct": false
+          },
+          {
+            "text": "Difficulté à obéir aux règles de la circulation",
+            "correct": false
+          },
+          {
+            "text": "Tout ou partie des autres réponses mentionnées ci-après",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Tout ou partie des autres réponses mentionnées ci-après",
+        "explanation": ""
+      },
+      {
+        "id": "10210",
+        "question": "Quelles mesures devez-vous entreprendre lorsque de vos freins ne répondent pas?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-31.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Appuyez fermement sur la pédale de frein jusqu’au déclic",
+            "correct": false
+          },
+          {
+            "text": "Utilisez votre frein de secours et klaxonnez pour avertir les autres conducteurs en même temps que cherchez un point de collision douce",
+            "correct": false
+          },
+          {
+            "text": "Actionner rapidement la pédale de frein et passez à une vitesse inferieure",
+            "correct": true
+          },
+          {
+            "text": "Faites signe à l'agent police le plus proche et appelez à l'aide",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Actionner rapidement la pédale de frein et passez à une vitesse inferieure",
+        "explanation": ""
+      },
+      {
+        "id": "10234",
+        "question": "Un piéton qui traverse dans le sens inverse d’un symbole de main clignotante ou continue doit:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-7.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Tenter sa chance et traverser",
+            "correct": false
+          },
+          {
+            "text": "Ne pas commencer à traverser la route. S’il a déjà commencé à traverser lorsque le signal de la main apparaît, il devrait aller aussi vite que possible vers une zone sûre",
+            "correct": true
+          },
+          {
+            "text": "Ne prêter aucune attention",
+            "correct": false
+          },
+          {
+            "text": "Traverser lentement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Ne pas commencer à traverser la route. S’il a déjà commencé à traverser lorsque le signal de la main apparaît, il devrait aller aussi vite que possible vers une zone sûre",
+        "explanation": ""
+      },
+      {
+        "id": "10201",
+        "question": "En tournant à gauche sur une route à sens unique vers une route à sens unique, vous devez:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-40.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Tourner de la voie de droite vers la voie de droite",
+            "correct": false
+          },
+          {
+            "text": "Tournez de la voie de droite à la voie de gauche",
+            "correct": false
+          },
+          {
+            "text": "Tournez de la voie de gauche vers la voie de droite",
+            "correct": false
+          },
+          {
+            "text": "Tourner de la voie de gauche vers la voie de gauche",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Tourner de la voie de gauche vers la voie de gauche",
+        "explanation": ""
+      },
+      {
+        "id": "10208",
+        "question": "S'il ya des lignes de continuité à droite de votre véhicule dans la voie où vous circulez, que devez-vous faire?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-33.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous devez intégrer le flot de circulation en direction de votre droite",
+            "correct": false
+          },
+          {
+            "text": "Vous n'êtes pas obligé de faire quoi que ce soit, sauf si vous voulez sortir de la route. Votre voie n'est pas affectée.",
+            "correct": true
+          },
+          {
+            "text": "Vous devez changer de voie parce que votre voie mène à la sortie ou se termine",
+            "correct": false
+          },
+          {
+            "text": "Vous devez intégrer le flot de circulation en direction de votre gauche",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous n'êtes pas obligé de faire quoi que ce soit, sauf si vous voulez sortir de la route. Votre voie n'est pas affectée.",
+        "explanation": ""
+      },
+      {
+        "id": "10240",
+        "question": "Un signal lumineux rouge avec une flèche verte à une intersection indique:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-1.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Arrêtez-vous et attendez que le signal vert avant de tourner dans le sens de la flèche",
+            "correct": false
+          },
+          {
+            "text": "La flèche verte est un signal pour les piétons seulement",
+            "correct": false
+          },
+          {
+            "text": "Traversez avec prudence dans le sens de la flèche",
+            "correct": true
+          },
+          {
+            "text": "Arrêtez-vous et traversez ensuite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Traversez avec prudence dans le sens de la flèche",
+        "explanation": ""
+      },
+      {
+        "id": "10214",
+        "question": "Le permis de stationnement accessible :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules2-27.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Permet de stationner partout pendant les périodes spécifiées",
+            "correct": false
+          },
+          {
+            "text": "Permet de stationner dans l'espace désigné, même si la personne handicapée n’est pas un passager du véhicule",
+            "correct": false
+          },
+          {
+            "text": "Il donne à chaque membre de votre famille le droit de stationner dans une place de stationnement réservée aux personnes handicapées",
+            "correct": false
+          },
+          {
+            "text": "Délivré à une personne, permet au véhicule sur lequel il est affiché de stationner dans un espace désigné stationnement pour personnes handicapées",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Délivré à une personne, permet au véhicule sur lequel il est affiché de stationner dans un espace désigné stationnement pour personnes handicapées",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "quiz": "Niveau G1 Guide de préparation de l'examen en ligne du MTO",
+    "url": "https://www.apnatoronto.com/test-de-permis-g1/test-pratique-du-permis-g1-le-code-de-la-route-3/",
+    "questions": [
+      {
+        "id": "10189",
+        "question": "Par beau temps, vous êtes tenu de garder une distance sécuritaire avec le véhicule qui vous précède. Vous devez garder au moins:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-12.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Une distance de deux secondes derrière l'autre véhicule",
+            "correct": true
+          },
+          {
+            "text": "Une distance équivalente à sept voitures derrière l'autre véhicule",
+            "correct": false
+          },
+          {
+            "text": "Une distance d’une seconde derrière l'autre véhicule",
+            "correct": false
+          },
+          {
+            "text": "Une distance équivalente à cinq voitures derrière l'autre véhicule",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Une distance de deux secondes derrière l'autre véhicule",
+        "explanation": ""
+      },
+      {
+        "id": "10177",
+        "question": "Les règles suivantes s’appliquent aux titulaires de permis de catégorie G1 et G2 :",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-24.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Toutes les réponses",
+            "correct": true
+          },
+          {
+            "text": "Chaque personne dans le véhicule doit porter une ceinture de sécurité",
+            "correct": false
+          },
+          {
+            "text": "Votre taux d'alcoolémie doit être nul",
+            "correct": false
+          },
+          {
+            "text": "Vous ne pouvez pas conduire si vous avez consommer de l'alcool",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes les réponses",
+        "explanation": ""
+      },
+      {
+        "id": "10169",
+        "question": "Si vous avez une crevaison en avant, le véhicule va s’incliner fortement vers:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-32.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Le coté de la roue crevée",
+            "correct": true
+          },
+          {
+            "text": "Le côté droit",
+            "correct": false
+          },
+          {
+            "text": "Le côté de la chaussée",
+            "correct": false
+          },
+          {
+            "text": "Le côté gauche",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Le coté de la roue crevée",
+        "explanation": ""
+      },
+      {
+        "id": "10166",
+        "question": "L'aquaplanage peut causer le dérapage de votre véhicule. Le terme «aquaplanage» signifie:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-35.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "La glace sur la chaussée",
+            "correct": false
+          },
+          {
+            "text": "La crevaison",
+            "correct": false
+          },
+          {
+            "text": "La pression des pneus est trop élevée",
+            "correct": false
+          },
+          {
+            "text": "Vos pneus glissent sur la surface de l'eau, comme des skis nautiques",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Vos pneus glissent sur la surface de l'eau, comme des skis nautiques",
+        "explanation": ""
+      },
+      {
+        "id": "10200",
+        "question": "A15 points d'inaptitude, votre permis sera suspendu pendant 30 jours. Après la suspension, le nombre de points dans votre dossier de conducteur sera réduite à:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-1.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Dix",
+            "correct": false
+          },
+          {
+            "text": "Cinq",
+            "correct": false
+          },
+          {
+            "text": "Trois",
+            "correct": false
+          },
+          {
+            "text": "Sept",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Sept",
+        "explanation": ""
+      },
+      {
+        "id": "10181",
+        "question": "Que devez-vous faire quand une voiture est arrêtée à un passage pour piétons pour permettre à un piéton de traverser?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-20.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Dépassez la voiture arrêtée sur la gauche",
+            "correct": false
+          },
+          {
+            "text": "Klaxonnez pour que le conducteur de la voiture immobilisée circule",
+            "correct": false
+          },
+          {
+            "text": "Dépassez la voiture immobilisée vers la droite",
+            "correct": false
+          },
+          {
+            "text": "Ne dépasser aucun véhicule a 30 mètres d'un passage pour piétons",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Ne dépasser aucun véhicule a 30 mètres d'un passage pour piétons",
+        "explanation": ""
+      },
+      {
+        "id": "10186",
+        "question": "Lors de la descente d'une colline escarpée, une pratique de conduite bonne et sûre est de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-15.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Rétrograder et utilisez à moteur pour aider au freinage",
+            "correct": true
+          },
+          {
+            "text": "Placez le levier de vitesses au point mort",
+            "correct": false
+          },
+          {
+            "text": "Relâchez l'embrayage et la côte",
+            "correct": false
+          },
+          {
+            "text": "Coupez le contact",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Rétrograder et utilisez à moteur pour aider au freinage",
+        "explanation": ""
+      },
+      {
+        "id": "10174",
+        "question": "Ce que vous ne pouvez pas voir a l'arrière du véhicule et à travers vos rétroviseurs latéraux se trouve dans votre",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-27.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "La zone sombre",
+            "correct": false
+          },
+          {
+            "text": "La zone de danger",
+            "correct": false
+          },
+          {
+            "text": "La zone de sécurité",
+            "correct": false
+          },
+          {
+            "text": "L’angle mort",
+            "correct": true
+          }
+        ],
+        "correct_answer": "L’angle mort",
+        "explanation": ""
+      },
+      {
+        "id": "10179",
+        "question": "Sauf si vous voulez tourner à gauche ou dépasser un autre véhicule, vous devez:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-22.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Conduire sur l'accotement de l'autoroute",
+            "correct": false
+          },
+          {
+            "text": "Rester sur la droite de la chaussée ou dans la voie de droite sur routes à voies multiples",
+            "correct": true
+          },
+          {
+            "text": "Conduire dans le centre de la chaussée",
+            "correct": false
+          },
+          {
+            "text": "Toujours conduire sur la voie de gauche",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Rester sur la droite de la chaussée ou dans la voie de droite sur routes à voies multiples",
+        "explanation": ""
+      },
+      {
+        "id": "10168",
+        "question": "Les conducteurs ayant obtenu leur permis en vertu du Programme de permis de conduire par étapes ne sont pas autorisés à conduire un véhicule:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-33.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Pendant la journée",
+            "correct": false
+          },
+          {
+            "text": "Sans superviseur",
+            "correct": false
+          },
+          {
+            "text": "Lorsqu’ils ont consommé de l’alcool",
+            "correct": true
+          },
+          {
+            "text": "Avec un taux d'alcoolémie supérieur mg .08/80 5 au mg",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Lorsqu’ils ont consommé de l’alcool",
+        "explanation": ""
+      },
+      {
+        "id": "10171",
+        "question": "Que devez-vous faire lorsque vous sortez d’une autoroute?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-30.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Faites ce que le véhicule qui vous précède fait",
+            "correct": false
+          },
+          {
+            "text": "Signalez et puis s'arrêtez votre véhicule pour attendre une circulation",
+            "correct": false
+          },
+          {
+            "text": "Signalez, puis accélérer en douceur pour intégrer le flot de la circulation, puis passez dans la voie de sortie",
+            "correct": false
+          },
+          {
+            "text": "Signalez votre intention, passez dans la voie de décélération, réduisez graduellement la vitesse et respectez les panneaux de sortie",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Signalez votre intention, passez dans la voie de décélération, réduisez graduellement la vitesse et respectez les panneaux de sortie",
+        "explanation": ""
+      },
+      {
+        "id": "10185",
+        "question": "Vous devez utiliser les feux de croisement lorsque vous conduisez un véhicule la nuit, lorsque vous:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-16.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Les phares d'un autre véhicule roulant en sens inverse vous éblouissent",
+            "correct": false
+          },
+          {
+            "text": "Croisez ou suivez un autre véhicule",
+            "correct": true
+          },
+          {
+            "text": "Approchez d'une intersection",
+            "correct": false
+          },
+          {
+            "text": "Un autre conducteur atténue ses lumières",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Croisez ou suivez un autre véhicule",
+        "explanation": ""
+      },
+      {
+        "id": "10178",
+        "question": "Lorsque vous décidez de faire demi-tour, votre première préoccupation devrait être de vérifier:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-23.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Rayon de virage du bord du trottoir",
+            "correct": false
+          },
+          {
+            "text": "Si cela est permis",
+            "correct": true
+          },
+          {
+            "text": "Les conditions météorologiques",
+            "correct": false
+          },
+          {
+            "text": "Hauteur du bord du trottoir",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Si cela est permis",
+        "explanation": ""
+      },
+      {
+        "id": "10193",
+        "question": "Par mauvais temps, tels que la pluie, la neige, la fumée et le brouillard, utilisez vos phares",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-8.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Aucune importance",
+            "correct": false
+          },
+          {
+            "text": "Feux de route",
+            "correct": false
+          },
+          {
+            "text": "Ne pas allumer les phares",
+            "correct": false
+          },
+          {
+            "text": "Feux de croisement",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Feux de croisement",
+        "explanation": ""
+      },
+      {
+        "id": "10188",
+        "question": "Sauf indication contraire, la limite de vitesse maximale permise sur la route à l'extérieur de la ville, d’un village ou d’une zone bâtie est la suivante:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-13.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "80 km/h",
+            "correct": true
+          },
+          {
+            "text": "50 km/h",
+            "correct": false
+          },
+          {
+            "text": "60 km/h",
+            "correct": false
+          },
+          {
+            "text": "100 km/h",
+            "correct": false
+          }
+        ],
+        "correct_answer": "80 km/h",
+        "explanation": ""
+      },
+      {
+        "id": "10180",
+        "question": "Une ligne discontinue à gauche de la voie où vous circulez signifie:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-21.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Dépasser à tout moment",
+            "correct": false
+          },
+          {
+            "text": "Dépassez seulement quant il fait jour",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez dépasser si la voie est libre",
+            "correct": true
+          },
+          {
+            "text": "Ne dépasser jamais",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous pouvez dépasser si la voie est libre",
+        "explanation": ""
+      },
+      {
+        "id": "10173",
+        "question": "Si vous ne fournissez pas ou refusez de fournir un échantillon d'haleine ou de sang lorsque la police vous le demande:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-28.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous recevez un avertissement qui sera inscrit sur votre dossier de conduite",
+            "correct": false
+          },
+          {
+            "text": "Votre permis sera suspendu immédiatement pour 7 jours",
+            "correct": false
+          },
+          {
+            "text": "Votre permis sera suspendu immédiatement pour 30 jours",
+            "correct": false
+          },
+          {
+            "text": "Votre permis sera suspendu immédiatement pour 90 jours",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Votre permis sera suspendu immédiatement pour 90 jours",
+        "explanation": ""
+      },
+      {
+        "id": "10192",
+        "question": "Lorsque vous garez votre véhicule en file dans une pente ou une cote:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-9.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Braquez vos roues avant vers la gauche et appliquez le frein à main",
+            "correct": false
+          },
+          {
+            "text": "Appliquez votre frein de stationnement seulement",
+            "correct": false
+          },
+          {
+            "text": "Laissez vos roues avant parallèles en bordure du trottoir",
+            "correct": false
+          },
+          {
+            "text": "Braquez les roues avant vers le trottoir ou vers la droite",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Braquez les roues avant vers le trottoir ou vers la droite",
+        "explanation": ""
+      },
+      {
+        "id": "10175",
+        "question": "Quand un «X» rouge est indiqué sur une voie de circulation:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-26.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Faites un arrêt immédiatement",
+            "correct": false
+          },
+          {
+            "text": "«X» rouge pour les piétons seulement",
+            "correct": false
+          },
+          {
+            "text": "Un conducteur ne doit entrer ou rester dans cette voie",
+            "correct": true
+          },
+          {
+            "text": "Feu de signalisation devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Un conducteur ne doit entrer ou rester dans cette voie",
+        "explanation": ""
+      },
+      {
+        "id": "10196",
+        "question": "La plupart des dérapages surviennent lorsque le conducteur:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-5.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Roule trop vite",
+            "correct": false
+          },
+          {
+            "text": "Accélère trop vite",
+            "correct": false
+          },
+          {
+            "text": "Toutes les réponses",
+            "correct": true
+          },
+          {
+            "text": "Frein a fond",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes les réponses",
+        "explanation": ""
+      },
+      {
+        "id": "10162",
+        "question": "Un virage à trois points commence à partir ___________ de la route.",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-39.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Centre",
+            "correct": false
+          },
+          {
+            "text": "Tout côté",
+            "correct": false
+          },
+          {
+            "text": "Côté gauche",
+            "correct": false
+          },
+          {
+            "text": "Côté extrême droit",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Côté extrême droit",
+        "explanation": ""
+      },
+      {
+        "id": "10183",
+        "question": "Le signe de la main et du bras pour ralentir ou arrêter est indiqué par:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-18.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Le bras étendu hors de la voiture et droit",
+            "correct": false
+          },
+          {
+            "text": "Le bras hors du véhicule et vers le haut",
+            "correct": false
+          },
+          {
+            "text": "Le bras hors du véhicule et vers le bas",
+            "correct": true
+          },
+          {
+            "text": "Mouvement circulaire",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Le bras hors du véhicule et vers le bas",
+        "explanation": ""
+      },
+      {
+        "id": "10164",
+        "question": "Le signal de la main et du bras pour le virage à gauche est indiqué par:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-37.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Bras levé et sorti",
+            "correct": false
+          },
+          {
+            "text": "Bras sorti et vers le bas",
+            "correct": false
+          },
+          {
+            "text": "Mouvement circulaire du bras",
+            "correct": false
+          },
+          {
+            "text": "Bras droit sorti par la fenêtre",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Bras droit sorti par la fenêtre",
+        "explanation": ""
+      },
+      {
+        "id": "10172",
+        "question": "Combien de jours les nouveaux résidents de l'Ontario ont-ils pour immatriculer leurs véhicules?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-29.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "30 jours",
+            "correct": true
+          },
+          {
+            "text": "60 jours",
+            "correct": false
+          },
+          {
+            "text": "90 jours",
+            "correct": false
+          },
+          {
+            "text": "120 jours",
+            "correct": false
+          }
+        ],
+        "correct_answer": "30 jours",
+        "explanation": ""
+      },
+      {
+        "id": "10163",
+        "question": "A n'importe quelle intersection où vous voulez tourner à gauche ou à droite ...?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-38.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Si vous tournez à gauche, vous devez attendre que la circulation approchante passe",
+            "correct": false
+          },
+          {
+            "text": "Tous ceux-ci",
+            "correct": true
+          },
+          {
+            "text": "Si vous tournez à gauche ou à droite, vous devez attendre que les piétons traversent",
+            "correct": false
+          },
+          {
+            "text": "Si vous tournez à droite, vous devriez vérifier votre angle mort pour les cyclistes qui approchent par derrière",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Tous ceux-ci",
+        "explanation": ""
+      },
+      {
+        "id": "10194",
+        "question": "Si un pneu éclate:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-7.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Gardez le pied sur le frein et dirigez le volant à gauche",
+            "correct": false
+          },
+          {
+            "text": "Relâchez l'accélérateur pour ralentir et diriger le volant fermement dans la direction où vous voulez aller",
+            "correct": true
+          },
+          {
+            "text": "Freinez avec force",
+            "correct": false
+          },
+          {
+            "text": "Gardez le pied sur le frein et dirigez le volant à droite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Relâchez l'accélérateur pour ralentir et diriger le volant fermement dans la direction où vous voulez aller",
+        "explanation": ""
+      },
+      {
+        "id": "10197",
+        "question": "Le plus proche qu’un conducteur peut stationner à une prise d’eau d'incendie est de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-4.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "3 mètres",
+            "correct": true
+          },
+          {
+            "text": "5 mètres",
+            "correct": false
+          },
+          {
+            "text": "6 mètres",
+            "correct": false
+          },
+          {
+            "text": "2 mètres",
+            "correct": false
+          }
+        ],
+        "correct_answer": "3 mètres",
+        "explanation": ""
+      },
+      {
+        "id": "10187",
+        "question": "Avant de reprendre la route suite à une position de stationnement:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-14.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Assurez-vous que la voie est libre de toute circulation et réintégrez rapidement la circulation",
+            "correct": false
+          },
+          {
+            "text": "Klaxonnez et réintégrez la circulation",
+            "correct": false
+          },
+          {
+            "text": "Toujours activer votre clignotant gauche et assurez-vous que la voie est libre de toute circulation, et réintégrer la circulation seulement quand il est sécuritaire de le faire",
+            "correct": true
+          },
+          {
+            "text": "Activez vos clignotants et réintégrez la circulation",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toujours activer votre clignotant gauche et assurez-vous que la voie est libre de toute circulation, et réintégrer la circulation seulement quand il est sécuritaire de le faire",
+        "explanation": ""
+      },
+      {
+        "id": "10165",
+        "question": "Combien de points de pénalité seront inscrits sur le permis de conduire d'un conducteur qui n'utilise pas un siège auto pour enfant ou un rehausseur comme l'exige la loi ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-36.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Deux points",
+            "correct": true
+          },
+          {
+            "text": "Cinq points",
+            "correct": false
+          },
+          {
+            "text": "Six points",
+            "correct": false
+          },
+          {
+            "text": "Trois points",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Deux points",
+        "explanation": ""
+      },
+      {
+        "id": "10184",
+        "question": "Il est plus dangereux de rouler à la vitesse maximale la nuit que pendant la journée parce que:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-17.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Votre temps de réaction est plus lent la nuit",
+            "correct": false
+          },
+          {
+            "text": "Vous ne pouvez pas voir aussi loin, même avec des phares allumés",
+            "correct": true
+          },
+          {
+            "text": "Certains conducteurs circulent irrégulièrement avec les feux de stationnement seulement",
+            "correct": false
+          },
+          {
+            "text": "Les routes sont plus susceptibles d'être glissantes dans la nuit",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous ne pouvez pas voir aussi loin, même avec des phares allumés",
+        "explanation": ""
+      },
+      {
+        "id": "10182",
+        "question": "A la rencontre des véhicules qui circulent en sens inverse dont les phares sont éblouissant la nuit:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-19.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Ouvrez et fermez les yeux rapidement",
+            "correct": false
+          },
+          {
+            "text": "Activez les feux de route de votre véhicule",
+            "correct": false
+          },
+          {
+            "text": "Fixez les phares du véhicule qui s'approche",
+            "correct": false
+          },
+          {
+            "text": "regardez devant vous et vers le haut, un peu à droite des phares",
+            "correct": true
+          }
+        ],
+        "correct_answer": "regardez devant vous et vers le haut, un peu à droite des phares",
+        "explanation": ""
+      },
+      {
+        "id": "10195",
+        "question": "Les feux de stationnement sont utilisés",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-6.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Lorsque vous conduisez dans la rue bien éclairée",
+            "correct": false
+          },
+          {
+            "text": "À n'importe quel moment",
+            "correct": false
+          },
+          {
+            "text": "Lorsque vous conduisez dans un épais brouillard",
+            "correct": false
+          },
+          {
+            "text": "Pour le stationnement seulement",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Pour le stationnement seulement",
+        "explanation": ""
+      },
+      {
+        "id": "10176",
+        "question": "Que doit faire un conducteur avant de s’engager sur une route à partir d'un chemin privé ou d’une allée/entrée?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-25.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Céder le passage à tous les véhicules qui circulent sur la route",
+            "correct": true
+          },
+          {
+            "text": "Klaxonner et avancer avec prudence",
+            "correct": false
+          },
+          {
+            "text": "Faire un signe de la main puis s’engager sur la route",
+            "correct": false
+          },
+          {
+            "text": "Entrez ou traverser la route le plus rapidement possible",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Céder le passage à tous les véhicules qui circulent sur la route",
+        "explanation": ""
+      },
+      {
+        "id": "10199",
+        "question": "Dans toutes les conditions, vous devriez rouler à une vitesse qui vous permet de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-2.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Vous arrêter à moins de 60 m",
+            "correct": false
+          },
+          {
+            "text": "Vous arrêter à une distance sécuritaire",
+            "correct": true
+          },
+          {
+            "text": "Vous arrêter à moins de 150 m",
+            "correct": false
+          },
+          {
+            "text": "Vous arrêter à moins de 90 m",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous arrêter à une distance sécuritaire",
+        "explanation": ""
+      },
+      {
+        "id": "10191",
+        "question": "Lorsqu'un autre véhicule veut vous dépasser:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-10.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Faites signe à l'autre conducteur de ne pas dépasser",
+            "correct": false
+          },
+          {
+            "text": "Vous devez vous déplacer vers la droite et le laisser vous dépasser",
+            "correct": true
+          },
+          {
+            "text": "Accélérez pour rendre le dépassement impossible",
+            "correct": false
+          },
+          {
+            "text": "Déplacez-vous vers la gauche pour empêcher le dépassement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous devez vous déplacer vers la droite et le laisser vous dépasser",
+        "explanation": ""
+      },
+      {
+        "id": "10167",
+        "question": "Vous ne devez pas suivre un véhicule d'urgence dont la sirène ou les clignotants fonctionnent à une distance de:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-34.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "150 mètres",
+            "correct": true
+          },
+          {
+            "text": "100 mètres",
+            "correct": false
+          },
+          {
+            "text": "50 mètres",
+            "correct": false
+          },
+          {
+            "text": "250 mètres",
+            "correct": false
+          }
+        ],
+        "correct_answer": "150 mètres",
+        "explanation": ""
+      },
+      {
+        "id": "10170",
+        "question": "Combien de points d'inaptitude seront-ils inscrits dans votre dossier de conduite si vous quittez les lieux d'une collision?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-31.jpg",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "4 points",
+            "correct": false
+          },
+          {
+            "text": "7 Points",
+            "correct": true
+          },
+          {
+            "text": "5 Points",
+            "correct": false
+          },
+          {
+            "text": "10 Points",
+            "correct": false
+          }
+        ],
+        "correct_answer": "7 Points",
+        "explanation": ""
+      },
+      {
+        "id": "10161",
+        "question": "Si vous inversez vers la gauche ...?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-40.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Tourner votre corps et votre tête vers la gauche et regarder par-dessus votre épaule gauche",
+            "correct": true
+          },
+          {
+            "text": "Tourner votre corps et votre tête vers la droite et regarder par-dessus votre épaule droite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Tourner votre corps et votre tête vers la gauche et regarder par-dessus votre épaule gauche",
+        "explanation": ""
+      },
+      {
+        "id": "10198",
+        "question": "Si votre véhicule tombe en panne sur une autoroute de la série 400, vous devez:",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-3.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Klaxonner et demander de l'assistance",
+            "correct": false
+          },
+          {
+            "text": "Vous ranger au bord de la route, activer vos feux de détresse et attendre de l'assistance",
+            "correct": true
+          },
+          {
+            "text": "Sortir et essayer d'agiter la circulation routière autour de votre véhicule",
+            "correct": false
+          },
+          {
+            "text": "Sortir et marcher pour obtenir de l'assistance",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous ranger au bord de la route, activer vos feux de détresse et attendre de l'assistance",
+        "explanation": ""
+      },
+      {
+        "id": "10190",
+        "question": "Si les roues de votre véhicule quittent la route.",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/rules3-11.png",
+        "image_alt": "",
+        "answers": [
+          {
+            "text": "Toutes les réponses",
+            "correct": true
+          },
+          {
+            "text": "Relâchez l'accélérateur pour ralentir",
+            "correct": false
+          },
+          {
+            "text": "Lorsque vous aurez repris la maîtrise de votre véhicule, tournez le volant vers la route",
+            "correct": false
+          },
+          {
+            "text": "Agrippez le volant fermement et évitez les coups de frein brusques",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Toutes les réponses",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "quiz": "Test pratique pour l'obtention du permis G1 de l’Ontario.",
+    "url": "https://www.apnatoronto.com/test-de-permis-g1/test-pratique-du-permis-g1-les-panneaux-de-signalisation-1/",
+    "questions": [
+      {
+        "id": "10033",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-18.png",
+        "image_alt": "Winding road ahead",
+        "answers": [
+          {
+            "text": "Chaussée rétrécie",
+            "correct": false
+          },
+          {
+            "text": "Route glissante lorsqu'elle est mouillée",
+            "correct": false
+          },
+          {
+            "text": "Intersection cachée devant",
+            "correct": false
+          },
+          {
+            "text": "Route sinueuse devant",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Route sinueuse devant",
+        "explanation": ""
+      },
+      {
+        "id": "10034",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-17.png",
+        "image_alt": "Prohibited sign",
+        "answers": [
+          {
+            "text": "Interdit d’entrée sauf à la circulation locale",
+            "correct": false
+          },
+          {
+            "text": "Signifie un rond-point devant",
+            "correct": false
+          },
+          {
+            "text": "Panneau de signalisation de l'interdiction",
+            "correct": true
+          },
+          {
+            "text": "Interdit d’entrée dans la chaussée",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Panneau de signalisation de l'interdiction",
+        "explanation": ""
+      },
+      {
+        "id": "10025",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-26.png",
+        "image_alt": "Two lanes ahead",
+        "answers": [
+          {
+            "text": "La route tourne à droite",
+            "correct": false
+          },
+          {
+            "text": "Deux voies devant: les deux voies convergent dans la même direction",
+            "correct": true
+          },
+          {
+            "text": "La route tourne à gauche",
+            "correct": false
+          },
+          {
+            "text": "Fusion à venir",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Deux voies devant: les deux voies convergent dans la même direction",
+        "explanation": ""
+      },
+      {
+        "id": "10047",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-4.png",
+        "image_alt": "Road work ahead",
+        "answers": [
+          {
+            "text": "Travaux routiers devant",
+            "correct": true
+          },
+          {
+            "text": "Zone de l'école devant",
+            "correct": false
+          },
+          {
+            "text": "Un panneau qui signale la construction remplaçant un signaleur en service",
+            "correct": false
+          },
+          {
+            "text": "Panneau réglementaire indiquant la réduction de vitesse",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Travaux routiers devant",
+        "explanation": ""
+      },
+      {
+        "id": "10043",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-8.png",
+        "image_alt": "Destination board",
+        "answers": [
+          {
+            "text": "Panneau de destination. Indique les directions vers les villes et les métropoles voisines",
+            "correct": true
+          },
+          {
+            "text": "Panneau signalant les piétons",
+            "correct": false
+          },
+          {
+            "text": "Attention zones scolaires où les enfants jouent",
+            "correct": false
+          },
+          {
+            "text": "Parc provincial",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Panneau de destination. Indique les directions vers les villes et les métropoles voisines",
+        "explanation": ""
+      },
+      {
+        "id": "10039",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-12.png",
+        "image_alt": "Divided highway begins",
+        "answers": [
+          {
+            "text": "La route devant est divisée en deux routes distinctes par un terre-plein",
+            "correct": true
+          },
+          {
+            "text": "Pont étroit",
+            "correct": false
+          },
+          {
+            "text": "Fin de la route à quatre voies",
+            "correct": false
+          },
+          {
+            "text": "Route en construction",
+            "correct": false
+          }
+        ],
+        "correct_answer": "La route devant est divisée en deux routes distinctes par un terre-plein",
+        "explanation": ""
+      },
+      {
+        "id": "10031",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-20.png",
+        "image_alt": "school zone",
+        "answers": [
+          {
+            "text": "Panneau signalant une aire de jeux",
+            "correct": false
+          },
+          {
+            "text": "Panneau signalant une zone scolaire",
+            "correct": true
+          },
+          {
+            "text": "Panneau signalant les enfants",
+            "correct": false
+          },
+          {
+            "text": "Enfants jouant dans un quartier résidentiel",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Panneau signalant une zone scolaire",
+        "explanation": ""
+      },
+      {
+        "id": "10022",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-29.png",
+        "image_alt": "Snowmobiles cross this road",
+        "answers": [
+          {
+            "text": "Attention: passage d'animaux",
+            "correct": false
+          },
+          {
+            "text": "Stationnement de motoneige à venir",
+            "correct": false
+          },
+          {
+            "text": "Parking pour vélos autorisé",
+            "correct": false
+          },
+          {
+            "text": "Les motoneiges traversent cette route",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Les motoneiges traversent cette route",
+        "explanation": ""
+      },
+      {
+        "id": "10048",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-3.png",
+        "image_alt": "Slow moving vehicle",
+        "answers": [
+          {
+            "text": "Véhicule lent sur la route circulant à moins de 40 km/h",
+            "correct": true
+          },
+          {
+            "text": "Panneau d'arrêt devant",
+            "correct": false
+          },
+          {
+            "text": "Céder le passage",
+            "correct": false
+          },
+          {
+            "text": "Impasse devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Véhicule lent sur la route circulant à moins de 40 km/h",
+        "explanation": ""
+      },
+      {
+        "id": "10028",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-23.png",
+        "image_alt": "Sharp turn or bend",
+        "answers": [
+          {
+            "text": "Route sinueuse",
+            "correct": false
+          },
+          {
+            "text": "Courbe raide ou virage dans le sens de la flèche",
+            "correct": true
+          },
+          {
+            "text": "Gardez la gauche",
+            "correct": false
+          },
+          {
+            "text": "Danger, fin de la route",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Courbe raide ou virage dans le sens de la flèche",
+        "explanation": ""
+      },
+      {
+        "id": "10029",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-22.png",
+        "image_alt": "Do not enter this road",
+        "answers": [
+          {
+            "text": "Gardez la droite",
+            "correct": false
+          },
+          {
+            "text": "Interdit de passer",
+            "correct": false
+          },
+          {
+            "text": "Gardez la gauche",
+            "correct": false
+          },
+          {
+            "text": "Sens interdit",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Sens interdit",
+        "explanation": ""
+      },
+      {
+        "id": "10038",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-13.png",
+        "image_alt": "The driver in this lane must turn right",
+        "answers": [
+          {
+            "text": "Stationnement interdit des flèches vers le coin",
+            "correct": false
+          },
+          {
+            "text": "Panneau d’usage de la voie permettant tous les virages, y compris le virage à gauche",
+            "correct": false
+          },
+          {
+            "text": "Un préavis de danger",
+            "correct": false
+          },
+          {
+            "text": "Le conducteur sur cette voie doit tourner à droite",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Le conducteur sur cette voie doit tourner à droite",
+        "explanation": ""
+      },
+      {
+        "id": "10041",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-10.png",
+        "image_alt": "Bump or uneven pavement",
+        "answers": [
+          {
+            "text": "Pont ou viaduc",
+            "correct": false
+          },
+          {
+            "text": "Usine, ralentissez",
+            "correct": false
+          },
+          {
+            "text": "Dos d'âne ou pavé inégal sur la chaussée",
+            "correct": true
+          },
+          {
+            "text": "Zone de travaux",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Dos d'âne ou pavé inégal sur la chaussée",
+        "explanation": ""
+      },
+      {
+        "id": "10023",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-28.png",
+        "image_alt": "Paved surface ends ahead",
+        "answers": [
+          {
+            "text": "Intersection à venir",
+            "correct": false
+          },
+          {
+            "text": "La surface pavée se termine devant",
+            "correct": true
+          },
+          {
+            "text": "Pont à venir",
+            "correct": false
+          },
+          {
+            "text": "Route étroite à venir",
+            "correct": false
+          }
+        ],
+        "correct_answer": "La surface pavée se termine devant",
+        "explanation": ""
+      },
+      {
+        "id": "10049",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-2.png",
+        "image_alt": "Keep to the right of the traffic island",
+        "answers": [
+          {
+            "text": "Gardez la droite de l'îlot de circulation",
+            "correct": true
+          },
+          {
+            "text": "La route tourne à droite puis à gauche",
+            "correct": false
+          },
+          {
+            "text": "Dépassez par la droit",
+            "correct": false
+          },
+          {
+            "text": "Route sinueuse devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Gardez la droite de l'îlot de circulation",
+        "explanation": ""
+      },
+      {
+        "id": "10032",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-19.png",
+        "image_alt": "Permissive sign",
+        "answers": [
+          {
+            "text": "Route pour les gros camions",
+            "correct": false
+          },
+          {
+            "text": "Aucun camion",
+            "correct": false
+          },
+          {
+            "text": "Itinéraire pour camions",
+            "correct": false
+          },
+          {
+            "text": "Panneau de signalisation de permission",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Panneau de signalisation de permission",
+        "explanation": ""
+      },
+      {
+        "id": "10042",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-9.png",
+        "image_alt": "Slow traffic on multi-lane roads must keep right",
+        "answers": [
+          {
+            "text": "Les Véhicules lents circulant sur la route à plusieurs voies doivent rester à droite",
+            "correct": true
+          },
+          {
+            "text": "Attention passage des autobus scolaires",
+            "correct": false
+          },
+          {
+            "text": "Panneau de passage pour écoliers",
+            "correct": false
+          },
+          {
+            "text": "Intersection X des véhicules scolaires",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Les Véhicules lents circulant sur la route à plusieurs voies doivent rester à droite",
+        "explanation": ""
+      },
+      {
+        "id": "10044",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-7.png",
+        "image_alt": "Traffic lights ahead",
+        "answers": [
+          {
+            "text": "Dos d'âne à 120 mètres",
+            "correct": false
+          },
+          {
+            "text": "Feux de circulation devant. Ralentissez.",
+            "correct": true
+          },
+          {
+            "text": "Panneau d'arrêt à 150 mètres",
+            "correct": false
+          },
+          {
+            "text": "Passage à niveau",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Feux de circulation devant. Ralentissez.",
+        "explanation": ""
+      },
+      {
+        "id": "10045",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-6.png",
+        "image_alt": "No U turn",
+        "answers": [
+          {
+            "text": "Interdit de tourner pour aller dans le sens opposé. (Demi-tour)",
+            "correct": true
+          },
+          {
+            "text": "Aucun virage à droite autorisé",
+            "correct": false
+          },
+          {
+            "text": "Route glissante lorsqu'elle est mouillée",
+            "correct": false
+          },
+          {
+            "text": "Aucun virage à gauche autorisé",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Interdit de tourner pour aller dans le sens opposé. (Demi-tour)",
+        "explanation": ""
+      },
+      {
+        "id": "10035",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-16.png",
+        "image_alt": "You must let traffic in the intersection or close to it go first",
+        "answers": [
+          {
+            "text": "Zone d'école devant",
+            "correct": false
+          },
+          {
+            "text": "Passage à niveau",
+            "correct": false
+          },
+          {
+            "text": "Vous avez la priorité de passage",
+            "correct": false
+          },
+          {
+            "text": "Cédez le passage aux autres véhicules dans l'intersection ou à proximité",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Cédez le passage aux autres véhicules dans l'intersection ou à proximité",
+        "explanation": ""
+      },
+      {
+        "id": "10050",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-1.png",
+        "image_alt": "You must come to a complete stop",
+        "answers": [
+          {
+            "text": "Panneau de signalisation de dos d'âne à 150 mètres",
+            "correct": false
+          },
+          {
+            "text": "Vous devez marquer un arrêt complet",
+            "correct": true
+          },
+          {
+            "text": "Ne vous arrêtez que si d'autres véhicules s'approchent",
+            "correct": false
+          },
+          {
+            "text": "Panneau d'arrêt à 150 mètres",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Vous devez marquer un arrêt complet",
+        "explanation": ""
+      },
+      {
+        "id": "10030",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-21.png",
+        "image_alt": "I am turning right",
+        "answers": [
+          {
+            "text": "Je ralenti ou d'arrête",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez me dépasser",
+            "correct": false
+          },
+          {
+            "text": "Je tourne à droite",
+            "correct": true
+          },
+          {
+            "text": "Je tourne à gauche",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Je tourne à droite",
+        "explanation": ""
+      },
+      {
+        "id": "10046",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-5.png",
+        "image_alt": "Do not turn left",
+        "answers": [
+          {
+            "text": "Ne pas tourner à droite à l'intersection",
+            "correct": false
+          },
+          {
+            "text": "Vous vous approchez d'un îlot",
+            "correct": false
+          },
+          {
+            "text": "Intersection cachée devant",
+            "correct": false
+          },
+          {
+            "text": "Interdit de tourner à gauche dans l'intersection",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Interdit de tourner à gauche dans l'intersection",
+        "explanation": ""
+      },
+      {
+        "id": "10021",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-30.png",
+        "image_alt": "Passing permitted",
+        "answers": [
+          {
+            "text": "Parking parallèle autorisé",
+            "correct": false
+          },
+          {
+            "text": "Trafic à double sens",
+            "correct": false
+          },
+          {
+            "text": "Dépassement permis",
+            "correct": true
+          },
+          {
+            "text": "Courses de rue autorisées",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Dépassement permis",
+        "explanation": ""
+      },
+      {
+        "id": "10037",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-14.png",
+        "image_alt": "Do not stop in the area between the signs",
+        "answers": [
+          {
+            "text": "Interdit d’entrer dans l'intersection",
+            "correct": false
+          },
+          {
+            "text": "Arrêtez interdit entre ces panneaux",
+            "correct": true
+          },
+          {
+            "text": "S'arrêter aux panneaux d'arrêt dans le sens des flèches",
+            "correct": false
+          },
+          {
+            "text": "Les véhicules qui viennent de l'angle indiqué doivent s'arrêter",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Arrêtez interdit entre ces panneaux",
+        "explanation": ""
+      },
+      {
+        "id": "10027",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-24.png",
+        "image_alt": "I am turning left",
+        "answers": [
+          {
+            "text": "Je tourne à gauche",
+            "correct": true
+          },
+          {
+            "text": "Je tourne à droite",
+            "correct": false
+          },
+          {
+            "text": "Je ralenti ou m'arrête",
+            "correct": false
+          },
+          {
+            "text": "Je m'arrête",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Je tourne à gauche",
+        "explanation": ""
+      },
+      {
+        "id": "10024",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-27.png",
+        "image_alt": "Sharp curves in the road",
+        "answers": [
+          {
+            "text": "Des courbes prononcées sur la route",
+            "correct": true
+          },
+          {
+            "text": "Sortir à droite",
+            "correct": false
+          },
+          {
+            "text": "Route sinueuse à venir",
+            "correct": false
+          },
+          {
+            "text": "Passage pour piétons à venir",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Des courbes prononcées sur la route",
+        "explanation": ""
+      },
+      {
+        "id": "10036",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-15.png",
+        "image_alt": "Speed limit changes ahead",
+        "answers": [
+          {
+            "text": "Limite de vitesse pour les zones scolaires rurales",
+            "correct": false
+          },
+          {
+            "text": "Vitesse maximale de 50 km /h à partir de ce panneau jusqu'à la prochaine sortie",
+            "correct": false
+          },
+          {
+            "text": "Fin de la zone de 50 km par heure",
+            "correct": false
+          },
+          {
+            "text": "Changement de la limite de vitesse devant",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Changement de la limite de vitesse devant",
+        "explanation": ""
+      },
+      {
+        "id": "10026",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-25.png",
+        "image_alt": "I am slowing or stopping",
+        "answers": [
+          {
+            "text": "Je tourne à droite",
+            "correct": false
+          },
+          {
+            "text": "Je ralenti ou m'arrête",
+            "correct": true
+          },
+          {
+            "text": "Je tourne à gauche",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez me dépasser",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Je ralenti ou m'arrête",
+        "explanation": ""
+      },
+      {
+        "id": "10040",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg1-11.png",
+        "image_alt": "Railway crossing ahead",
+        "answers": [
+          {
+            "text": "Passage à niveau devant",
+            "correct": true
+          },
+          {
+            "text": "Vous approchez d'une intersection à 4 voies",
+            "correct": false
+          },
+          {
+            "text": "Vous approchez d'une zone de l'hôpital",
+            "correct": false
+          },
+          {
+            "text": "Passage pour piétons devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Passage à niveau devant",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "quiz": "Test pratique pour l'obtention du permis G1 de l'Ontario 2026",
+    "url": "https://www.apnatoronto.com/test-de-permis-g1/test-pratique-du-permis-g1-les-panneaux-de-signalisation-2/",
+    "questions": [
+      {
+        "id": "10079",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-2.png",
+        "image_alt": "Steep hill ahead",
+        "answers": [
+          {
+            "text": "Route cahoteuse devant",
+            "correct": false
+          },
+          {
+            "text": "Fin de la chaussée dans 500 pieds",
+            "correct": false
+          },
+          {
+            "text": "Contrôle de sécurité devant",
+            "correct": false
+          },
+          {
+            "text": "Pente abrupte. Vous devrez peut-être rétrograder",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Pente abrupte. Vous devrez peut-être rétrograder",
+        "explanation": ""
+      },
+      {
+        "id": "10072",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-9.png",
+        "image_alt": "Bicycle crossing ahead",
+        "answers": [
+          {
+            "text": "Seulement autorisé aux bicyclettes",
+            "correct": false
+          },
+          {
+            "text": "Les bicyclettes traversent la route",
+            "correct": true
+          },
+          {
+            "text": "Stationnement pour bicyclettes",
+            "correct": false
+          },
+          {
+            "text": "Interdit aux bicyclettes",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Les bicyclettes traversent la route",
+        "explanation": ""
+      },
+      {
+        "id": "10063",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-18.png",
+        "image_alt": "Deer regularly cross this road",
+        "answers": [
+          {
+            "text": "Zoo",
+            "correct": false
+          },
+          {
+            "text": "Fin du passage piéton",
+            "correct": false
+          },
+          {
+            "text": "Les chevreuils traversent régulièrement cette route; redoublez de prudence",
+            "correct": true
+          },
+          {
+            "text": "Vue panoramique devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Les chevreuils traversent régulièrement cette route; redoublez de prudence",
+        "explanation": ""
+      },
+      {
+        "id": "10060",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-21.png",
+        "image_alt": "Slight bend or curve in the road ahead",
+        "answers": [
+          {
+            "text": "Virage à droite autorisé",
+            "correct": false
+          },
+          {
+            "text": "Route sinueuse avant",
+            "correct": false
+          },
+          {
+            "text": "Légère courbure ou une courbe dans la route devant",
+            "correct": true
+          },
+          {
+            "text": "Virage à droite seulement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Légère courbure ou une courbe dans la route devant",
+        "explanation": ""
+      },
+      {
+        "id": "10069",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-12.png",
+        "image_alt": "Do not pass on this road",
+        "answers": [
+          {
+            "text": "Défense de dépasser sur cette route",
+            "correct": true
+          },
+          {
+            "text": "Stationnement interdit",
+            "correct": false
+          },
+          {
+            "text": "Voie à sens unique",
+            "correct": false
+          },
+          {
+            "text": "Entrée interdite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Défense de dépasser sur cette route",
+        "explanation": ""
+      },
+      {
+        "id": "10058",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-23.png",
+        "image_alt": "Traffic may travel in one direction only",
+        "answers": [
+          {
+            "text": "Circulation à double voie devant",
+            "correct": false
+          },
+          {
+            "text": "Défense de tourner pas à droite",
+            "correct": false
+          },
+          {
+            "text": "La circulation se déplacer dans une seule direction ou Sens unique",
+            "correct": true
+          },
+          {
+            "text": "Fin de la double voie",
+            "correct": false
+          }
+        ],
+        "correct_answer": "La circulation se déplacer dans une seule direction ou Sens unique",
+        "explanation": ""
+      },
+      {
+        "id": "10071",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-10.png",
+        "image_alt": "Construction work one kilometre ahead",
+        "answers": [
+          {
+            "text": "Travaux routiers devant",
+            "correct": false
+          },
+          {
+            "text": "Voie fermée devant",
+            "correct": false
+          },
+          {
+            "text": "Début de la zone de construction",
+            "correct": false
+          },
+          {
+            "text": "Travaux d'arpentage dans un kilomètre",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Travaux d'arpentage dans un kilomètre",
+        "explanation": ""
+      },
+      {
+        "id": "10057",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-24.png",
+        "image_alt": "The lane is only for two-way left turns",
+        "answers": [
+          {
+            "text": "La voie est seulement pour les virages à gauche à double voies",
+            "correct": true
+          },
+          {
+            "text": "Circulation dans les deux sens devant",
+            "correct": false
+          },
+          {
+            "text": "Début de la circulation en double sens",
+            "correct": false
+          },
+          {
+            "text": "Fin de la double voie",
+            "correct": false
+          }
+        ],
+        "correct_answer": "La voie est seulement pour les virages à gauche à double voies",
+        "explanation": ""
+      },
+      {
+        "id": "10068",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-13.png",
+        "image_alt": "Do not turn left during the times shown",
+        "answers": [
+          {
+            "text": "Défense de tourner à gauche pendant les heures indiquées",
+            "correct": true
+          },
+          {
+            "text": "Vous pouvez tourner à gauche uniquement pendant le temps indiqué",
+            "correct": false
+          },
+          {
+            "text": "Demi-tour interdit",
+            "correct": false
+          },
+          {
+            "text": "Défense de tourner à droite pendant les heures indiquées",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Défense de tourner à gauche pendant les heures indiquées",
+        "explanation": ""
+      },
+      {
+        "id": "10077",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-4.png",
+        "image_alt": "Right lane ends ahead",
+        "answers": [
+          {
+            "text": "Fin de la voie de droite",
+            "correct": true
+          },
+          {
+            "text": "Intersection cachée devant",
+            "correct": false
+          },
+          {
+            "text": "Vous approchez une colline escarpée",
+            "correct": false
+          },
+          {
+            "text": "Passage pour piétons devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Fin de la voie de droite",
+        "explanation": ""
+      },
+      {
+        "id": "10080",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-1.png",
+        "image_alt": "Pavement narrows ahead",
+        "answers": [
+          {
+            "text": "Chaussée rétrécie",
+            "correct": true
+          },
+          {
+            "text": "Intersection cachée",
+            "correct": false
+          },
+          {
+            "text": "Route à chaussées séparées devant",
+            "correct": false
+          },
+          {
+            "text": "Vous approchez d'une rue à sens unique",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Chaussée rétrécie",
+        "explanation": ""
+      },
+      {
+        "id": "10074",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-7.png",
+        "image_alt": "Stop sign ahead",
+        "answers": [
+          {
+            "text": "Panneau d’arrêt. Ralentissez",
+            "correct": true
+          },
+          {
+            "text": "Cédez le passage",
+            "correct": false
+          },
+          {
+            "text": "Véhicules circulant lentement devant",
+            "correct": false
+          },
+          {
+            "text": "Impasse devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Panneau d’arrêt. Ralentissez",
+        "explanation": ""
+      },
+      {
+        "id": "10051",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-30.png",
+        "image_alt": "Reverse curve left",
+        "answers": [
+          {
+            "text": "Tourner à droite seulement",
+            "correct": false
+          },
+          {
+            "text": "Ne pas tourner à gauche",
+            "correct": false
+          },
+          {
+            "text": "inverser la courbe vers la gauche",
+            "correct": true
+          },
+          {
+            "text": "Tourner à gauche seulement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "inverser la courbe vers la gauche",
+        "explanation": ""
+      },
+      {
+        "id": "10055",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-26.png",
+        "image_alt": "Dangerous goods prohibited",
+        "answers": [
+          {
+            "text": "Ne pas entrer",
+            "correct": false
+          },
+          {
+            "text": "Ne pas traverser",
+            "correct": false
+          },
+          {
+            "text": "Marchandises dangereuses interdites",
+            "correct": true
+          },
+          {
+            "text": "Stationnement interdit",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Marchandises dangereuses interdites",
+        "explanation": ""
+      },
+      {
+        "id": "10078",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-3.png",
+        "image_alt": "Pavement is slippery when wet",
+        "answers": [
+          {
+            "text": "Route cahoteuse",
+            "correct": false
+          },
+          {
+            "text": "La chaussée est glissante lorsqu'elle est mouillée",
+            "correct": true
+          },
+          {
+            "text": "Route sinueuse devant",
+            "correct": false
+          },
+          {
+            "text": "Passage interdit",
+            "correct": false
+          }
+        ],
+        "correct_answer": "La chaussée est glissante lorsqu'elle est mouillée",
+        "explanation": ""
+      },
+      {
+        "id": "10065",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-16.png",
+        "image_alt": "No pedestrians allowed on this road",
+        "answers": [
+          {
+            "text": "Route interdite aux piétons",
+            "correct": true
+          },
+          {
+            "text": "Fin du passage piéton",
+            "correct": false
+          },
+          {
+            "text": "Permis aux piétons",
+            "correct": false
+          },
+          {
+            "text": "Entrée interdite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Route interdite aux piétons",
+        "explanation": ""
+      },
+      {
+        "id": "10053",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-28.png",
+        "image_alt": "There may be water flowing over the road",
+        "answers": [
+          {
+            "text": "Zone montagneuse à venir",
+            "correct": false
+          },
+          {
+            "text": "Il peut y avoir de l'eau qui coule sur la route",
+            "correct": true
+          },
+          {
+            "text": "Zone de construction à venir",
+            "correct": false
+          },
+          {
+            "text": "Attention: Pont à venir",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Il peut y avoir de l'eau qui coule sur la route",
+        "explanation": ""
+      },
+      {
+        "id": "10064",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-17.png",
+        "image_alt": "No bicycles allowed on this road",
+        "answers": [
+          {
+            "text": "Route interdite aux bicyclettes",
+            "correct": true
+          },
+          {
+            "text": "Interdit aux bicyclettes sauf celles portant un laissez-passer valide",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez stationner votre bicyclette ici",
+            "correct": false
+          },
+          {
+            "text": "Ne laissez pas votre bicyclette ici",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Route interdite aux bicyclettes",
+        "explanation": ""
+      },
+      {
+        "id": "10061",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-20.png",
+        "image_alt": "Road branching off ahead",
+        "answers": [
+          {
+            "text": "Route bifurquée",
+            "correct": true
+          },
+          {
+            "text": "Impasse devant",
+            "correct": false
+          },
+          {
+            "text": "Allée cachée devant",
+            "correct": false
+          },
+          {
+            "text": "Impasse sur la droite",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Route bifurquée",
+        "explanation": ""
+      },
+      {
+        "id": "10073",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-8.png",
+        "image_alt": "Divided highway ends",
+        "answers": [
+          {
+            "text": "Route en construction",
+            "correct": false
+          },
+          {
+            "text": "La route à chaussées séparées à venir",
+            "correct": false
+          },
+          {
+            "text": "Fin de la chaussée divisée",
+            "correct": true
+          },
+          {
+            "text": "Pont étroit devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Fin de la chaussée divisée",
+        "explanation": ""
+      },
+      {
+        "id": "10066",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-15.png",
+        "image_alt": "Flashing lights on the arrows show the direction to follow",
+        "answers": [
+          {
+            "text": "Virage à droite seulement",
+            "correct": false
+          },
+          {
+            "text": "Les feux clignotants sur les flèches indiquent la direction à suivre",
+            "correct": true
+          },
+          {
+            "text": "Défense de tourner à droite",
+            "correct": false
+          },
+          {
+            "text": "Virage à gauche seulement",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Les feux clignotants sur les flèches indiquent la direction à suivre",
+        "explanation": ""
+      },
+      {
+        "id": "10067",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-14.png",
+        "image_alt": "Do not turn right when facing a red light at the intersection",
+        "answers": [
+          {
+            "text": "Défense de tourner à gauche",
+            "correct": false
+          },
+          {
+            "text": "Seul le virage à droite est permis",
+            "correct": false
+          },
+          {
+            "text": "Défense de tourner à droite",
+            "correct": false
+          },
+          {
+            "text": "Défense de tourner à droite lorsque le feu est rouge à l'intersection",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Défense de tourner à droite lorsque le feu est rouge à l'intersection",
+        "explanation": ""
+      },
+      {
+        "id": "10070",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-11.png",
+        "image_alt": "Do not drive through the intersection",
+        "answers": [
+          {
+            "text": "Traversée permise",
+            "correct": false
+          },
+          {
+            "text": "Vous pouvez traverser l intersection, si libre",
+            "correct": false
+          },
+          {
+            "text": "Interdit de tourner à gauche",
+            "correct": false
+          },
+          {
+            "text": "Défense de traverser l’intersection",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Défense de traverser l’intersection",
+        "explanation": ""
+      },
+      {
+        "id": "10054",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-27.png",
+        "image_alt": "Dangerous goods route",
+        "answers": [
+          {
+            "text": "Route des marchandises dangereuses",
+            "correct": true
+          },
+          {
+            "text": "Route pour camions",
+            "correct": false
+          },
+          {
+            "text": "Le stationnement est autorisé",
+            "correct": false
+          },
+          {
+            "text": "Dépassement autorisé",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Route des marchandises dangereuses",
+        "explanation": ""
+      },
+      {
+        "id": "10056",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-25.png",
+        "image_alt": "Watch for pedestrians",
+        "answers": [
+          {
+            "text": "Piétons seulement",
+            "correct": false
+          },
+          {
+            "text": "Fin de la zone scolaire",
+            "correct": false
+          },
+          {
+            "text": "Interdit au piétons",
+            "correct": false
+          },
+          {
+            "text": "Faites attention aux piétons et soyez prêts à partager la chaussée avec eux",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Faites attention aux piétons et soyez prêts à partager la chaussée avec eux",
+        "explanation": ""
+      },
+      {
+        "id": "10059",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-22.png",
+        "image_alt": "Share the road with oncoming traffic",
+        "answers": [
+          {
+            "text": "Fin de la double voie",
+            "correct": false
+          },
+          {
+            "text": "Début de la circulation a double voie",
+            "correct": false
+          },
+          {
+            "text": "Circulation à double voie",
+            "correct": false
+          },
+          {
+            "text": "Partagez la route avec la circulation venant en sens inverse",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Partagez la route avec la circulation venant en sens inverse",
+        "explanation": ""
+      },
+      {
+        "id": "10075",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-6.png",
+        "image_alt": "Do not park in the area between the signs",
+        "answers": [
+          {
+            "text": "Parking gratuit disponible",
+            "correct": false
+          },
+          {
+            "text": "Se garer dans la zone située entre les flèches",
+            "correct": false
+          },
+          {
+            "text": "Parking restreint disponible",
+            "correct": false
+          },
+          {
+            "text": "Ne pas vous garer dans la zone située entre les flèches",
+            "correct": true
+          }
+        ],
+        "correct_answer": "Ne pas vous garer dans la zone située entre les flèches",
+        "explanation": ""
+      },
+      {
+        "id": "10062",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-19.png",
+        "image_alt": "Intersection ahead",
+        "answers": [
+          {
+            "text": "Circulation à sens unique",
+            "correct": false
+          },
+          {
+            "text": "Circulation dans les deux sens",
+            "correct": false
+          },
+          {
+            "text": "Intersection. La flèche indique la priorité",
+            "correct": true
+          },
+          {
+            "text": "Entrave devant",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Intersection. La flèche indique la priorité",
+        "explanation": ""
+      },
+      {
+        "id": "10052",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-29.png",
+        "image_alt": "Dead end",
+        "answers": [
+          {
+            "text": "Impasse",
+            "correct": true
+          },
+          {
+            "text": "Ne pas s’arrêter",
+            "correct": false
+          },
+          {
+            "text": "Passage à niveau",
+            "correct": false
+          },
+          {
+            "text": "Zone de construction",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Impasse",
+        "explanation": ""
+      },
+      {
+        "id": "10076",
+        "question": "Que signifie ce panneau ?",
+        "image": "https://www.apnatoronto.com/wp-content/uploads/sg2-5.png",
+        "image_alt": "Roundabout Ahead",
+        "answers": [
+          {
+            "text": "Passage pour piétons devant",
+            "correct": false
+          },
+          {
+            "text": "Virages raides sur la route",
+            "correct": false
+          },
+          {
+            "text": "Rond-point à venir. Réduire la vitesse",
+            "correct": true
+          },
+          {
+            "text": "Danger proche du bord de la route",
+            "correct": false
+          }
+        ],
+        "correct_answer": "Rond-point à venir. Réduire la vitesse",
+        "explanation": ""
+      }
+    ]
+  }
+]
