@@ -6,14 +6,17 @@ import '../../data/question.dart';
 import '../../l10n/strings.dart';
 
 /// Question image on a white rounded "plate" so signs stay readable in dark mode.
+/// Large images open full screen with pinch-to-zoom; list thumbnails keep their row's tap.
 class QuestionImage extends StatelessWidget {
   final String path;
   final double maxHeight;
   const QuestionImage(this.path, {super.key, this.maxHeight = 200});
 
+  bool get _zoomable => maxHeight >= 100;
+
   @override
   Widget build(BuildContext context) {
-    return Container(
+    final plate = Container(
       constraints: BoxConstraints(maxHeight: maxHeight),
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
@@ -23,7 +26,78 @@ class QuestionImage extends StatelessWidget {
       ),
       child: Image.asset(path, fit: BoxFit.contain),
     );
+    if (!_zoomable) return plate;
+    return GestureDetector(
+      onTap: () => _openFull(context),
+      child: Stack(
+        children: [
+          plate,
+          Positioned(
+            right: 8,
+            bottom: 8,
+            child: Container(
+              width: 28,
+              height: 28,
+              decoration: const BoxDecoration(
+                color: Color(0x99000000),
+                shape: BoxShape.circle,
+              ),
+              child: const CustomPaint(painter: _ExpandIcon()),
+            ),
+          ),
+        ],
+      ),
+    );
   }
+
+  void _openFull(BuildContext context) {
+    showDialog<void>(
+      context: context,
+      barrierColor: Colors.black87,
+      builder: (c) => GestureDetector(
+        onTap: () => Navigator.of(c).pop(),
+        onVerticalDragEnd: (_) => Navigator.of(c).pop(),
+        child: InteractiveViewer(
+          maxScale: 5,
+          child: Center(
+            child: Container(
+              margin: const EdgeInsets.all(16),
+              padding: const EdgeInsets.all(20),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(24),
+              ),
+              child: Image.asset(path, fit: BoxFit.contain),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+// Drawn instead of Icons.open_in_full: a new icon glyph would change the
+// release's font asset, which a Shorebird patch cannot ship.
+class _ExpandIcon extends CustomPainter {
+  const _ExpandIcon();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Paint()
+      ..color = Colors.white
+      ..strokeWidth = 2
+      ..strokeCap = StrokeCap.round
+      ..style = PaintingStyle.stroke;
+    final w = size.width, a = w * 0.28, b = w * 0.72, h = w * 0.18;
+    canvas.drawLine(Offset(a, b), Offset(b, a), p); // diagonal
+    canvas.drawLine(Offset(b, a), Offset(b - h, a), p); // top-right head
+    canvas.drawLine(Offset(b, a), Offset(b, a + h), p);
+    canvas.drawLine(Offset(a, b), Offset(a + h, b), p); // bottom-left head
+    canvas.drawLine(Offset(a, b), Offset(a, b - h), p);
+  }
+
+  @override
+  bool shouldRepaint(_ExpandIcon old) => false;
 }
 
 /// Question text, with the localized fallback for sign-only questions.

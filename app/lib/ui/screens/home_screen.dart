@@ -10,6 +10,7 @@ import '../widgets/feu.dart';
 import '../widgets/road.dart';
 import 'flashcard_screen.dart';
 import 'quiz_screen.dart';
+import 'route_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -28,6 +29,8 @@ class HomeScreen extends StatelessWidget {
     final waiting = counts.due + counts.fresh;
     final streak = p.currentStreak(now);
     final mistakes = app.mistakesCount;
+    final goalDone = app.goalDoneToday;
+    final firstIn = app.daysToFirstMastery;
 
     final tiles = <_Mode>[
       _Mode(
@@ -162,11 +165,13 @@ class HomeScreen extends StatelessWidget {
 
               // ---- daily session
               _DailyCard(
-                title: s.dailySession,
-                info: s.dailyInfo(counts.due, counts.fresh),
-                done: p.activeToday(now),
+                title: goalDone ? s.todayDone : s.dailySession,
+                info: goalDone
+                    ? '${s.tomorrow} : ${s.tomorrowReviews(app.dueTomorrow, app.masteredTomorrow)}\n${s.wantMore}'
+                    : s.dailyInfo(counts.due, counts.fresh),
+                done: goalDone,
                 doneLabel: s.todayDone,
-                button: s.start,
+                button: goalDone ? s.keepGoingMore : s.start,
                 onTap: () =>
                     _open(context, const QuizScreen(mode: QuizMode.daily)),
               ),
@@ -174,6 +179,7 @@ class HomeScreen extends StatelessWidget {
 
               // ---- readiness speedometer
               _Plate(
+                onTap: () => _showHowItWorks(context, s),
                 padding: const EdgeInsets.fromLTRB(16, 16, 18, 16),
                 child: Row(
                   children: [
@@ -203,12 +209,52 @@ class HomeScreen extends StatelessWidget {
                           Text(
                             app.isReady
                                 ? s.readyYes
-                                : '${app.masteredCount()}/${app.totalCount()} ${s.mastered}',
+                                : s.onTheWay(
+                                    app.inProgressCount(),
+                                    app.masteredCount(),
+                                  ),
                             style: TextStyle(
                               fontSize: 13,
                               fontWeight: FontWeight.w600,
                               color: pal.muted,
                             ),
+                          ),
+                          if (app.readinessGainToday > 0)
+                            Text(
+                              s.gainToday(app.readinessGainToday),
+                              style: TextStyle(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w800,
+                                color: pal.success,
+                              ),
+                            ),
+                          if (firstIn != null)
+                            Text(
+                              s.firstMasteryIn(firstIn),
+                              style: TextStyle(fontSize: 12, color: pal.muted),
+                            ),
+                          const SizedBox(height: 4),
+                          Row(
+                            children: [
+                              Icon(
+                                Icons.info_outline_rounded,
+                                size: 14,
+                                color: pal.muted,
+                              ),
+                              const SizedBox(width: 4),
+                              Flexible(
+                                child: Text(
+                                  s.howItWorks,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w700,
+                                    color: pal.muted,
+                                    decoration: TextDecoration.underline,
+                                  ),
+                                ),
+                              ),
+                            ],
                           ),
                         ],
                       ),
@@ -216,6 +262,8 @@ class HomeScreen extends StatelessWidget {
                   ],
                 ),
               ),
+              const SizedBox(height: 16),
+              const RoadCard(),
               const SizedBox(height: 22),
 
               Text(
@@ -309,8 +357,8 @@ class HomeScreen extends StatelessWidget {
                       label: s.practiceSigns,
                       kind: SignKind.construction,
                       mastered: app.masteredCount(Section.signs),
+                      going: app.inProgressCount(Section.signs),
                       total: app.totalCount(Section.signs),
-                      score: app.masteryScore(Section.signs),
                       color: AppColors.orange,
                       onTap: () => _open(
                         context,
@@ -327,8 +375,8 @@ class HomeScreen extends StatelessWidget {
                       label: s.practiceRules,
                       kind: SignKind.service,
                       mastered: app.masteredCount(Section.rules),
+                      going: app.inProgressCount(Section.rules),
                       total: app.totalCount(Section.rules),
-                      score: app.masteryScore(Section.rules),
                       color: AppColors.blue,
                       onTap: () => _open(
                         context,
@@ -562,16 +610,15 @@ class _ModeTile extends StatelessWidget {
 class _PracticeTile extends StatelessWidget {
   final String label;
   final SignKind kind;
-  final int mastered, total;
-  final double score;
+  final int mastered, going, total;
   final Color color;
   final VoidCallback onTap;
   const _PracticeTile({
     required this.label,
     required this.kind,
     required this.mastered,
+    required this.going,
     required this.total,
-    required this.score,
     required this.color,
     required this.onTap,
   });
@@ -604,7 +651,9 @@ class _PracticeTile extends StatelessWidget {
           ),
           const SizedBox(height: 4),
           Text(
-            '$mastered/$total',
+            '$mastered/$total · ${S(AppScope.of(context).lang).onTheWayShort(going)}',
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.w700,
@@ -612,17 +661,62 @@ class _PracticeTile extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 8),
+          // mastered in full colour, on the way in light: moves from day one
           ClipRRect(
             borderRadius: BorderRadius.circular(4),
-            child: LinearProgressIndicator(
-              value: score,
-              minHeight: 8,
-              color: color,
-              backgroundColor: pal.track,
+            child: SizedBox(
+              height: 8,
+              child: Stack(
+                fit: StackFit.expand,
+                children: [
+                  ColoredBox(color: pal.track),
+                  FractionallySizedBox(
+                    alignment: Alignment.centerLeft,
+                    widthFactor: total == 0 ? 0 : (mastered + going) / total,
+                    child: ColoredBox(color: color.withValues(alpha: 0.4)),
+                  ),
+                  FractionallySizedBox(
+                    alignment: Alignment.centerLeft,
+                    widthFactor: total == 0 ? 0 : mastered / total,
+                    child: ColoredBox(color: color),
+                  ),
+                ],
+              ),
             ),
           ),
         ],
       ),
     );
   }
+}
+
+/// Explains the step system and the readiness score, in Feu's tone.
+void _showHowItWorks(BuildContext context, S s) {
+  showModalBottomSheet<void>(
+    context: context,
+    isScrollControlled: true,
+    showDragHandle: true,
+    builder: (c) => SafeArea(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(22, 0, 22, 24),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              s.howItWorks,
+              style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
+            ),
+            for (final l in s.howItWorksLines)
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: Text(
+                  l,
+                  style: const TextStyle(fontSize: 15, height: 1.35),
+                ),
+              ),
+          ],
+        ),
+      ),
+    ),
+  );
 }

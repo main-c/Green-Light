@@ -8,6 +8,7 @@ import 'reminder_service.dart';
 import 'reminders.dart';
 import 'game_fx.dart';
 import 'profile.dart';
+import 'route.dart';
 import 'session_builder.dart';
 import 'sound_service.dart';
 import 'srs.dart';
@@ -65,7 +66,19 @@ class AppState extends ChangeNotifier {
   DateTime get now => clock();
   Lang get lang => settings.lang;
 
-  SessionBuilder get builder => SessionBuilder(bank, cards);
+  SessionBuilder get builder => SessionBuilder(bank, cards, order: route.order);
+
+  /// The road to the G1 (fixed for a given bank).
+  late final G1Route route = G1Route(bank);
+  int get stagesDone => route.doneCount(cardOf);
+  Set<int> get doneStageIds => {
+    for (final st in route.stages)
+      if (route.isDone(st, cardOf)) st.index,
+  };
+  Set<int> get goldStageIds => {
+    for (final st in route.stages)
+      if (route.isGold(st, cardOf)) st.index,
+  };
 
   CardState cardOf(Question q) => cards[q.id] ?? CardState.fresh;
 
@@ -78,6 +91,42 @@ class AppState extends ChangeNotifier {
 
   int totalCount([Section? c]) =>
       c == null ? bank.length : inCategory(c).length;
+
+  /// Questions on their way: seen, not mastered yet (steps 1..4).
+  int inProgressCount([Section? c]) => (c == null ? bank : inCategory(c))
+      .where((q) => !cardOf(q).isNew && !cardOf(q).isMastered)
+      .length;
+
+  DateTime get _endOfTomorrow => DateTime(now.year, now.month, now.day + 2);
+
+  /// Reviews waiting by the end of tomorrow (today's leftovers included).
+  int get dueTomorrow => bank
+      .where((q) => !cardOf(q).isNew && !cardOf(q).due!.isAfter(_endOfTomorrow))
+      .length;
+
+  /// Of those, the ones one right answer away from mastered.
+  int get masteredTomorrow => bank.where((q) {
+    final c = cardOf(q);
+    return c.box == Srs.masteredBox - 1 && !c.due!.isAfter(_endOfTomorrow);
+  }).length;
+
+  /// Days until the first question can be mastered, if none is yet and some
+  /// are on their way: wait for its due date, then one interval per step left.
+  int? get daysToFirstMastery {
+    if (masteredCount() > 0) return null;
+    Duration? best;
+    for (final q in bank) {
+      final c = cardOf(q);
+      if (c.isNew) continue;
+      var d = c.due!.difference(now);
+      if (d.isNegative) d = Duration.zero;
+      for (var b = c.box + 1; b < Srs.masteredBox; b++) {
+        d += Srs.intervals[b]!;
+      }
+      if (best == null || d < best) best = d;
+    }
+    return best == null ? null : (best.inHours / 24).ceil();
+  }
 
   int get mistakesCount => bank.where((q) => cardOf(q).isMistake).length;
 
@@ -176,6 +225,10 @@ class AppState extends ChangeNotifier {
               exam: settings.examDate,
               unmastered: unmasteredCount,
               ready: isReady,
+              dueDates: [
+                for (final c in cards.values)
+                  if (!c.isNew) c.due!,
+              ],
             )
           : const [],
     );
@@ -185,18 +238,43 @@ class AppState extends ChangeNotifier {
 
   /// Records an answer in the memory system. Returns nothing; XP is given
   /// separately by the quiz so each mode can apply its own bonuses.
-  void recordAnswer(Question q, bool correct) {
+  /// Returns the step change of the question (+1 up, 0 none, <0 back to 1).
+  int recordAnswer(Question q, bool correct) {
+    _rollDay();
+    final before = cardOf(q);
     cards[q.id] = Srs.review(
-      cardOf(q),
+      before,
       correct,
       now,
       scale: ExamGoal.intervalScale(settings.examDate, now),
     );
     profile.answered++;
     if (correct) profile.answeredCorrect++;
+    final delta = cardOf(q).box - before.box;
+    if (delta > 0) profile.dayClimbed++;
+    if (before.isNew) profile.dayDiscovered++;
     _save();
     notifyListeners();
+    return delta;
   }
+
+  /// Starts today's log on the first answer of the day.
+  void _rollDay() {
+    final today = Profile.dayKey(now);
+    if (profile.day == today) return;
+    profile
+      ..day = today
+      ..dayStartReadiness = readiness
+      ..dayClimbed = 0
+      ..dayDiscovered = 0
+      ..dayGoal = false;
+  }
+
+  /// Today's log, empty if nothing was answered today.
+  bool get playedToday => profile.day == Profile.dayKey(now);
+  int get readinessGainToday =>
+      playedToday ? readiness - profile.dayStartReadiness : 0;
+  bool get goalDoneToday => playedToday && profile.dayGoal;
 
   /// Call at the end of any activity. Returns badges unlocked by it.
   List<BadgeDef> finishActivity({
@@ -219,7 +297,11 @@ class AppState extends ChangeNotifier {
       profile.bestTimed = timedScore;
     }
     if (exam != null) profile.exams.add(exam);
-    if (session) profile.sessionsDone++;
+    if (session) {
+      profile.sessionsDone++;
+      _rollDay();
+      profile.dayGoal = true;
+    }
     if (flashcards) profile.flashcardsDone++;
     final unlocked = _checkBadges();
     _save();
@@ -289,6 +371,7 @@ class AppState extends ChangeNotifier {
       ..bestTimed = 0
       ..sessionsDone = 0
       ..flashcardsDone = 0
+      ..day = null
       ..exams.clear()
       ..badges.clear();
     await _store?.resetProgress();

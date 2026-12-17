@@ -61,6 +61,158 @@ class S {
   String get modes => _t('Modes de jeu', 'Game modes');
   String get todayDone => _t('Objectif du jour atteint', 'Daily goal reached');
 
+  // progress story: what moved today, what waits tomorrow
+  String _pl(int n, String one, String many) => n > 1 ? many : one;
+  String onTheWay(int going, int mastered) => _t(
+    '$going en route · $mastered ${_pl(mastered, 'maîtrisée', 'maîtrisées')}',
+    '$going on the way · $mastered mastered',
+  );
+  String onTheWayShort(int going) => _t('$going en route', '$going on the way');
+  String gainToday(int pts) => _t('+$pts % aujourd\'hui', '+$pts % today');
+  String get thisSession => _t('Cette session', 'This session');
+  String climbed(int n) => n == 0
+      ? _t(
+          'Aucune question n\'a monté cette fois',
+          'No question moved up this time',
+        )
+      : _t(
+          '$n ${_pl(n, 'question a monté', 'questions ont monté')} d\'une étape',
+          '$n ${_pl(n, 'question', 'questions')} moved up a step',
+        );
+  String dropped(int n) => _t(
+    '$n ${_pl(n, 'question est repartie', 'questions sont reparties')} de l\'étape 1',
+    '$n ${_pl(n, 'question', 'questions')} went back to step 1',
+  );
+  String readinessMove(int from, int to) =>
+      _t('Prêt pour le G1 : $from % → $to %', 'G1 readiness: $from % → $to %');
+  String streakDays(int n) => _t(
+    'Série : $n ${_pl(n, 'jour', 'jours')}',
+    'Streak: $n ${_pl(n, 'day', 'days')}',
+  );
+  String examsTowardReady(int k) => _t(
+    'Examens blancs réussis d\'affilée : $k/3 pour être prêt',
+    'Mock exams passed in a row: $k/3 to be ready',
+  );
+  String get tomorrow => _t('Demain', 'Tomorrow');
+  String tomorrowReviews(int n, int toMaster) => n == 0
+      ? _t(
+          'Pas de révision prévue : découvre de nouvelles questions 🆕',
+          'No review planned: discover new questions 🆕',
+        )
+      : _t(
+          '$n ${_pl(n, 'révision t\'attend', 'révisions t\'attendent')}'
+              '${toMaster > 0 ? ' · $toMaster ${_pl(toMaster, 'deviendra maîtrisée', 'deviendront maîtrisées')} ⭐' : ''}',
+          '$n ${_pl(n, 'review is', 'reviews are')} waiting'
+              '${toMaster > 0 ? ' · $toMaster will become mastered ⭐' : ''}',
+        );
+  String firstMasteryIn(int days) => days <= 1
+      ? _t(
+          'Ta première question maîtrisée, c\'est pour demain 🏁',
+          'Your first mastered question is due tomorrow 🏁',
+        )
+      : _t(
+          'Ta première question maîtrisée : dans $days jours, si tu reviens chaque jour',
+          'Your first mastered question: in $days days, if you come back daily',
+        );
+  String discoveredMany(int n) => _t(
+    'Tu as découvert $n questions aujourd\'hui 🔥 Feu est impressionné… et un peu inquiet pour tes révisions de demain 😅',
+    'You discovered $n questions today 🔥 Feu is impressed… and a bit worried about tomorrow\'s reviews 😅',
+  );
+  String get feuSeeYou =>
+      _t('« Je compte sur toi. » — Feu 🚦', '"I\'m counting on you." — Feu 🚦');
+  String get keepGoingMore =>
+      _t('Continuer : 15 de plus', 'Keep going: 15 more');
+  String get wantMore => _t(
+    'Envie de continuer ? Rien ne t\'arrête 💪',
+    'Want more? Nothing\'s stopping you 💪',
+  );
+
+  // the road to the G1
+  String get road => _t('La route du G1', 'The road to the G1');
+  List<String> get stageNames => lang == Lang.fr
+      ? const [
+          'Piéton',
+          'Passager',
+          'Clignotant',
+          'Rétroviseur',
+          'Rond-point',
+          'Zone scolaire',
+          'Autoroute',
+          'Conduite de nuit',
+          'Sous la pluie',
+          'Route d\'hiver',
+          'L\'examinateur',
+          'Feu vert',
+        ]
+      : const [
+          'Pedestrian',
+          'Passenger',
+          'Turn signal',
+          'Mirror check',
+          'Roundabout',
+          'School zone',
+          'Highway',
+          'Night drive',
+          'In the rain',
+          'Winter road',
+          'The examiner',
+          'Green light',
+        ];
+  String stageName(int i) => stageNames[i % stageNames.length];
+  String stageLabel(int i, int total) =>
+      _t('Étape ${i + 1}/$total', 'Stage ${i + 1}/$total');
+  String stageProgress(int done, int total) =>
+      _t('$done/$total réussies', '$done/$total answered right');
+  String stageGoldProgress(int mastered, int total) =>
+      _t('$mastered/$total maîtrisées', '$mastered/$total mastered');
+  String get stageUpcoming => _t('À venir', 'Coming up');
+  String get stageDone => _t('Terminée', 'Done');
+  String get stageGold => _t('Dorée ⭐', 'Gold ⭐');
+  String get roadDone => _t(
+    'Route terminée ! Rends chaque étape dorée ⭐',
+    'Road complete! Now turn every stage gold ⭐',
+  );
+  String stageFinished(int i) => _t(
+    'Étape ${i + 1} « ${stageName(i)} » terminée ! 🎉',
+    'Stage ${i + 1} "${stageName(i)}" done! 🎉',
+  );
+  String stagesFinished(int n) =>
+      _t('$n étapes terminées d\'un coup ! 🚀', '$n stages done in one go! 🚀');
+  String stageOnTheWay(int i, int done, int total) => _t(
+    'Étape ${i + 1} « ${stageName(i)} » : $done/$total',
+    'Stage ${i + 1} "${stageName(i)}": $done/$total',
+  );
+  String stageTurnedGold(int i) => _t(
+    'Étape ${i + 1} « ${stageName(i)} » dorée ⭐',
+    'Stage ${i + 1} "${stageName(i)}" turned gold ⭐',
+  );
+  String goldLeft(int i, int left) => _t(
+    'Étape ${i + 1} : encore $left ${_pl(left, 'question à maîtriser', 'questions à maîtriser')} avant l\'or ⭐',
+    'Stage ${i + 1}: $left more to master for gold ⭐',
+  );
+
+  // "how it works" sheet
+  String get howItWorks => _t('Comment ça marche', 'How it works');
+  List<String> get howItWorksLines => lang == Lang.fr
+      ? const [
+          '🪜 Chaque question monte de 5 étapes. Une bonne réponse = une étape de plus.',
+          '⏳ Les révisions s\'espacent : 5 min → 1 jour → 2 jours → 4 jours → 8 jours. Ton cerveau retient mieux ce qu\'il a failli oublier 🧠',
+          '⭐ À la 5ᵉ étape, la question est maîtrisée. Compte environ une semaine pour la première : c\'est normal.',
+          '↩️ Une erreur ? La question repart à l\'étape 1. Feu ne pardonne pas 😏',
+          '🛣️ La route du G1 : 12 étapes. Une étape est terminée quand chaque question a été réussie une fois, dorée ⭐ quand toutes sont maîtrisées.',
+          '🆕 Tu peux découvrir autant de nouvelles questions que tu veux, quand tu veux.',
+          '📈 Prêt pour le G1 = 75 % ta mémorisation + 25 % tes 3 derniers examens blancs.',
+        ]
+      : const [
+          '🪜 Each question climbs 5 steps. A right answer = one step up.',
+          '⏳ Reviews get spaced out: 5 min → 1 day → 2 days → 4 days → 8 days. Your brain keeps what it almost forgot 🧠',
+          '⭐ At step 5 the question is mastered. Expect about a week for the first one: that\'s normal.',
+          '↩️ A mistake? Back to step 1. Feu doesn\'t forgive 😏',
+          '🛣️ The road to the G1: 12 stages. A stage is done once each question was answered right, gold ⭐ once all are mastered.',
+          '🆕 Discover as many new questions as you like, whenever you like.',
+          '📈 G1 readiness = 75 % your memory + 25 % your last 3 mock exams.',
+        ];
+
   // modes
   String get learn => _t('Apprendre', 'Learn');
   String get learnDesc => _t('Cartes mémoire', 'Flashcards');
@@ -198,12 +350,15 @@ class S {
 
   // progress
   String get mastered => _t('maîtrisées', 'mastered');
-  String get boxes => _t('Boîtes de mémorisation', 'Memory boxes');
-  String get boxesHelp => _t(
-    'Chaque bonne réponse fait monter la question d\'une boîte, quand elle revient à son heure : répondre juste trop tôt ne compte pas. Une erreur la renvoie à la boîte 1. Boîte 5 = maîtrisée.',
-    'Each correct answer moves a question up one box when it comes back on time: answering early does not count. A mistake sends it back to box 1. Box 5 = mastered.',
-  );
-  String get newCards => _t('Nouvelles', 'New');
+  String get patch => _t('correctif', 'patch');
+  String get traps => _t('Tes pièges', 'Your traps');
+  String trapTease(int n) => n >= 3
+      ? _t(
+          'Ratée $n fois… Feu commence à s\'inquiéter 😬',
+          'Missed $n times… Feu is getting worried 😬',
+        )
+      : _t('Ratée $n fois', 'Missed $n times');
+  String get reviewMistakes => _t('Revoir mes erreurs', 'Review my mistakes');
   String get stats => _t('Statistiques', 'Statistics');
   String get answered => _t('Réponses', 'Answers');
   String get accuracy => _t('Précision', 'Accuracy');
@@ -239,13 +394,13 @@ class S {
   String get privacyTitle => _t('Confidentialité', 'Privacy');
   List<String> get privacyPoints => lang == Lang.fr
       ? const [
-          '100 % hors ligne : aucun serveur, aucun compte',
-          'Aucun SDK d\'analyse, de pistage ou de publicité',
+          'Aucun compte ; le seul accès réseau sert aux mises à jour de l\'app',
+          'Aucune publicité, aucun pistage',
           'Progression stockée localement sur l\'appareil, jamais transmise',
         ]
       : const [
-          '100% offline: no server, no account',
-          'No analytics, tracking or advertising SDK',
+          'No account; the only network access is for app updates',
+          'No ads, no tracking',
           'Progress stored locally on the device, never transmitted',
         ];
   String get sourceTitle => _t('Source des questions', 'Question source');

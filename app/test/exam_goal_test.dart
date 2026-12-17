@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:permis_g1/data/question.dart';
 import 'package:permis_g1/logic/exam_goal.dart';
 import 'package:permis_g1/logic/reminders.dart';
+import 'package:permis_g1/logic/profile.dart';
 import 'package:permis_g1/logic/srs.dart';
 
 void main() {
@@ -63,7 +64,9 @@ void main() {
       DateTime? exam,
       bool ready = false,
       DateTime? at,
+      List<DateTime> dues = const [],
     }) => planReminders(
+      dueDates: dues,
       now: at ?? now,
       lang: Lang.fr,
       hour: 19,
@@ -126,5 +129,23 @@ void main() {
       final r = plan(last: '2026-12-03', at: DateTime(2026, 12, 4, 20));
       expect(r.first.when, DateTime(2026, 12, 5, 19));
     });
+  });
+
+  test('regular players get a concrete rendezvous with their due reviews', () {
+    final r = planReminders(
+      now: now,
+      lang: Lang.fr,
+      hour: 19,
+      lastActiveDay: Profile.dayKey(now),
+      streak: 2,
+      exam: null,
+      unmastered: 120,
+      ready: false,
+      dueDates: [
+        now.add(const Duration(hours: 20)),
+        now.add(const Duration(hours: 22)),
+      ],
+    );
+    expect(r.first.body, startsWith('2 questions sont prêtes à monter'));
   });
 }

@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.13.5
@@ -39,6 +39,7 @@ dependencies:
     sdk: flutter
   lottie: ^3.8.2
   shared_preferences: ^2.5.6
+  shorebird_code_push: ^2.0.7
   timezone: ^0.11.2
   url_launcher: ^6.3.3
 
@@ -71,6 +72,7 @@ flutter:
     - assets/sounds/
     - assets/lottie/
     - assets/fonts/OFL.txt
+    - shorebird.yaml
   fonts:
     - family: Overpass
       fonts:

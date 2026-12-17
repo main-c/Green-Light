@@ -25,6 +25,7 @@ List<Reminder> planReminders({
   required DateTime? exam,
   required int unmastered,
   required bool ready,
+  List<DateTime> dueDates = const [],
   int days = 7,
 }) {
   final fr = lang == Lang.fr;
@@ -52,8 +53,10 @@ List<Reminder> planReminders({
     } else {
       // anti-spam: past 4 days away, only every 3rd day
       if (absence > 4 && absence % 3 != 0) continue;
+      final due = dueDates.where((t) => !t.isAfter(when)).length;
       body = _tease(
         fr,
+        due: due,
         d: day.day,
         absence: absence,
         streak: streak,
@@ -70,6 +73,7 @@ List<Reminder> planReminders({
 
 String _tease(
   bool fr, {
+  required int due,
   required int d,
   required int absence,
   required int streak,
@@ -78,6 +82,12 @@ String _tease(
   required bool ready,
 }) {
   String pick(List<String> l) => l[d % l.length]; // varies day by day
+  // regular players get a concrete rendezvous; long absences keep the guilt trip
+  if (due > 0 && absence < 3 && !(left != null && ready)) {
+    return fr
+        ? '$due question${due > 1 ? 's sont prêtes' : ' est prête'} à monter d\'une étape. Feu t\'attend 🚦'
+        : '$due question${due > 1 ? 's are' : ' is'} ready to move up a step. Feu is waiting 🚦';
+  }
   if (left != null) {
     if (ready) {
       return fr

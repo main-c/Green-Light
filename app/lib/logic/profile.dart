@@ -55,7 +55,19 @@ class Profile {
   final List<ExamRecord> exams;
   final Set<String> badges;
 
+  // ---- Today's log, for the end-of-session report (reset each new day).
+  String? day; // yyyy-mm-dd the fields below belong to
+  int dayStartReadiness; // readiness when the day's first answer was given
+  int dayClimbed; // answers that moved a question up a step
+  int dayDiscovered; // questions seen for the first time
+  bool dayGoal; // a daily/practice session was finished
+
   Profile({
+    this.day,
+    this.dayStartReadiness = 0,
+    this.dayClimbed = 0,
+    this.dayDiscovered = 0,
+    this.dayGoal = false,
     this.xp = 0,
     this.streak = 0,
     this.lastActiveDay,
@@ -137,6 +149,11 @@ class Profile {
     'flash': flashcardsDone,
     'exams': exams.map((e) => e.toJson()).toList(),
     'badges': badges.toList(),
+    'day': day,
+    'dayR': dayStartReadiness,
+    'dayC': dayClimbed,
+    'dayD': dayDiscovered,
+    'dayG': dayGoal,
   };
 
   factory Profile.fromJson(Map<String, dynamic> j) => Profile(
@@ -154,5 +171,10 @@ class Profile {
         .map((e) => ExamRecord.fromJson(e as Map<String, dynamic>))
         .toList(),
     badges: Set<String>.from(j['badges'] as List? ?? []),
+    day: j['day'] as String?,
+    dayStartReadiness: j['dayR'] as int? ?? 0,
+    dayClimbed: j['dayC'] as int? ?? 0,
+    dayDiscovered: j['dayD'] as int? ?? 0,
+    dayGoal: j['dayG'] as bool? ?? false,
   );
 }

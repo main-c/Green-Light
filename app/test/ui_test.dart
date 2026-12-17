@@ -13,6 +13,7 @@ import 'package:permis_g1/ui/screens/settings_screen.dart';
 import 'package:permis_g1/ui/theme.dart';
 import 'package:permis_g1/ui/widgets/feu.dart';
 import 'package:permis_g1/ui/widgets/road.dart';
+import 'package:permis_g1/ui/widgets/common.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -120,6 +121,45 @@ void main() {
       await t.pumpWidget(wrap(const ProgressScreen(), b));
       await t.pump(const Duration(seconds: 1));
       expect(t.takeException(), isNull);
+    });
+
+    testWidgets('traps card shows the most-missed question (${b.name})', (
+      t,
+    ) async {
+      t.view.physicalSize = const Size(343 * 3, 760 * 3);
+      t.view.devicePixelRatio = 3;
+      addTearDown(t.view.reset);
+      final state = AppState(bank: bank);
+      await t.pumpWidget(wrap(const ProgressScreen(), b, state: state));
+      expect(find.text('Tes pièges'), findsNothing); // no mistakes yet
+      for (var i = 0; i < 3; i++) {
+        state.recordAnswer(bank.first, false);
+      }
+      await t.pump(const Duration(seconds: 1));
+      expect(t.takeException(), isNull);
+      expect(find.text('Tes pièges'), findsOneWidget);
+      expect(find.textContaining('Ratée 3 fois'), findsOneWidget);
+      expect(find.text('Revoir mes erreurs'), findsOneWidget);
+    });
+
+    testWidgets('tapping a sign opens it full screen (${b.name})', (t) async {
+      await t.pumpWidget(
+        wrap(
+          const Center(child: QuestionImage('assets/images/rules1-10.png')),
+          b,
+        ),
+      );
+      await t.tap(find.byType(QuestionImage));
+      await t.pumpAndSettle();
+      expect(find.byType(InteractiveViewer), findsOneWidget);
+      await t.tapAt(const Offset(5, 5));
+      await t.pumpAndSettle();
+      expect(find.byType(InteractiveViewer), findsNothing);
+    });
+
+    test('settings version matches pubspec', () {
+      final pub = File('pubspec.yaml').readAsStringSync();
+      expect(pub, contains('version: $appVersion\n'));
     });
 
     testWidgets('quiz screen lays out and reacts (${b.name})', (t) async {

@@ -315,4 +315,46 @@ void main() {
       expect(correct.single.$2, 'a');
     });
   });
+
+  group('Progress story', () {
+    test('today log, session steps and tomorrow rendezvous', () {
+      var t = t0;
+      final a = AppState(bank: fakeBank(), clock: () => t);
+      final q = a.bank.first;
+      expect(a.playedToday, isFalse);
+      expect(a.recordAnswer(q, true), 1); // new -> step 1
+      expect(a.recordAnswer(q, true), 1); // step 1 always climbs -> 2
+      expect(a.recordAnswer(q, true), 0); // step 2 not due yet: no climb
+      expect(a.profile.dayClimbed, 2);
+      expect(a.profile.dayDiscovered, 1);
+      expect(a.inProgressCount(), 1);
+      expect(a.readinessGainToday, greaterThan(0));
+      expect(a.dueTomorrow, 1, reason: 'step 2 comes back in 20 h');
+      // due in 20 h, then 2 + 4 days of steps 3 and 4
+      expect(a.daysToFirstMastery, 7);
+      expect(a.goalDoneToday, isFalse);
+      a.finishActivity(session: true);
+      expect(a.goalDoneToday, isTrue);
+      // a new day starts a fresh log
+      t = t0.add(const Duration(days: 1));
+      expect(a.playedToday, isFalse);
+      expect(a.recordAnswer(q, false), -1); // back to step 1
+      expect(a.profile.dayClimbed, 0);
+      expect(a.goalDoneToday, isFalse);
+    });
+
+    test('quiz summary counts climbed and dropped questions', () {
+      final a = AppState(bank: fakeBank(), clock: () => t0);
+      final quiz = QuizController(a, QuizMode.daily, random: Random(3));
+      final before = quiz.readinessBefore;
+      while (!quiz.finished) {
+        quiz.select(Lang.fr, 0);
+        quiz.next();
+      }
+      expect(quiz.summary!.climbed, quiz.summary!.total);
+      expect(quiz.summary!.dropped, 0);
+      expect(quiz.summary!.readinessBefore, before);
+      expect(a.readiness, greaterThan(before));
+    });
+  });
 }

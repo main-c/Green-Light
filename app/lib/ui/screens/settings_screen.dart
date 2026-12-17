@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:shorebird_code_push/shorebird_code_push.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../data/question.dart';
@@ -243,10 +244,15 @@ class AboutScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 2),
-              Text(
-                'Version $_version',
-                textAlign: TextAlign.center,
-                style: TextStyle(color: pal.muted, fontSize: 13),
+              FutureBuilder<int?>(
+                future: _patchNumber,
+                builder: (context, snap) => Text(
+                  snap.data == null
+                      ? 'Version $_version'
+                      : 'Version $_version · ${s.patch} ${snap.data}',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: pal.muted, fontSize: 13),
+                ),
               ),
               const SizedBox(height: 20),
 
@@ -408,5 +414,17 @@ class _Section extends StatelessWidget {
   }
 }
 
-// shortcut: copy of the pubspec version, use package_info_plus if releases get frequent
-const _version = '1.0.0';
+// Must match pubspec.yaml's version (checked by a test); bump it with each Play release.
+const appVersion = '1.0.1+2';
+final _version = '${appVersion.replaceFirst('+', ' (')})';
+
+/// Shorebird patch running now (null outside a Shorebird release build).
+final Future<int?> _patchNumber = () async {
+  final updater = ShorebirdUpdater();
+  if (!updater.isAvailable) return null;
+  try {
+    return (await updater.readCurrentPatch())?.number;
+  } catch (_) {
+    return null;
+  }
+}();

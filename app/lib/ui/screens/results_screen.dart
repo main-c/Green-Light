@@ -5,6 +5,7 @@ import '../../l10n/strings.dart';
 import '../../logic/app_state.dart';
 import '../../logic/badges.dart';
 import '../../logic/quiz_controller.dart';
+import '../../logic/route.dart';
 import '../theme.dart';
 import '../widgets/badge_art.dart';
 import '../widgets/common.dart';
@@ -143,6 +144,8 @@ class ResultsScreen extends StatelessWidget {
                         ),
                       ],
                     ),
+                    const SizedBox(height: 16),
+                    _ProgressStory(summary),
                     if (summary.badges.isNotEmpty) ...[
                       const SizedBox(height: 20),
                       Text(
@@ -179,7 +182,7 @@ class ResultsScreen extends StatelessWidget {
                       iconAlignment: IconAlignment.end,
                       // forward-looking wording: the next run is new progress, not a repeat
                       label: Text(switch (mode) {
-                        QuizMode.daily => s.nextSession,
+                        QuizMode.daily => s.keepGoingMore,
                         QuizMode.practice => s.nextSet,
                         QuizMode.exam => passed ? s.newExam : s.retryExam,
                         QuizMode.survival || QuizMode.timed => s.beatRecord,
@@ -406,6 +409,200 @@ class _ReviewCard extends StatelessWidget {
               ),
             ],
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Where the road stands after the session: a finished stage first, else
+/// the current one, then the closest stage to gold.
+List<Widget> _roadLines(
+  AppState app,
+  S s,
+  QuizSummary summary,
+  Widget Function(IconData, Color, String, {bool bold}) line,
+) {
+  final r = app.route;
+  final out = <Widget>[];
+  final newlyDone = app.doneStageIds.difference(summary.stagesBefore);
+  final newlyGold = app.goldStageIds.difference(summary.goldBefore);
+  if (newlyDone.length == 1) {
+    out.add(
+      line(
+        Icons.signpost_rounded,
+        AppColors.lampGreen,
+        s.stageFinished(newlyDone.first),
+        bold: true,
+      ),
+    );
+  } else if (newlyDone.length > 1) {
+    out.add(
+      line(
+        Icons.signpost_rounded,
+        AppColors.lampGreen,
+        s.stagesFinished(newlyDone.length),
+        bold: true,
+      ),
+    );
+  }
+  final current = r.current(app.cardOf);
+  if (newlyDone.isEmpty && current != null) {
+    out.add(
+      line(
+        Icons.signpost_rounded,
+        AppColors.lampGreen,
+        s.stageOnTheWay(
+          current.index,
+          r.doneIn(current, app.cardOf),
+          current.questions.length,
+        ),
+      ),
+    );
+  }
+  for (final i in newlyGold) {
+    out.add(
+      line(
+        Icons.emoji_events_rounded,
+        AppColors.yellow,
+        s.stageTurnedGold(i),
+        bold: true,
+      ),
+    );
+  }
+  if (newlyGold.isEmpty) {
+    // nearest done stage to gold: the reason to revisit old questions
+    int left(RouteStage st) =>
+        st.questions.length - r.masteredIn(st, app.cardOf);
+    final candidates =
+        r.stages
+            .where((st) => r.isDone(st, app.cardOf) && !r.isGold(st, app.cardOf))
+            .toList()
+          ..sort((a, b) => left(a).compareTo(left(b)));
+    if (candidates.isNotEmpty) {
+      final st = candidates.first;
+      out.add(
+        line(
+          Icons.emoji_events_rounded,
+          AppColors.yellow,
+          s.goldLeft(st.index, left(st)),
+        ),
+      );
+    }
+  }
+  return out;
+}
+
+/// What this session changed, then tomorrow's rendezvous: the player must
+/// leave seeing progress even when nothing is mastered yet.
+class _ProgressStory extends StatelessWidget {
+  final QuizSummary summary;
+  const _ProgressStory(this.summary);
+
+  @override
+  Widget build(BuildContext context) {
+    final app = AppScope.of(context);
+    final s = S(app.lang);
+    final pal = context.pal;
+    final now = app.now;
+    final streak = app.profile.currentStreak(now);
+    final firstIn = app.daysToFirstMastery;
+    final exam = summary.exam;
+
+    Widget line(IconData icon, Color color, String text, {bool bold = false}) =>
+        Padding(
+          padding: const EdgeInsets.only(top: 8),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(icon, color: color, size: 20),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  text,
+                  style: TextStyle(
+                    fontSize: 15,
+                    fontWeight: bold ? FontWeight.w800 : FontWeight.w600,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        );
+
+    Widget title(String t) => Text(
+      t.toUpperCase(),
+      style: TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w800,
+        letterSpacing: 1,
+        color: pal.muted,
+      ),
+    );
+
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            title(s.thisSession),
+            line(
+              Icons.insights_rounded,
+              pal.success,
+              s.climbed(summary.climbed),
+              bold: summary.climbed > 0,
+            ),
+            if (summary.dropped > 0)
+              line(
+                Icons.restart_alt_rounded,
+                pal.muted,
+                s.dropped(summary.dropped),
+              ),
+            line(
+              Icons.traffic_rounded,
+              pal.warning,
+              s.readinessMove(summary.readinessBefore, app.readiness),
+            ),
+            ..._roadLines(app, s, summary, line),
+            if (exam != null)
+              line(
+                Icons.flag_rounded,
+                exam.passed ? pal.success : pal.muted,
+                s.examsTowardReady(app.profile.examPassStreak.clamp(0, 3)),
+              ),
+            if (streak > 0)
+              line(
+                Icons.local_fire_department_rounded,
+                pal.warning,
+                s.streakDays(streak),
+              ),
+            const SizedBox(height: 14),
+            title(s.tomorrow),
+            line(
+              Icons.event_rounded,
+              AppColors.blue,
+              s.tomorrowReviews(app.dueTomorrow, app.masteredTomorrow),
+              bold: true,
+            ),
+            if (firstIn != null)
+              line(
+                Icons.schedule_rounded,
+                pal.muted,
+                s.firstMasteryIn(firstIn),
+              ),
+            if (app.playedToday && app.profile.dayDiscovered >= 30)
+              line(
+                Icons.celebration_rounded,
+                pal.warning,
+                s.discoveredMany(app.profile.dayDiscovered),
+              ),
+            const SizedBox(height: 10),
+            Text(
+              s.feuSeeYou,
+              style: TextStyle(fontStyle: FontStyle.italic, color: pal.muted),
+            ),
+          ],
         ),
       ),
     );

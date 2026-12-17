@@ -9,12 +9,16 @@ class SessionBuilder {
   final Map<String, CardState> cards;
   final Random random;
 
+  /// Route position of each question: new ones are served in this order so
+  /// the session advances the current stage of the road (random if absent).
+  final Map<String, int>? order;
+
   /// Daily session: [dailySize] questions, at most [dailyMaxNew] new ones
   /// chosen for being new (more can come in to fill the session).
   static const dailySize = 15;
   static const dailyMaxNew = 8;
 
-  SessionBuilder(this.bank, this.cards, {Random? random})
+  SessionBuilder(this.bank, this.cards, {Random? random, this.order})
     : random = random ?? Random();
 
   CardState cardOf(Question q) => cards[q.id] ?? CardState.fresh;
@@ -44,6 +48,12 @@ class SessionBuilder {
     final result = <Question>[...due.take(size)];
     if (result.length < size) {
       final fresh = _shuffled(pool.where((q) => cardOf(q).isNew));
+      final o = order;
+      if (o != null) {
+        fresh.sort(
+          (a, b) => (o[a.id] ?? 1 << 30).compareTo(o[b.id] ?? 1 << 30),
+        );
+      }
       final room = min(size - result.length, maxNew);
       result.addAll(fresh.take(room));
     }

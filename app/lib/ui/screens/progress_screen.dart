@@ -5,8 +5,9 @@ import '../../l10n/strings.dart';
 import '../../logic/app_state.dart';
 import '../../logic/badges.dart';
 import '../widgets/badge_art.dart';
-import '../../logic/srs.dart';
 import '../theme.dart';
+import 'quiz_screen.dart';
+import '../../logic/quiz_controller.dart';
 import '../widgets/common.dart';
 
 enum _Filter { all, mistakes, mastered, unseen }
@@ -28,10 +29,9 @@ class _ProgressScreenState extends State<ProgressScreen> {
     final hint = Theme.of(context).hintColor;
 
     // box distribution
-    final boxCounts = List<int>.filled(Srs.masteredBox + 1, 0);
-    for (final q in app.bank) {
-      boxCounts[app.cardOf(q).box]++;
-    }
+    // the 3 most-missed questions
+    final traps = app.bank.where((q) => app.cardOf(q).wrong > 0).toList()
+      ..sort((a, b) => app.cardOf(b).wrong.compareTo(app.cardOf(a).wrong));
     // new, then red -> green as the memory gets stronger
     final boxColors = [
       Colors.grey,
@@ -97,92 +97,67 @@ class _ProgressScreenState extends State<ProgressScreen> {
                     ),
                     const SizedBox(height: 16),
 
-                    // ---- Leitner boxes
-                    Card(
-                      child: Padding(
-                        padding: const EdgeInsets.all(18),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              s.boxes,
-                              style: const TextStyle(
-                                fontSize: 17,
-                                fontWeight: FontWeight.w800,
+                    // ---- traps: what the learner keeps missing
+                    if (traps.isNotEmpty) ...[
+                      Card(
+                        child: Padding(
+                          padding: const EdgeInsets.all(18),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                s.traps,
+                                style: const TextStyle(
+                                  fontSize: 17,
+                                  fontWeight: FontWeight.w800,
+                                ),
                               ),
-                            ),
-                            const SizedBox(height: 4),
-                            Text(
-                              s.boxesHelp,
-                              style: TextStyle(color: hint, fontSize: 13),
-                            ),
-                            const SizedBox(height: 14),
-                            SizedBox(
-                              height: 110,
-                              child: Row(
-                                crossAxisAlignment: CrossAxisAlignment.end,
-                                children: [
-                                  for (var b = 0; b <= Srs.masteredBox; b++)
-                                    Expanded(
-                                      child: Padding(
-                                        padding: const EdgeInsets.symmetric(
-                                          horizontal: 4,
-                                        ),
-                                        child: Column(
-                                          mainAxisAlignment:
-                                              MainAxisAlignment.end,
-                                          children: [
-                                            Text(
-                                              '${boxCounts[b]}',
-                                              style: const TextStyle(
-                                                fontWeight: FontWeight.w800,
-                                              ),
-                                            ),
-                                            const SizedBox(height: 4),
-                                            // Flexible: the bar gives way if
-                                            // big text leaves less room
-                                            Flexible(
-                                              child: AnimatedContainer(
-                                                duration: const Duration(
-                                                  milliseconds: 500,
-                                                ),
-                                                height:
-                                                    4 +
-                                                    60 *
-                                                        boxCounts[b] /
-                                                        app.bank.length,
-                                                decoration: BoxDecoration(
-                                                  color: boxColors[b],
-                                                  borderRadius:
-                                                      BorderRadius.circular(6),
-                                                ),
-                                              ),
-                                            ),
-                                            const SizedBox(height: 6),
-                                            // one line, shrunk if the column is narrow
-                                            FittedBox(
-                                              fit: BoxFit.scaleDown,
-                                              child: Text(
-                                                b == 0 ? s.newCards : '$b',
-                                                maxLines: 1,
-                                                style: TextStyle(
-                                                  fontSize: 12,
-                                                  color: hint,
-                                                ),
-                                              ),
-                                            ),
-                                          ],
+                              for (final q in traps.take(3))
+                                ListTile(
+                                  contentPadding: EdgeInsets.zero,
+                                  onTap: () =>
+                                      _showDetail(context, q, app.lang),
+                                  leading: q.image != null
+                                      ? SizedBox(
+                                          width: 48,
+                                          child: QuestionImage(
+                                            q.image!,
+                                            maxHeight: 48,
+                                          ),
+                                        )
+                                      : null,
+                                  title: Text(
+                                    questionText(q, app.lang),
+                                    maxLines: 2,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                  subtitle: Text(
+                                    s.trapTease(app.cardOf(q).wrong),
+                                    style: TextStyle(color: AppColors.red),
+                                  ),
+                                ),
+                              if (app.mistakesCount > 0)
+                                SizedBox(
+                                  width: double.infinity,
+                                  child: FilledButton.icon(
+                                    onPressed: () => Navigator.of(context).push(
+                                      MaterialPageRoute(
+                                        builder: (_) => const QuizScreen(
+                                          mode: QuizMode.mistakes,
                                         ),
                                       ),
                                     ),
-                                ],
-                              ),
-                            ),
-                          ],
+                                    // icon already in release 1.0.1+2 font: new icons need a Play release, not a patch
+                                    icon: const Icon(Icons.restart_alt_rounded),
+                                    label: Text(s.reviewMistakes),
+                                  ),
+                                ),
+                            ],
+                          ),
                         ),
                       ),
-                    ),
-                    const SizedBox(height: 16),
+                      const SizedBox(height: 16),
+                    ],
 
                     // ---- stats
                     Card(

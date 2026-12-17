@@ -28,8 +28,17 @@ class QuizSummary {
   final List<AnswerRecord> records;
   final List<BadgeDef> badges;
   final ExamRecord? exam;
+  final int climbed; // questions that moved up a step
+  final int dropped; // questions sent back to step 1
+  final int readinessBefore;
+  final Set<int> stagesBefore, goldBefore; // road stages done / gold at start
 
   const QuizSummary({
+    this.stagesBefore = const {},
+    this.goldBefore = const {},
+    this.climbed = 0,
+    this.dropped = 0,
+    this.readinessBefore = 0,
     required this.mode,
     required this.correct,
     required this.total,
@@ -71,13 +80,19 @@ class QuizController extends ChangeNotifier {
   int maxCombo = 0;
   int xp = 0;
   int timeLeft = timedSeconds;
+  int climbed = 0, dropped = 0;
+  final int readinessBefore; // snapshots before the first answer
+  final Set<int> stagesBefore, goldBefore;
   bool paused = false; // idle pause: the time-attack chrono stops
   Timer? _timer;
   QuizSummary? summary;
 
   QuizController(this.app, this.mode, {this.category, Random? random})
     : _random = random ?? Random(),
-      queue = _initialQueue(app, mode, category) {
+      queue = _initialQueue(app, mode, category),
+      readinessBefore = app.readiness,
+      stagesBefore = app.doneStageIds,
+      goldBefore = app.goldStageIds {
     if (queue.isEmpty) return;
     app.fx.gameStart();
     if (mode == QuizMode.timed) {
@@ -195,7 +210,9 @@ class QuizController extends ChangeNotifier {
       combo = 0;
     }
     if (first) {
-      app.recordAnswer(q, ok);
+      final delta = app.recordAnswer(q, ok);
+      if (delta > 0) climbed++;
+      if (delta < 0) dropped++;
       records.add(AnswerRecord(q, chosenLang!, chosen!, ok));
     }
   }
@@ -288,6 +305,11 @@ class QuizController extends ChangeNotifier {
       records: List.unmodifiable(records),
       badges: badges,
       exam: exam,
+      climbed: climbed,
+      dropped: dropped,
+      readinessBefore: readinessBefore,
+      stagesBefore: stagesBefore,
+      goldBefore: goldBefore,
     );
     notifyListeners();
   }
